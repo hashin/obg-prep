@@ -1,0 +1,163 @@
+# ch | Term | Definition (original wording)
+36 | Puerperium | The 6 weeks after delivery during which the genital tract and physiology return to the non-pregnant state.
+36 | Uterine involution | Return of the uterus to near pre-pregnancy size by about 6 weeks through autolysis and contraction.
+36 | Lochia | Vaginal discharge after delivery: rubra (red), serosa (pale) and alba (white).
+36 | Subinvolution | Delayed return of the uterus to normal size, often with prolonged lochia and bleeding.
+36 | Afterpains | Painful uterine contractions after delivery, stronger in multiparas and during breastfeeding.
+36 | Lactogenesis | Onset of copious milk secretion 2–4 days after delivery as progesterone falls.
+36 | Colostrum | Early milk rich in antibodies (IgA), protein and minerals.
+36 | Milk ejection reflex | Oxytocin-mediated contraction of myoepithelial cells that releases milk.
+36 | Breast engorgement | Painful swelling of the breasts when milk comes in.
+36 | Mastitis | Inflammation of the breast, usually infective, with fever and a tender red segment.
+36 | Breast abscess | A collection of pus in the breast requiring drainage.
+36 | Postpartum blues | Transient mood lability in the first week after delivery.
+36 | Postpartum depression | A depressive episode starting in pregnancy or within weeks of delivery.
+36 | Postpartum psychosis | A severe psychiatric emergency, often bipolar, in the first weeks after birth.
+36 | Postpartum urinary retention | Inability to void after delivery, more common after epidural and instrumental birth.
+36 | Lactational amenorrhoea | Suppression of ovulation by breastfeeding, the basis of the LAM method.
+36 | Postpartum visit | Comprehensive review by 6 weeks covering recovery, mood, contraception and chronic disease.
+37 | Puerperal infection | Infection of the genital tract after delivery.
+37 | Postpartum endometritis | Uterine infection presenting with fever, uterine tenderness and foul lochia; more common after caesarean.
+37 | Puerperal pyrexia | Temperature of 38 °C or more on any two of the first 10 days postpartum, excluding the first 24 hours.
+37 | Polymicrobial pelvic infection | Infection caused by mixed aerobic and anaerobic bacteria from the genital tract.
+37 | Group A streptococcal sepsis | A rapidly progressive, life-threatening puerperal infection.
+37 | Septic pelvic thrombophlebitis | Thrombosis of pelvic veins with persistent fever despite antibiotics.
+37 | Pelvic abscess | A collection of pus in the pelvis after delivery.
+37 | Necrotising fasciitis | Rapidly spreading infection of fascia and subcutaneous tissue needing urgent debridement.
+37 | Toxic shock syndrome | Toxin-mediated multiorgan illness from staphylococcal or streptococcal infection.
+37 | Wound dehiscence | Separation of the layers of the surgical wound.
+37 | Maternal sepsis | Life-threatening organ dysfunction from infection in pregnancy or the puerperium.
+37 | Obstetric early warning score | A chart of vital signs that triggers escalation of care in deteriorating women.
+38 | Pearl index | Number of unintended pregnancies per 100 woman-years of use of a contraceptive method.
+38 | Typical-use failure rate | Pregnancy rate with the method as people actually use it.
+38 | Long-acting reversible contraception | Intrauterine devices and implants, which have the lowest failure rates.
+38 | Copper IUD | An intrauterine device that is spermicidal through copper ions; effective for 10–12 years.
+38 | Levonorgestrel intrauterine system | A hormone-releasing IUD that thickens cervical mucus and thins the endometrium.
+38 | Etonogestrel implant | A subdermal rod effective for 3 years, mainly by suppressing ovulation.
+38 | DMPA | Depot medroxyprogesterone acetate injected every 3 months.
+38 | Combined oral contraceptive | Estrogen and progestin pills that suppress ovulation.
+38 | Progestin-only pill | A pill of progestin alone, suitable when estrogen is contraindicated.
+38 | Emergency contraception | Methods used after unprotected intercourse: copper IUD, levonorgestrel or ulipristal.
+38 | WHO medical eligibility criteria | Categories 1–4 that guide safe use of contraceptive methods in medical conditions.
+38 | Lactational amenorrhoea method | Contraception relying on full breastfeeding, amenorrhoea and less than 6 months postpartum.
+38 | Postpartum IUD | An IUD inserted within 10 minutes of placental delivery, at caesarean, or within 48 hours.
+38 | Ormeloxifene (centchroman) | A non-steroidal weekly pill developed in India.
+38 | Barrier methods | Condoms, diaphragms and caps that prevent sperm reaching the ovum.
+38 | Fertility awareness methods | Avoiding intercourse in the fertile window identified by cycle tracking.
+39 | Tubal sterilisation | Permanent contraception by occlusion, division or removal of the tubes.
+39 | Puerperal sterilisation | Tubal sterilisation within days of vaginal delivery through a small subumbilical incision.
+39 | Pomeroy technique | Tying a loop of tube and excising the top of it.
+39 | Salpingectomy for sterilisation | Removal of the tubes, which may also reduce ovarian cancer risk.
+39 | Laparoscopic sterilisation | Tubal occlusion using clips, rings or electrocoagulation through a laparoscope.
+39 | Sterilisation failure | Pregnancy after sterilisation, with a higher chance of ectopic pregnancy.
+39 | Vasectomy | Male sterilisation by division of the vasa deferentia; azoospermia must be confirmed.
+39 | No-scalpel vasectomy | A vasectomy technique using a small puncture instead of an incision.
+39 | Regret after sterilisation | More frequent in women sterilised when young; counselling is essential.
+40 | Gestational hypertension | New hypertension after 20 weeks without proteinuria or features of preeclampsia.
+40 | Preeclampsia | New hypertension after 20 weeks with proteinuria or signs of end-organ dysfunction.
+40 | Severe features of preeclampsia | BP ≥160/110 mmHg, thrombocytopenia, liver or renal dysfunction, pulmonary oedema, headache or visual symptoms.
+40 | Eclampsia | Seizures in a woman with preeclampsia that cannot be attributed to another cause.
+40 | Chronic hypertension with superimposed preeclampsia | Preeclampsia developing in a woman with pre-existing hypertension.
+40 | HELLP syndrome | Haemolysis, elevated liver enzymes and low platelets; a severe form of preeclampsia.
+40 | Endothelial dysfunction | Damaged maternal endothelium that underlies vasospasm, capillary leak and organ injury in preeclampsia.
+40 | Abnormal placentation | Defective trophoblast invasion of spiral arteries, central to preeclampsia.
+40 | sFlt-1 | Soluble fms-like tyrosine kinase-1, an anti-angiogenic factor raised in preeclampsia.
+40 | Placental growth factor | An angiogenic factor that is low in preeclampsia.
+40 | sFlt-1/PlGF ratio | A blood test that helps rule out preeclampsia in suspected cases.
+40 | Proteinuria in pregnancy | 300 mg or more in 24 hours or a protein–creatinine ratio of 0.3 or more.
+40 | Low-dose aspirin prophylaxis | Aspirin (about 81–150 mg) from 12–16 weeks in high-risk women to reduce preeclampsia.
+40 | Posterior reversible encephalopathy syndrome | Cerebral vasogenic oedema seen in eclampsia, usually reversible.
+40 | Haemoconcentration | Reduced plasma volume in preeclampsia raising haematocrit.
+41 | Magnesium sulphate | The drug of choice to prevent and treat eclamptic seizures.
+41 | Pritchard regimen | MgSO4 4 g IV plus 10 g IM loading, then 5 g IM every 4 hours.
+41 | Zuspan regimen | MgSO4 4–6 g IV loading then 1–2 g per hour by infusion.
+41 | Magnesium toxicity | Loss of patellar reflexes, respiratory depression and cardiac arrest at high serum levels.
+41 | Calcium gluconate | The antidote to magnesium toxicity, 1 g IV.
+41 | Labetalol | An alpha- and beta-blocker used for acute and chronic hypertension in pregnancy.
+41 | Hydralazine | A vasodilator used for acute severe hypertension in pregnancy.
+41 | Nifedipine | A calcium-channel blocker used orally for acute and chronic hypertension in pregnancy.
+41 | Timing of delivery in preeclampsia | Delivery at 37 weeks without severe features; with severe features, after stabilisation and usually at 34 weeks.
+41 | Expectant management of preeclampsia | Prolonging pregnancy with close monitoring in selected women below 34 weeks.
+41 | Postpartum preeclampsia | Preeclampsia presenting or worsening after delivery, usually within 6 weeks.
+42 | Postpartum haemorrhage | Blood loss of 1000 mL or more, or any loss with signs of hypovolaemia, within 24 hours of birth.
+42 | Primary and secondary PPH | Primary within 24 hours of birth; secondary from 24 hours to 12 weeks.
+42 | Four Ts of PPH | Tone (atony), Trauma, Tissue (retained products) and Thrombin (coagulopathy).
+42 | Uterine atony | Failure of the uterus to contract after delivery; the commonest cause of PPH.
+42 | Shock index | Heart rate divided by systolic blood pressure; above 0.9–1 suggests significant blood loss.
+42 | Estimation of blood loss | Visual estimation underestimates; measuring or weighing blood loss is more accurate.
+42 | Uterine inversion | The uterus turns inside out after delivery, usually from cord traction on a fundal placenta.
+42 | Johnson manoeuvre | Manual replacement of an inverted uterus by pushing the fundus up through the cervix.
+42 | Puerperal haematoma | Collection of blood in the vulva, vagina or retroperitoneum after delivery.
+42 | Genital tract lacerations | Tears of cervix, vagina or perineum that cause bleeding with a firm uterus.
+43 | Antepartum haemorrhage | Bleeding from the genital tract after 20–24 weeks and before birth.
+43 | Placental abruption | Separation of the normally sited placenta before delivery of the fetus.
+43 | Concealed abruption | Abruption where blood is retained behind the placenta without external bleeding.
+43 | Couvelaire uterus | Extravasation of blood into the myometrium in severe abruption.
+43 | Placenta previa | Placenta implanted over or near the internal os.
+43 | Low-lying placenta | Placental edge within 2 cm of the internal os without covering it.
+43 | Warning haemorrhage | The first, usually painless, bleed in placenta previa.
+43 | Placenta accreta spectrum | Abnormally adherent placenta: accreta (to myometrium), increta (into myometrium), percreta (through serosa).
+43 | Risk of accreta with previa and previous caesarean | The risk rises steeply with each previous caesarean when previa is present.
+43 | Placenta left in situ | Conservative management of accreta leaving the placenta to resorb.
+43 | Vasa previa | Fetal vessels over the cervix, which bleed when the membranes rupture.
+43 | Bloody show | Blood-tinged mucus at the onset of labour that must be distinguished from APH.
+44 | Haemorrhagic shock | Inadequate tissue perfusion from blood loss; classes I–IV by percentage of volume lost.
+44 | Uterotonic agents | Oxytocin, ergometrine, carboprost and misoprostol used to treat atony.
+44 | Carboprost | 15-methyl PGF2α, given IM for atony; avoid in asthma.
+44 | Ergometrine | An ergot alkaloid that causes sustained uterine contraction; avoid in hypertension and heart disease.
+44 | Tranexamic acid | An antifibrinolytic that reduces death from bleeding when given within 3 hours of birth (WOMAN trial).
+44 | Bimanual uterine compression | Compression of the uterus between a fist in the vagina and a hand on the abdomen.
+44 | Balloon tamponade | A balloon inflated in the uterus to compress bleeding vessels.
+44 | B-Lynch suture | A compression suture that wraps around the uterus to control atonic PPH.
+44 | Uterine artery ligation | Ligation of the ascending uterine vessels to reduce bleeding (O'Leary sutures).
+44 | Internal iliac artery ligation | Ligation of the anterior division to reduce pelvic pulse pressure.
+44 | Massive transfusion protocol | Rapid provision of red cells, plasma and platelets in fixed ratios.
+44 | Fibrinogen replacement | Cryoprecipitate or fibrinogen concentrate when fibrinogen is below about 2 g/L in PPH.
+44 | Consumptive coagulopathy | Disseminated intravascular coagulation from abruption, amniotic fluid embolism, sepsis or massive bleeding.
+44 | Amniotic fluid embolism | Sudden collapse, hypoxia and coagulopathy during labour or soon after delivery.
+44 | Non-pneumatic anti-shock garment | A compression garment used to stabilise women with PPH before transfer.
+44 | E-MOTIVE bundle | Early detection with a calibrated drape and a first-response bundle (massage, oxytocics, tranexamic acid, IV fluids, examination, escalation).
+45 | Preterm birth | Birth before 37 0/7 weeks of gestation.
+45 | Spontaneous preterm labour | Regular contractions with cervical change before 37 weeks.
+45 | Preterm prelabour rupture of membranes | Membrane rupture before labour and before 37 weeks.
+45 | Cervical length screening | Transvaginal measurement; a length of 25 mm or less before 24 weeks predicts preterm birth.
+45 | Fetal fibronectin | A glycoprotein in cervicovaginal secretions; a negative test makes delivery within 7–14 days unlikely.
+45 | Vaginal progesterone | Used to reduce preterm birth in women with a short cervix.
+45 | Tocolysis | Drugs to suppress contractions for up to 48 hours to allow steroids and transfer.
+45 | Antenatal corticosteroids | Betamethasone or dexamethasone given to accelerate fetal lung maturation.
+45 | Latency antibiotics | Antibiotics given in PPROM to prolong pregnancy and reduce infection.
+45 | Group B streptococcus prophylaxis | Intrapartum antibiotics to prevent early-onset neonatal GBS infection.
+45 | Late preterm | Birth at 34 0/7 to 36 6/7 weeks.
+46 | Postterm pregnancy | Pregnancy that reaches 42 0/7 weeks or beyond.
+46 | Late-term pregnancy | Pregnancy from 41 0/7 to 41 6/7 weeks.
+46 | Postmaturity syndrome | Wrinkled, peeling skin, long nails and a thin body in infants of prolonged pregnancy.
+46 | Placental dysfunction in postterm pregnancy | Reduced placental function causing oligohydramnios and fetal compromise.
+46 | Induction at 41 weeks | Induction of labour at 41 weeks reduces perinatal death compared with waiting.
+46 | Accurate dating | First-trimester ultrasound dating reduces the false diagnosis of postterm pregnancy.
+47 | Fetal growth restriction | Estimated fetal weight or abdominal circumference below the 10th centile.
+47 | Small for gestational age | Birthweight below the 10th centile for gestational age.
+47 | Symmetrical FGR | Proportionately small fetus, often from early insults such as aneuploidy or infection.
+47 | Asymmetrical FGR | Abdominal growth lags behind head growth, usually from placental insufficiency.
+47 | Brain sparing | Redistribution of fetal blood flow to the brain, shown by low MCA resistance.
+47 | Absent end-diastolic flow | Loss of forward flow in diastole in the umbilical artery, indicating severe placental disease.
+47 | Reversed end-diastolic flow | Backward flow in diastole in the umbilical artery, a sign of very high risk.
+47 | Macrosomia | Birthweight above 4000 g or 4500 g depending on definition.
+47 | Large for gestational age | Birthweight above the 90th centile for gestational age.
+47 | Fetal origins of adult disease | Low birthweight is associated with later hypertension, diabetes and heart disease (Barker hypothesis).
+48 | Dizygotic twins | Twins from two ova fertilised by two sperm; always dichorionic diamniotic.
+48 | Monozygotic twins | Twins from a single fertilised ovum that divides.
+48 | Chorionicity | The number of placentas; determines many risks in twin pregnancy.
+48 | Lambda sign | A triangle of placental tissue at the membrane base indicating dichorionic twins.
+48 | T sign | A thin membrane meeting the placenta at a right angle, indicating monochorionic twins.
+48 | Twin–twin transfusion syndrome | Unbalanced blood flow through placental anastomoses in monochorionic twins.
+48 | Twin anaemia–polycythaemia sequence | Slow transfusion causing a large haemoglobin difference without fluid discordance.
+48 | Selective fetal growth restriction | One monochorionic twin with growth restriction from unequal placental sharing.
+48 | Twin reversed arterial perfusion | An acardiac twin perfused by the pump twin through arterio-arterial anastomoses.
+48 | Monoamniotic twins | Twins sharing one amniotic sac, at risk of cord entanglement.
+48 | Conjoined twins | Incomplete division of the embryo giving physically joined twins.
+48 | Vanishing twin | Early loss of one twin with resorption.
+48 | Discordant growth | A difference of 20% or more in estimated weight between twins.
+48 | Locked twins | Interlocking heads of twins in breech/cephalic presentation preventing delivery.
+48 | Multifetal pregnancy reduction | Reduction of a higher-order pregnancy to fewer fetuses in the first trimester.
+48 | Superfecundation | Fertilisation of two ova in the same cycle by separate acts of intercourse.
+48 | Superfetation | Fertilisation of a second ovum when a pregnancy already exists; extremely rare.

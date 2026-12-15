@@ -1,0 +1,13892 @@
+[
+{
+"ch": 1,
+"pg": 17,
+"lvl": 1,
+"t": "Vital Statistics"
+},
+{
+"ch": 1,
+"pg": 18,
+"lvl": 1,
+"t": "Pregnancy Rates In The United States"
+},
+{
+"ch": 1,
+"pg": 19,
+"lvl": 1,
+"t": "Obstetrical Care Measures"
+},
+{
+"ch": 1,
+"pg": 20,
+"lvl": 2,
+"t": "Severe Maternal Morbidity"
+},
+{
+"ch": 1,
+"pg": 21,
+"lvl": 2,
+"t": "Near Misses"
+},
+{
+"ch": 1,
+"pg": 21,
+"lvl": 1,
+"t": "Timely Topics In Obstetrics"
+},
+{
+"ch": 1,
+"pg": 21,
+"lvl": 2,
+"t": "COVID-19 Pandemic"
+},
+{
+"ch": 1,
+"pg": 21,
+"lvl": 2,
+"t": "Maternal Mortality\u2014a Call to Arms"
+},
+{
+"ch": 1,
+"pg": 22,
+"lvl": 2,
+"t": "Opioid Use Disorder"
+},
+{
+"ch": 1,
+"pg": 22,
+"lvl": 2,
+"t": "Advances in Prenatal Genetics"
+},
+{
+"ch": 1,
+"pg": 22,
+"lvl": 2,
+"t": "Placenta Accreta Spectrum"
+},
+{
+"ch": 1,
+"pg": 22,
+"lvl": 2,
+"t": "Progestogens to Prevent Preterm Birth"
+},
+{
+"ch": 2,
+"pg": 27,
+"lvl": 2,
+"t": "Transversalis Fascia and Peritoneum"
+},
+{
+"ch": 2,
+"pg": 27,
+"lvl": 1,
+"t": "Anterior Abdominal Wall"
+},
+{
+"ch": 2,
+"pg": 27,
+"lvl": 2,
+"t": "Skin, Subcutaneous Layer, and Fascia"
+},
+{
+"ch": 2,
+"pg": 28,
+"lvl": 2,
+"t": "Blood Supply and Lymphatics"
+},
+{
+"ch": 2,
+"pg": 29,
+"lvl": 2,
+"t": "Innervation"
+},
+{
+"ch": 2,
+"pg": 29,
+"lvl": 1,
+"t": "Perineum"
+},
+{
+"ch": 2,
+"pg": 29,
+"lvl": 2,
+"t": "Vulva"
+},
+{
+"ch": 2,
+"pg": 29,
+"lvl": 3,
+"t": "Mons Pubis, Labia, and Clitoris"
+},
+{
+"ch": 2,
+"pg": 30,
+"lvl": 3,
+"t": "Vestibule"
+},
+{
+"ch": 2,
+"pg": 31,
+"lvl": 2,
+"t": "Vagina and hymen"
+},
+{
+"ch": 2,
+"pg": 32,
+"lvl": 2,
+"t": "Perineal Body"
+},
+{
+"ch": 2,
+"pg": 32,
+"lvl": 2,
+"t": "Urogenital Triangle"
+},
+{
+"ch": 2,
+"pg": 32,
+"lvl": 3,
+"t": "Superficial Space"
+},
+{
+"ch": 2,
+"pg": 33,
+"lvl": 3,
+"t": "Deep Space"
+},
+{
+"ch": 2,
+"pg": 34,
+"lvl": 2,
+"t": "Pelvic Diaphragm"
+},
+{
+"ch": 2,
+"pg": 34,
+"lvl": 2,
+"t": "Anal Triangle"
+},
+{
+"ch": 2,
+"pg": 35,
+"lvl": 3,
+"t": "Anal Canal"
+},
+{
+"ch": 2,
+"pg": 35,
+"lvl": 3,
+"t": "Anal Sphincter Complex"
+},
+{
+"ch": 2,
+"pg": 36,
+"lvl": 3,
+"t": "Ischioanal Fossae"
+},
+{
+"ch": 2,
+"pg": 36,
+"lvl": 2,
+"t": "Pudendal Nerve"
+},
+{
+"ch": 2,
+"pg": 37,
+"lvl": 1,
+"t": "Internal Generative Organs"
+},
+{
+"ch": 2,
+"pg": 37,
+"lvl": 2,
+"t": "Uterus"
+},
+{
+"ch": 2,
+"pg": 38,
+"lvl": 3,
+"t": "Cervix"
+},
+{
+"ch": 2,
+"pg": 38,
+"lvl": 3,
+"t": "Myometrium and Endometrium"
+},
+{
+"ch": 2,
+"pg": 38,
+"lvl": 3,
+"t": "Ligaments"
+},
+{
+"ch": 2,
+"pg": 38,
+"lvl": 2,
+"t": "Pelvic Blood Supply"
+},
+{
+"ch": 2,
+"pg": 40,
+"lvl": 2,
+"t": "Pelvic Lymphatics"
+},
+{
+"ch": 2,
+"pg": 40,
+"lvl": 2,
+"t": "Pelvic Innervation"
+},
+{
+"ch": 2,
+"pg": 41,
+"lvl": 2,
+"t": "Ovaries"
+},
+{
+"ch": 2,
+"pg": 41,
+"lvl": 2,
+"t": "Fallopian Tubes"
+},
+{
+"ch": 2,
+"pg": 42,
+"lvl": 1,
+"t": "Lower Urinary Tract"
+},
+{
+"ch": 2,
+"pg": 42,
+"lvl": 2,
+"t": "Bladder"
+},
+{
+"ch": 2,
+"pg": 42,
+"lvl": 2,
+"t": "Ureter"
+},
+{
+"ch": 2,
+"pg": 42,
+"lvl": 1,
+"t": "Pelvic Skeletal Anatomy"
+},
+{
+"ch": 2,
+"pg": 42,
+"lvl": 2,
+"t": "Pelvic Bones and Joints"
+},
+{
+"ch": 2,
+"pg": 43,
+"lvl": 2,
+"t": "Planes and Diameters of the Pelvis"
+},
+{
+"ch": 2,
+"pg": 43,
+"lvl": 3,
+"t": "Pelvic Inlet"
+},
+{
+"ch": 2,
+"pg": 43,
+"lvl": 3,
+"t": "Midpelvis and Pelvic Outlet"
+},
+{
+"ch": 2,
+"pg": 43,
+"lvl": 2,
+"t": "Pelvic Shapes"
+},
+{
+"ch": 3,
+"pg": 46,
+"lvl": 2,
+"t": "Genital Tract"
+},
+{
+"ch": 3,
+"pg": 46,
+"lvl": 1,
+"t": "Genitourinary Tract Development"
+},
+{
+"ch": 3,
+"pg": 46,
+"lvl": 2,
+"t": "Urinary System"
+},
+{
+"ch": 3,
+"pg": 48,
+"lvl": 2,
+"t": "Gonads"
+},
+{
+"ch": 3,
+"pg": 48,
+"lvl": 2,
+"t": "External Genitalia"
+},
+{
+"ch": 3,
+"pg": 49,
+"lvl": 1,
+"t": "Sexual"
+},
+{
+"ch": 3,
+"pg": 49,
+"lvl": 1,
+"t": "Differentiation"
+},
+{
+"ch": 3,
+"pg": 50,
+"lvl": 1,
+"t": "Disorders Of Sex Development"
+},
+{
+"ch": 3,
+"pg": 51,
+"lvl": 2,
+"t": "Germ Cell Cancer"
+},
+{
+"ch": 3,
+"pg": 51,
+"lvl": 2,
+"t": "Sex Chromosome DSD"
+},
+{
+"ch": 3,
+"pg": 51,
+"lvl": 3,
+"t": "Turner Syndrome"
+},
+{
+"ch": 3,
+"pg": 52,
+"lvl": 3,
+"t": "Klinefelter Syndrome"
+},
+{
+"ch": 3,
+"pg": 52,
+"lvl": 3,
+"t": "47,XXX and 47,XYY Karyotypes"
+},
+{
+"ch": 3,
+"pg": 52,
+"lvl": 1,
+"t": "46,Xy Dsd"
+},
+{
+"ch": 3,
+"pg": 52,
+"lvl": 3,
+"t": "46,XY Gonadal Dysgenesis"
+},
+{
+"ch": 3,
+"pg": 52,
+"lvl": 3,
+"t": "Abnormal Androgen Production or Action"
+},
+{
+"ch": 3,
+"pg": 53,
+"lvl": 1,
+"t": "46,Xx Dsd"
+},
+{
+"ch": 3,
+"pg": 53,
+"lvl": 3,
+"t": "Abnormal Ovarian Development"
+},
+{
+"ch": 3,
+"pg": 54,
+"lvl": 2,
+"t": "Gender Assignment"
+},
+{
+"ch": 3,
+"pg": 54,
+"lvl": 1,
+"t": "Bladder And Perineal Abnormalities"
+},
+{
+"ch": 3,
+"pg": 55,
+"lvl": 1,
+"t": "M\u00fcllerian Abnormalities"
+},
+{
+"ch": 3,
+"pg": 55,
+"lvl": 2,
+"t": "Comorbid Renal Anomalies"
+},
+{
+"ch": 3,
+"pg": 55,
+"lvl": 2,
+"t": "M\u00fcllerian Agenesis (Class I)"
+},
+{
+"ch": 3,
+"pg": 55,
+"lvl": 2,
+"t": "Vaginal Abnormalities"
+},
+{
+"ch": 3,
+"pg": 56,
+"lvl": 2,
+"t": "Cervical Abnormalities"
+},
+{
+"ch": 3,
+"pg": 57,
+"lvl": 3,
+"t": "Unicornuate Uterus (Class II)"
+},
+{
+"ch": 3,
+"pg": 58,
+"lvl": 3,
+"t": "Uterine Didelphys (Class III)"
+},
+{
+"ch": 3,
+"pg": 58,
+"lvl": 3,
+"t": "Bicornuate Uterus (Class IV)"
+},
+{
+"ch": 3,
+"pg": 59,
+"lvl": 3,
+"t": "Septate Uterus (Class V)"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 3,
+"t": "Arcuate Uterus (Class VI)"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 3,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 3,
+"t": "Treatment with Cerclage"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 2,
+"t": "Diethylstilbestrol-related"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 2,
+"t": "Abnormalities (Class VII)"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 2,
+"t": "Fallopian Tube Abnormalities"
+},
+{
+"ch": 3,
+"pg": 60,
+"lvl": 1,
+"t": "Uterine Flexion"
+},
+{
+"ch": 4,
+"pg": 66,
+"lvl": 1,
+"t": "Reproductive Tract"
+},
+{
+"ch": 4,
+"pg": 66,
+"lvl": 2,
+"t": "Uterus"
+},
+{
+"ch": 4,
+"pg": 67,
+"lvl": 3,
+"t": "Uterine Shape and Position"
+},
+{
+"ch": 4,
+"pg": 67,
+"lvl": 3,
+"t": "Uterine Contractility"
+},
+{
+"ch": 4,
+"pg": 67,
+"lvl": 3,
+"t": "Uteroplacental Blood Flow"
+},
+{
+"ch": 4,
+"pg": 67,
+"lvl": 3,
+"t": "Uteroplacental Blood Flow Regulation"
+},
+{
+"ch": 4,
+"pg": 68,
+"lvl": 2,
+"t": "Cervix"
+},
+{
+"ch": 4,
+"pg": 68,
+"lvl": 2,
+"t": "Ovaries"
+},
+{
+"ch": 4,
+"pg": 69,
+"lvl": 3,
+"t": "Relaxin"
+},
+{
+"ch": 4,
+"pg": 69,
+"lvl": 3,
+"t": "Theca-Lutein Cysts"
+},
+{
+"ch": 4,
+"pg": 69,
+"lvl": 2,
+"t": "Fallopian Tubes"
+},
+{
+"ch": 4,
+"pg": 69,
+"lvl": 3,
+"t": "Pelvic Organ Prolapse"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 1,
+"t": "Breasts"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 1,
+"t": "Skin"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 2,
+"t": "Abdominal Wall"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 2,
+"t": "Vascular Changes"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 2,
+"t": "Hair Changes"
+},
+{
+"ch": 4,
+"pg": 70,
+"lvl": 1,
+"t": "Metabolic Changes"
+},
+{
+"ch": 4,
+"pg": 71,
+"lvl": 2,
+"t": "Water Metabolism"
+},
+{
+"ch": 4,
+"pg": 72,
+"lvl": 2,
+"t": "Protein Metabolism"
+},
+{
+"ch": 4,
+"pg": 72,
+"lvl": 2,
+"t": "Carbohydrate Metabolism"
+},
+{
+"ch": 4,
+"pg": 73,
+"lvl": 2,
+"t": "Leptin"
+},
+{
+"ch": 4,
+"pg": 73,
+"lvl": 2,
+"t": "Other Adipocytokines"
+},
+{
+"ch": 4,
+"pg": 73,
+"lvl": 2,
+"t": "Electrolyte and Mineral Metabolism"
+},
+{
+"ch": 4,
+"pg": 74,
+"lvl": 1,
+"t": "Hematological Changes"
+},
+{
+"ch": 4,
+"pg": 74,
+"lvl": 2,
+"t": "Blood Volume"
+},
+{
+"ch": 4,
+"pg": 75,
+"lvl": 2,
+"t": "Iron Metabolism"
+},
+{
+"ch": 4,
+"pg": 75,
+"lvl": 2,
+"t": "Immunological Functions"
+},
+{
+"ch": 4,
+"pg": 76,
+"lvl": 2,
+"t": "Leukocytes and Lymphocytes"
+},
+{
+"ch": 4,
+"pg": 76,
+"lvl": 2,
+"t": "Inflammatory Markers"
+},
+{
+"ch": 4,
+"pg": 76,
+"lvl": 2,
+"t": "Coagulation and Fibrinolysis"
+},
+{
+"ch": 4,
+"pg": 77,
+"lvl": 2,
+"t": "Regulatory Proteins"
+},
+{
+"ch": 4,
+"pg": 77,
+"lvl": 2,
+"t": "Platelets"
+},
+{
+"ch": 4,
+"pg": 77,
+"lvl": 1,
+"t": "Cardiovascular System"
+},
+{
+"ch": 4,
+"pg": 77,
+"lvl": 2,
+"t": "Heart"
+},
+{
+"ch": 4,
+"pg": 78,
+"lvl": 2,
+"t": "Cardiac Output"
+},
+{
+"ch": 4,
+"pg": 79,
+"lvl": 2,
+"t": "Hemodynamic Function in Late Pregnancy"
+},
+{
+"ch": 4,
+"pg": 79,
+"lvl": 2,
+"t": "Circulation and Blood Pressure"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Renin, Angiotensin II, and Plasma Volume"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Cardiac Natriuretic Peptides"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Prostaglandins"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Endothelin"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Nitric Oxide"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 1,
+"t": "Respiratory Tract"
+},
+{
+"ch": 4,
+"pg": 80,
+"lvl": 2,
+"t": "Pulmonary Function"
+},
+{
+"ch": 4,
+"pg": 82,
+"lvl": 2,
+"t": "Oxygen Delivery"
+},
+{
+"ch": 4,
+"pg": 82,
+"lvl": 1,
+"t": "Urinary System"
+},
+{
+"ch": 4,
+"pg": 82,
+"lvl": 2,
+"t": "Kidney"
+},
+{
+"ch": 4,
+"pg": 83,
+"lvl": 2,
+"t": "Renal Function Tests"
+},
+{
+"ch": 4,
+"pg": 83,
+"lvl": 2,
+"t": "Urinalysis"
+},
+{
+"ch": 4,
+"pg": 83,
+"lvl": 3,
+"t": "Measuring Urine Protein"
+},
+{
+"ch": 4,
+"pg": 84,
+"lvl": 2,
+"t": "Ureters"
+},
+{
+"ch": 4,
+"pg": 84,
+"lvl": 2,
+"t": "Bladder"
+},
+{
+"ch": 4,
+"pg": 85,
+"lvl": 1,
+"t": "Gastrointestinal Tract"
+},
+{
+"ch": 4,
+"pg": 85,
+"lvl": 2,
+"t": "Liver"
+},
+{
+"ch": 4,
+"pg": 85,
+"lvl": 2,
+"t": "Gallbladder"
+},
+{
+"ch": 4,
+"pg": 85,
+"lvl": 1,
+"t": "Endocrine System"
+},
+{
+"ch": 4,
+"pg": 85,
+"lvl": 2,
+"t": "Pituitary Gland"
+},
+{
+"ch": 4,
+"pg": 86,
+"lvl": 2,
+"t": "Thyroid Gland"
+},
+{
+"ch": 4,
+"pg": 87,
+"lvl": 3,
+"t": "Thyroid Function Tests"
+},
+{
+"ch": 4,
+"pg": 87,
+"lvl": 3,
+"t": "Iodine Status"
+},
+{
+"ch": 4,
+"pg": 88,
+"lvl": 2,
+"t": "Parathyroid Glands"
+},
+{
+"ch": 4,
+"pg": 88,
+"lvl": 2,
+"t": "Adrenal Glands"
+},
+{
+"ch": 4,
+"pg": 88,
+"lvl": 3,
+"t": "Cortisol"
+},
+{
+"ch": 4,
+"pg": 88,
+"lvl": 3,
+"t": "Aldosterone"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 3,
+"t": "Deoxycorticosterone"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 3,
+"t": "Androgens"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 1,
+"t": "Musculoskeletal System"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 1,
+"t": "Central Nervous System"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 2,
+"t": "Memory"
+},
+{
+"ch": 4,
+"pg": 89,
+"lvl": 2,
+"t": "Eyes"
+},
+{
+"ch": 4,
+"pg": 90,
+"lvl": 2,
+"t": "Sleep"
+},
+{
+"ch": 5,
+"pg": 97,
+"lvl": 1,
+"t": "Ovarian-Endometrial Cycle"
+},
+{
+"ch": 5,
+"pg": 97,
+"lvl": 2,
+"t": "Ovulation"
+},
+{
+"ch": 5,
+"pg": 99,
+"lvl": 1,
+"t": "Decidua"
+},
+{
+"ch": 5,
+"pg": 99,
+"lvl": 2,
+"t": "Decidual Structure"
+},
+{
+"ch": 5,
+"pg": 99,
+"lvl": 2,
+"t": "Decidual Histology"
+},
+{
+"ch": 5,
+"pg": 100,
+"lvl": 2,
+"t": "Decidual Prolactin"
+},
+{
+"ch": 5,
+"pg": 100,
+"lvl": 1,
+"t": "Implantation And Early Trophoblast"
+},
+{
+"ch": 5,
+"pg": 100,
+"lvl": 1,
+"t": "Formation"
+},
+{
+"ch": 5,
+"pg": 100,
+"lvl": 2,
+"t": "Fertilization"
+},
+{
+"ch": 5,
+"pg": 101,
+"lvl": 2,
+"t": "Blastocyst"
+},
+{
+"ch": 5,
+"pg": 101,
+"lvl": 2,
+"t": "Implantation"
+},
+{
+"ch": 5,
+"pg": 101,
+"lvl": 2,
+"t": "Trophoblast Development"
+},
+{
+"ch": 5,
+"pg": 102,
+"lvl": 2,
+"t": "Early Invasion"
+},
+{
+"ch": 5,
+"pg": 103,
+"lvl": 2,
+"t": "Chorionic Villi"
+},
+{
+"ch": 5,
+"pg": 104,
+"lvl": 1,
+"t": "Placenta And Chorion"
+},
+{
+"ch": 5,
+"pg": 104,
+"lvl": 2,
+"t": "Chorion Development"
+},
+{
+"ch": 5,
+"pg": 104,
+"lvl": 2,
+"t": "Regulators of Trophoblast Invasion"
+},
+{
+"ch": 5,
+"pg": 104,
+"lvl": 3,
+"t": "Endometrial Invasion"
+},
+{
+"ch": 5,
+"pg": 105,
+"lvl": 2,
+"t": "Spiral Artery Invasion"
+},
+{
+"ch": 5,
+"pg": 105,
+"lvl": 2,
+"t": "Villus Branching"
+},
+{
+"ch": 5,
+"pg": 105,
+"lvl": 2,
+"t": "Placental Growth and Maturation"
+},
+{
+"ch": 5,
+"pg": 106,
+"lvl": 2,
+"t": "Placental Circulation"
+},
+{
+"ch": 5,
+"pg": 107,
+"lvl": 3,
+"t": "Fetal Circulation"
+},
+{
+"ch": 5,
+"pg": 107,
+"lvl": 3,
+"t": "Maternal Circulation"
+},
+{
+"ch": 5,
+"pg": 108,
+"lvl": 2,
+"t": "Breaks in the Placental \u201cBarrier\u201d"
+},
+{
+"ch": 5,
+"pg": 108,
+"lvl": 2,
+"t": "Maternal-Fetal Interface"
+},
+{
+"ch": 5,
+"pg": 108,
+"lvl": 3,
+"t": "Immunogenicity of the Trophoblasts"
+},
+{
+"ch": 5,
+"pg": 108,
+"lvl": 3,
+"t": "Decidual Immune Cells"
+},
+{
+"ch": 5,
+"pg": 109,
+"lvl": 1,
+"t": "Amnion"
+},
+{
+"ch": 5,
+"pg": 109,
+"lvl": 2,
+"t": "Amnion Development"
+},
+{
+"ch": 5,
+"pg": 109,
+"lvl": 2,
+"t": "Amnion Cell Histogenesis"
+},
+{
+"ch": 5,
+"pg": 109,
+"lvl": 3,
+"t": "Amnion Epithelial Cells"
+},
+{
+"ch": 5,
+"pg": 110,
+"lvl": 3,
+"t": "Amnion Mesenchymal Cells"
+},
+{
+"ch": 5,
+"pg": 110,
+"lvl": 2,
+"t": "Tensile Strength"
+},
+{
+"ch": 5,
+"pg": 110,
+"lvl": 2,
+"t": "Metabolic Functions"
+},
+{
+"ch": 5,
+"pg": 110,
+"lvl": 1,
+"t": "Umbilical Cord"
+},
+{
+"ch": 5,
+"pg": 110,
+"lvl": 1,
+"t": "Placental Hormones"
+},
+{
+"ch": 5,
+"pg": 111,
+"lvl": 3,
+"t": "Biosynthesis"
+},
+{
+"ch": 5,
+"pg": 112,
+"lvl": 3,
+"t": "Concentrations in Serum and Urine"
+},
+{
+"ch": 5,
+"pg": 112,
+"lvl": 3,
+"t": "hCG Regulation"
+},
+{
+"ch": 5,
+"pg": 112,
+"lvl": 3,
+"t": "Biological Functions"
+},
+{
+"ch": 5,
+"pg": 113,
+"lvl": 3,
+"t": "Abnormally High or Low Levels"
+},
+{
+"ch": 5,
+"pg": 113,
+"lvl": 2,
+"t": "Human Placental Lactogen"
+},
+{
+"ch": 5,
+"pg": 113,
+"lvl": 3,
+"t": "Metabolic Actions"
+},
+{
+"ch": 5,
+"pg": 113,
+"lvl": 2,
+"t": "Other Placental Protein Hormones"
+},
+{
+"ch": 5,
+"pg": 113,
+"lvl": 3,
+"t": "Hypothalamic-Like Releasing Hormones"
+},
+{
+"ch": 5,
+"pg": 114,
+"lvl": 3,
+"t": "Pituitary-Like Hormones"
+},
+{
+"ch": 5,
+"pg": 114,
+"lvl": 3,
+"t": "Relaxin"
+},
+{
+"ch": 5,
+"pg": 114,
+"lvl": 3,
+"t": "Parathyroid Hormone-Related Protein"
+},
+{
+"ch": 5,
+"pg": 114,
+"lvl": 3,
+"t": "Leptin"
+},
+{
+"ch": 5,
+"pg": 115,
+"lvl": 3,
+"t": "Neuropeptide Y"
+},
+{
+"ch": 5,
+"pg": 115,
+"lvl": 3,
+"t": "Transforming Growth Factor Beta Superfamily"
+},
+{
+"ch": 5,
+"pg": 115,
+"lvl": 2,
+"t": "Placental Progesterone Production"
+},
+{
+"ch": 5,
+"pg": 116,
+"lvl": 2,
+"t": "Placental Estrogen Production"
+},
+{
+"ch": 5,
+"pg": 116,
+"lvl": 3,
+"t": "Directional Secretion"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 1,
+"t": "Fetal Adrenal Gland\u2013Placental"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 1,
+"t": "Interactions"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 2,
+"t": "Placental Estriol Synthesis"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 2,
+"t": "Fetal Adrenal Steroid Precursor"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 2,
+"t": "Fetal Conditions Affecting Estrogen"
+},
+{
+"ch": 5,
+"pg": 117,
+"lvl": 2,
+"t": "Production"
+},
+{
+"ch": 5,
+"pg": 118,
+"lvl": 2,
+"t": "Maternal Conditions Affecting"
+},
+{
+"ch": 5,
+"pg": 118,
+"lvl": 2,
+"t": "Estrogen Production"
+},
+{
+"ch": 6,
+"pg": 122,
+"lvl": 1,
+"t": "Normal Placenta"
+},
+{
+"ch": 6,
+"pg": 123,
+"lvl": 1,
+"t": "Shape And Size Variants"
+},
+{
+"ch": 6,
+"pg": 124,
+"lvl": 1,
+"t": "Extrachorial Placentation"
+},
+{
+"ch": 6,
+"pg": 124,
+"lvl": 1,
+"t": "Circulatory Disturbances"
+},
+{
+"ch": 6,
+"pg": 125,
+"lvl": 2,
+"t": "Maternal Blood Flow Disruption"
+},
+{
+"ch": 6,
+"pg": 125,
+"lvl": 3,
+"t": "Subchorionic Fibrin Deposition"
+},
+{
+"ch": 6,
+"pg": 125,
+"lvl": 3,
+"t": "Perivillous Fibrin Deposition"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Intervillous Thrombus"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Infarction"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Hematoma"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 2,
+"t": "Fetal Blood Flow Disruption"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Fetal Vascular Malperfusion"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Villous Vascular Lesions"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 3,
+"t": "Subamnionic Hematoma"
+},
+{
+"ch": 6,
+"pg": 126,
+"lvl": 1,
+"t": "Placental Calcification"
+},
+{
+"ch": 6,
+"pg": 127,
+"lvl": 1,
+"t": "Placental Tumors"
+},
+{
+"ch": 6,
+"pg": 127,
+"lvl": 2,
+"t": "Chorioangioma"
+},
+{
+"ch": 6,
+"pg": 127,
+"lvl": 2,
+"t": "Metastatic Tumors"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 1,
+"t": "Amniochorion"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 2,
+"t": "Chorioamnionitis"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 2,
+"t": "Other Membrane Abnormalities"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 1,
+"t": "Umbilical Cord"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 2,
+"t": "Length"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 2,
+"t": "Coiling"
+},
+{
+"ch": 6,
+"pg": 128,
+"lvl": 2,
+"t": "Vessel Number"
+},
+{
+"ch": 6,
+"pg": 129,
+"lvl": 2,
+"t": "Remnants and Cysts"
+},
+{
+"ch": 6,
+"pg": 129,
+"lvl": 2,
+"t": "Insertion"
+},
+{
+"ch": 6,
+"pg": 130,
+"lvl": 3,
+"t": "Vasa Previa"
+},
+{
+"ch": 6,
+"pg": 131,
+"lvl": 2,
+"t": "Knots, Strictures, and Loops"
+},
+{
+"ch": 6,
+"pg": 131,
+"lvl": 2,
+"t": "Vascular"
+},
+{
+"ch": 7,
+"pg": 136,
+"lvl": 1,
+"t": "Gestational Age"
+},
+{
+"ch": 7,
+"pg": 137,
+"lvl": 2,
+"t": "Naegele Rule"
+},
+{
+"ch": 7,
+"pg": 137,
+"lvl": 1,
+"t": "Embryonic Development"
+},
+{
+"ch": 7,
+"pg": 137,
+"lvl": 2,
+"t": "Zygote and Blastocyst Development"
+},
+{
+"ch": 7,
+"pg": 137,
+"lvl": 2,
+"t": "Embryonic Period"
+},
+{
+"ch": 7,
+"pg": 139,
+"lvl": 1,
+"t": "Fetal Development And Physiology"
+},
+{
+"ch": 7,
+"pg": 139,
+"lvl": 2,
+"t": "Fetal Period Epochs"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "12 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "16 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "20 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "24 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "28 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "32 and 36 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "40 Gestational Weeks"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 2,
+"t": "Central Nervous System Development"
+},
+{
+"ch": 7,
+"pg": 140,
+"lvl": 3,
+"t": "Brain Development"
+},
+{
+"ch": 7,
+"pg": 141,
+"lvl": 3,
+"t": "Spinal Cord"
+},
+{
+"ch": 7,
+"pg": 141,
+"lvl": 2,
+"t": "Cardiovascular System"
+},
+{
+"ch": 7,
+"pg": 141,
+"lvl": 3,
+"t": "Fetal Circulation"
+},
+{
+"ch": 7,
+"pg": 143,
+"lvl": 3,
+"t": "Circulatory Changes at Birth"
+},
+{
+"ch": 7,
+"pg": 143,
+"lvl": 3,
+"t": "Fetoplacental Blood Volume"
+},
+{
+"ch": 7,
+"pg": 143,
+"lvl": 2,
+"t": "Hemopoiesis"
+},
+{
+"ch": 7,
+"pg": 144,
+"lvl": 3,
+"t": "Fetal Hemoglobin"
+},
+{
+"ch": 7,
+"pg": 145,
+"lvl": 3,
+"t": "Coagulation Factors"
+},
+{
+"ch": 7,
+"pg": 145,
+"lvl": 3,
+"t": "Plasma Proteins"
+},
+{
+"ch": 7,
+"pg": 145,
+"lvl": 2,
+"t": "Respiratory System"
+},
+{
+"ch": 7,
+"pg": 145,
+"lvl": 3,
+"t": "Anatomical Maturation"
+},
+{
+"ch": 7,
+"pg": 146,
+"lvl": 3,
+"t": "Pulmonary Surfactant"
+},
+{
+"ch": 7,
+"pg": 146,
+"lvl": 3,
+"t": "Breathing"
+},
+{
+"ch": 7,
+"pg": 146,
+"lvl": 2,
+"t": "Digestive System"
+},
+{
+"ch": 7,
+"pg": 147,
+"lvl": 3,
+"t": "Meconium"
+},
+{
+"ch": 7,
+"pg": 147,
+"lvl": 3,
+"t": "Liver"
+},
+{
+"ch": 7,
+"pg": 147,
+"lvl": 3,
+"t": "Pancreas"
+},
+{
+"ch": 7,
+"pg": 148,
+"lvl": 2,
+"t": "Urinary System"
+},
+{
+"ch": 7,
+"pg": 148,
+"lvl": 3,
+"t": "Pituitary Gland"
+},
+{
+"ch": 7,
+"pg": 148,
+"lvl": 3,
+"t": "Thyroid Gland"
+},
+{
+"ch": 7,
+"pg": 149,
+"lvl": 3,
+"t": "Adrenal Glands"
+},
+{
+"ch": 7,
+"pg": 149,
+"lvl": 3,
+"t": "Immunoglobulin G"
+},
+{
+"ch": 7,
+"pg": 149,
+"lvl": 3,
+"t": "Immunoglobulins M and A"
+},
+{
+"ch": 7,
+"pg": 149,
+"lvl": 3,
+"t": "Lymphocytes and Monocytes"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 2,
+"t": "Musculoskeletal System"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 1,
+"t": "Energy And Nutrition"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 2,
+"t": "Glucose and Fetal Growth"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 3,
+"t": "Glucose Transport"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 3,
+"t": "Fetal Macrosomia"
+},
+{
+"ch": 7,
+"pg": 150,
+"lvl": 2,
+"t": "Leptin"
+},
+{
+"ch": 7,
+"pg": 151,
+"lvl": 2,
+"t": "Free Fatty Acids and Triglycerides"
+},
+{
+"ch": 7,
+"pg": 151,
+"lvl": 2,
+"t": "Amino Acids"
+},
+{
+"ch": 7,
+"pg": 151,
+"lvl": 2,
+"t": "Proteins"
+},
+{
+"ch": 7,
+"pg": 151,
+"lvl": 2,
+"t": "Ions and Trace Metals"
+},
+{
+"ch": 7,
+"pg": 151,
+"lvl": 3,
+"t": "Placental Sequestration of Heavy Metals"
+},
+{
+"ch": 7,
+"pg": 152,
+"lvl": 2,
+"t": "Vitamins"
+},
+{
+"ch": 7,
+"pg": 152,
+"lvl": 1,
+"t": "Placental Role In Embryofetal"
+},
+{
+"ch": 7,
+"pg": 152,
+"lvl": 1,
+"t": "Development"
+},
+{
+"ch": 7,
+"pg": 152,
+"lvl": 2,
+"t": "Placental Transfer"
+},
+{
+"ch": 7,
+"pg": 152,
+"lvl": 3,
+"t": "Mechanisms of Transfer"
+},
+{
+"ch": 7,
+"pg": 153,
+"lvl": 3,
+"t": "Transfer of Oxygen and Carbon Dioxide"
+},
+{
+"ch": 8,
+"pg": 159,
+"lvl": 1,
+"t": "Teratology"
+},
+{
+"ch": 8,
+"pg": 160,
+"lvl": 2,
+"t": "Criteria for Determining"
+},
+{
+"ch": 8,
+"pg": 160,
+"lvl": 2,
+"t": "Teratogenicity"
+},
+{
+"ch": 8,
+"pg": 161,
+"lvl": 2,
+"t": "Studies in Pregnant Women"
+},
+{
+"ch": 8,
+"pg": 161,
+"lvl": 3,
+"t": "Case Reports and Series"
+},
+{
+"ch": 8,
+"pg": 161,
+"lvl": 3,
+"t": "Case-control Studies"
+},
+{
+"ch": 8,
+"pg": 162,
+"lvl": 3,
+"t": "Cohort Studies"
+},
+{
+"ch": 8,
+"pg": 162,
+"lvl": 3,
+"t": "Pregnancy Registries"
+},
+{
+"ch": 8,
+"pg": 162,
+"lvl": 1,
+"t": "Counseling For Medication Exposure"
+},
+{
+"ch": 8,
+"pg": 162,
+"lvl": 2,
+"t": "Labeling Requirements"
+},
+{
+"ch": 8,
+"pg": 162,
+"lvl": 2,
+"t": "Presenting Risk Information"
+},
+{
+"ch": 8,
+"pg": 163,
+"lvl": 1,
+"t": "Teratogenic And Fetotoxic Agents"
+},
+{
+"ch": 8,
+"pg": 163,
+"lvl": 2,
+"t": "Alcohol"
+},
+{
+"ch": 8,
+"pg": 165,
+"lvl": 2,
+"t": "Antiepileptic Medications"
+},
+{
+"ch": 8,
+"pg": 165,
+"lvl": 2,
+"t": "Angiotensin-converting Enzyme Inhibitors"
+},
+{
+"ch": 8,
+"pg": 165,
+"lvl": 2,
+"t": "and Receptor Blocking Drugs"
+},
+{
+"ch": 8,
+"pg": 165,
+"lvl": 2,
+"t": "Antifungal Medications"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 2,
+"t": "Antiinflammatory Agents"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 3,
+"t": "Nonsteroidal Antiinflammatory Drugs"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 3,
+"t": "Leflunomide"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 2,
+"t": "Antimicrobial and Antiviral Drugs"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 3,
+"t": "Nitrofurantoin"
+},
+{
+"ch": 8,
+"pg": 166,
+"lvl": 3,
+"t": "Sulfonamides"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Tetracyclines"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Ribavirin"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 2,
+"t": "Antineoplastic Agents"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Cyclophosphamide"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Methotrexate"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Tamoxifen"
+},
+{
+"ch": 8,
+"pg": 167,
+"lvl": 3,
+"t": "Trastuzumab"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 2,
+"t": "Immunosuppressant Medications"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 3,
+"t": "Corticosteroids"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 3,
+"t": "Mycophenolate Mofetil"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 2,
+"t": "Lead"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 2,
+"t": "Mercury"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 2,
+"t": "Psychiatric Medications"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 3,
+"t": "Antipsychotic Medications"
+},
+{
+"ch": 8,
+"pg": 168,
+"lvl": 3,
+"t": "Lithium"
+},
+{
+"ch": 8,
+"pg": 169,
+"lvl": 3,
+"t": "Selective Serotonin- and Norepinephrine-reuptake"
+},
+{
+"ch": 8,
+"pg": 169,
+"lvl": 3,
+"t": "Inhibitors"
+},
+{
+"ch": 8,
+"pg": 169,
+"lvl": 2,
+"t": "Retinoids"
+},
+{
+"ch": 8,
+"pg": 169,
+"lvl": 3,
+"t": "Acitretin"
+},
+{
+"ch": 8,
+"pg": 169,
+"lvl": 3,
+"t": "Bexarotene"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 3,
+"t": "Isotretinoin"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 3,
+"t": "Topical Retinoids"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 3,
+"t": "Vitamin A"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 2,
+"t": "Sex Hormones"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 2,
+"t": "Thalidomide and Analogues"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 2,
+"t": "Thyroid Medications"
+},
+{
+"ch": 8,
+"pg": 170,
+"lvl": 3,
+"t": "Methimazole"
+},
+{
+"ch": 8,
+"pg": 171,
+"lvl": 3,
+"t": "Radioiodine"
+},
+{
+"ch": 8,
+"pg": 171,
+"lvl": 2,
+"t": "Warfarin"
+},
+{
+"ch": 8,
+"pg": 171,
+"lvl": 2,
+"t": "Tobacco"
+},
+{
+"ch": 8,
+"pg": 172,
+"lvl": 2,
+"t": "Herbal Medicinal Products"
+},
+{
+"ch": 8,
+"pg": 172,
+"lvl": 2,
+"t": "Drugs of Abuse"
+},
+{
+"ch": 8,
+"pg": 172,
+"lvl": 3,
+"t": "Cocaine"
+},
+{
+"ch": 8,
+"pg": 172,
+"lvl": 3,
+"t": "Marijuana"
+},
+{
+"ch": 8,
+"pg": 172,
+"lvl": 3,
+"t": "Methamphetamine"
+},
+{
+"ch": 8,
+"pg": 173,
+"lvl": 3,
+"t": "Opioids"
+},
+{
+"ch": 8,
+"pg": 174,
+"lvl": 3,
+"t": "Miscellaneous Drugs"
+},
+{
+"ch": 9,
+"pg": 180,
+"lvl": 1,
+"t": "Counseling Session"
+},
+{
+"ch": 9,
+"pg": 180,
+"lvl": 2,
+"t": "The Fourth Trimester"
+},
+{
+"ch": 9,
+"pg": 180,
+"lvl": 1,
+"t": "Medical History"
+},
+{
+"ch": 9,
+"pg": 180,
+"lvl": 2,
+"t": "Diabetes Mellitus"
+},
+{
+"ch": 9,
+"pg": 181,
+"lvl": 2,
+"t": "Epilepsy"
+},
+{
+"ch": 9,
+"pg": 181,
+"lvl": 2,
+"t": "Immunizations"
+},
+{
+"ch": 9,
+"pg": 182,
+"lvl": 1,
+"t": "Genetic Diseases"
+},
+{
+"ch": 9,
+"pg": 182,
+"lvl": 2,
+"t": "Family History"
+},
+{
+"ch": 9,
+"pg": 183,
+"lvl": 2,
+"t": "Neural-Tube Defects"
+},
+{
+"ch": 9,
+"pg": 183,
+"lvl": 2,
+"t": "Phenylketonuria"
+},
+{
+"ch": 9,
+"pg": 183,
+"lvl": 2,
+"t": "Individuals of Eastern European"
+},
+{
+"ch": 9,
+"pg": 183,
+"lvl": 2,
+"t": "Jewish Descent"
+},
+{
+"ch": 9,
+"pg": 183,
+"lvl": 1,
+"t": "Reproductive History"
+},
+{
+"ch": 9,
+"pg": 184,
+"lvl": 2,
+"t": "Maternal Age"
+},
+{
+"ch": 9,
+"pg": 184,
+"lvl": 3,
+"t": "Assisted Reproductive Technologies"
+},
+{
+"ch": 9,
+"pg": 184,
+"lvl": 2,
+"t": "Paternal Age"
+},
+{
+"ch": 9,
+"pg": 184,
+"lvl": 1,
+"t": "Social History"
+},
+{
+"ch": 9,
+"pg": 184,
+"lvl": 2,
+"t": "Recreational Drugs and Smoking"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "Environmental Exposures"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "Diet"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "Exercise"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "Intimate-Partner Violence"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "Lesbian, Gay, Bisexual, Transgender,"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 2,
+"t": "and Queer Individuals"
+},
+{
+"ch": 9,
+"pg": 185,
+"lvl": 1,
+"t": "Screening Tests"
+},
+{
+"ch": 10,
+"pg": 190,
+"lvl": 2,
+"t": "Prenatal Care Effectiveness"
+},
+{
+"ch": 10,
+"pg": 190,
+"lvl": 1,
+"t": "Prenatal Care In The United States"
+},
+{
+"ch": 10,
+"pg": 191,
+"lvl": 1,
+"t": "Diagnosis Of Pregnancy"
+},
+{
+"ch": 10,
+"pg": 191,
+"lvl": 2,
+"t": "Pregnancy Tests"
+},
+{
+"ch": 10,
+"pg": 191,
+"lvl": 3,
+"t": "Measurement of hCG"
+},
+{
+"ch": 10,
+"pg": 191,
+"lvl": 3,
+"t": "Home Pregnancy Tests"
+},
+{
+"ch": 10,
+"pg": 192,
+"lvl": 2,
+"t": "Sonographic Recognition of Pregnancy"
+},
+{
+"ch": 10,
+"pg": 192,
+"lvl": 1,
+"t": "Initial Prenatal Evaluation"
+},
+{
+"ch": 10,
+"pg": 192,
+"lvl": 2,
+"t": "Prenatal Record"
+},
+{
+"ch": 10,
+"pg": 193,
+"lvl": 3,
+"t": "Normal Pregnancy Duration"
+},
+{
+"ch": 10,
+"pg": 194,
+"lvl": 3,
+"t": "Trimesters"
+},
+{
+"ch": 10,
+"pg": 194,
+"lvl": 3,
+"t": "Previous and Current Health Status"
+},
+{
+"ch": 10,
+"pg": 195,
+"lvl": 2,
+"t": "Clinical Evaluation"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 3,
+"t": "Gestational Age Assessment"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 2,
+"t": "Laboratory Tests"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 3,
+"t": "Cervical Infections"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 2,
+"t": "Pregnancy Risk Assessment"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 1,
+"t": "Subsequent Prenatal Visits"
+},
+{
+"ch": 10,
+"pg": 196,
+"lvl": 2,
+"t": "Prenatal Surveillance"
+},
+{
+"ch": 10,
+"pg": 197,
+"lvl": 3,
+"t": "Fundal Height"
+},
+{
+"ch": 10,
+"pg": 197,
+"lvl": 3,
+"t": "Fetal Heart Sounds"
+},
+{
+"ch": 10,
+"pg": 197,
+"lvl": 2,
+"t": "Subsequent Laboratory Tests"
+},
+{
+"ch": 10,
+"pg": 198,
+"lvl": 3,
+"t": "Group B Streptococcal Infection"
+},
+{
+"ch": 10,
+"pg": 198,
+"lvl": 3,
+"t": "Gestational Diabetes"
+},
+{
+"ch": 10,
+"pg": 198,
+"lvl": 3,
+"t": "Genetic Screening"
+},
+{
+"ch": 10,
+"pg": 198,
+"lvl": 1,
+"t": "Nutritional Counseling"
+},
+{
+"ch": 10,
+"pg": 198,
+"lvl": 2,
+"t": "Weight Gain Recommendations"
+},
+{
+"ch": 10,
+"pg": 199,
+"lvl": 2,
+"t": "Severe Undernutrition"
+},
+{
+"ch": 10,
+"pg": 199,
+"lvl": 2,
+"t": "Weight Retention After Pregnancy"
+},
+{
+"ch": 10,
+"pg": 199,
+"lvl": 2,
+"t": "Dietary Reference Intakes\u2014Recommended"
+},
+{
+"ch": 10,
+"pg": 199,
+"lvl": 2,
+"t": "Allowances"
+},
+{
+"ch": 10,
+"pg": 199,
+"lvl": 2,
+"t": "Calories"
+},
+{
+"ch": 10,
+"pg": 200,
+"lvl": 2,
+"t": "Protein"
+},
+{
+"ch": 10,
+"pg": 200,
+"lvl": 2,
+"t": "Minerals"
+},
+{
+"ch": 10,
+"pg": 201,
+"lvl": 2,
+"t": "Vitamins"
+},
+{
+"ch": 10,
+"pg": 202,
+"lvl": 2,
+"t": "Pragmatic Nutritional Surveillance"
+},
+{
+"ch": 10,
+"pg": 202,
+"lvl": 1,
+"t": "Common Concerns"
+},
+{
+"ch": 10,
+"pg": 202,
+"lvl": 2,
+"t": "Employment"
+},
+{
+"ch": 10,
+"pg": 202,
+"lvl": 2,
+"t": "Exercise"
+},
+{
+"ch": 10,
+"pg": 203,
+"lvl": 2,
+"t": "Lead Screening"
+},
+{
+"ch": 10,
+"pg": 203,
+"lvl": 2,
+"t": "Automobile and Air Travel"
+},
+{
+"ch": 10,
+"pg": 203,
+"lvl": 2,
+"t": "Dental Care"
+},
+{
+"ch": 10,
+"pg": 203,
+"lvl": 2,
+"t": "Immunization"
+},
+{
+"ch": 10,
+"pg": 206,
+"lvl": 2,
+"t": "Nausea and Heartburn"
+},
+{
+"ch": 10,
+"pg": 206,
+"lvl": 2,
+"t": "Pica and Ptyalism"
+},
+{
+"ch": 10,
+"pg": 206,
+"lvl": 2,
+"t": "Headache or Backache"
+},
+{
+"ch": 10,
+"pg": 207,
+"lvl": 2,
+"t": "Varicosities and Hemorrhoids"
+},
+{
+"ch": 10,
+"pg": 207,
+"lvl": 2,
+"t": "Sleeping and Fatigue"
+},
+{
+"ch": 11,
+"pg": 213,
+"lvl": 1,
+"t": "First-Trimester Spontaneous Abortion"
+},
+{
+"ch": 11,
+"pg": 213,
+"lvl": 1,
+"t": "Nomenclature"
+},
+{
+"ch": 11,
+"pg": 214,
+"lvl": 2,
+"t": "Fetal Factors"
+},
+{
+"ch": 11,
+"pg": 214,
+"lvl": 2,
+"t": "Maternal Factors"
+},
+{
+"ch": 11,
+"pg": 214,
+"lvl": 3,
+"t": "Medical Disorders"
+},
+{
+"ch": 11,
+"pg": 214,
+"lvl": 3,
+"t": "Surgical Procedures"
+},
+{
+"ch": 11,
+"pg": 215,
+"lvl": 3,
+"t": "Behavioral Factors"
+},
+{
+"ch": 11,
+"pg": 215,
+"lvl": 3,
+"t": "Environmental Factors"
+},
+{
+"ch": 11,
+"pg": 215,
+"lvl": 2,
+"t": "Spontaneous Abortion Clinical Classification"
+},
+{
+"ch": 11,
+"pg": 215,
+"lvl": 3,
+"t": "Threatened Abortion"
+},
+{
+"ch": 11,
+"pg": 216,
+"lvl": 3,
+"t": "Incomplete Abortion"
+},
+{
+"ch": 11,
+"pg": 216,
+"lvl": 3,
+"t": "Complete Abortion"
+},
+{
+"ch": 11,
+"pg": 216,
+"lvl": 3,
+"t": "Missed Abortion"
+},
+{
+"ch": 11,
+"pg": 217,
+"lvl": 3,
+"t": "Inevitable Abortion of a Previable Fetus"
+},
+{
+"ch": 11,
+"pg": 218,
+"lvl": 3,
+"t": "Septic Abortion"
+},
+{
+"ch": 11,
+"pg": 218,
+"lvl": 3,
+"t": "Anti-D Immunoglobulin"
+},
+{
+"ch": 11,
+"pg": 218,
+"lvl": 1,
+"t": "Recurrent Miscarriage"
+},
+{
+"ch": 11,
+"pg": 219,
+"lvl": 2,
+"t": "Parental Chromosomal Abnormalities"
+},
+{
+"ch": 11,
+"pg": 219,
+"lvl": 2,
+"t": "Anatomical Factors"
+},
+{
+"ch": 11,
+"pg": 219,
+"lvl": 2,
+"t": "Immunological Factors"
+},
+{
+"ch": 11,
+"pg": 219,
+"lvl": 2,
+"t": "Endocrine Factors"
+},
+{
+"ch": 11,
+"pg": 220,
+"lvl": 1,
+"t": "Second-Trimester Abortion"
+},
+{
+"ch": 11,
+"pg": 220,
+"lvl": 2,
+"t": "Cervical Insufficiency"
+},
+{
+"ch": 11,
+"pg": 220,
+"lvl": 3,
+"t": "Surgical Indications"
+},
+{
+"ch": 11,
+"pg": 221,
+"lvl": 2,
+"t": "Presurgical Preparation"
+},
+{
+"ch": 11,
+"pg": 221,
+"lvl": 3,
+"t": "Vaginal Cerclage"
+},
+{
+"ch": 11,
+"pg": 222,
+"lvl": 3,
+"t": "Transabdominal Cerclage"
+},
+{
+"ch": 11,
+"pg": 223,
+"lvl": 1,
+"t": "Induced Abortion"
+},
+{
+"ch": 11,
+"pg": 223,
+"lvl": 2,
+"t": "Legal Influence"
+},
+{
+"ch": 11,
+"pg": 223,
+"lvl": 2,
+"t": "Provider Availability"
+},
+{
+"ch": 11,
+"pg": 224,
+"lvl": 1,
+"t": "First-Trimester Methods"
+},
+{
+"ch": 11,
+"pg": 224,
+"lvl": 2,
+"t": "Surgical Abortion"
+},
+{
+"ch": 11,
+"pg": 224,
+"lvl": 3,
+"t": "Preoperative Preparation"
+},
+{
+"ch": 11,
+"pg": 225,
+"lvl": 3,
+"t": "Vacuum Aspiration"
+},
+{
+"ch": 11,
+"pg": 225,
+"lvl": 3,
+"t": "Abortion Complications"
+},
+{
+"ch": 11,
+"pg": 226,
+"lvl": 2,
+"t": "Medication Abortion"
+},
+{
+"ch": 11,
+"pg": 226,
+"lvl": 3,
+"t": "Agents Used"
+},
+{
+"ch": 11,
+"pg": 227,
+"lvl": 3,
+"t": "Administration"
+},
+{
+"ch": 11,
+"pg": 228,
+"lvl": 2,
+"t": "Dilation and Evacuation"
+},
+{
+"ch": 11,
+"pg": 228,
+"lvl": 3,
+"t": "Preparation"
+},
+{
+"ch": 11,
+"pg": 228,
+"lvl": 3,
+"t": "Other Surgical Considerations"
+},
+{
+"ch": 11,
+"pg": 229,
+"lvl": 2,
+"t": "Fetal and Placental Evaluation"
+},
+{
+"ch": 11,
+"pg": 229,
+"lvl": 1,
+"t": "Elective Abortion Consequences"
+},
+{
+"ch": 11,
+"pg": 229,
+"lvl": 1,
+"t": "Postabortal Contraception"
+},
+{
+"ch": 12,
+"pg": 235,
+"lvl": 1,
+"t": "Tubal Pregnancy"
+},
+{
+"ch": 12,
+"pg": 236,
+"lvl": 2,
+"t": "Risks"
+},
+{
+"ch": 12,
+"pg": 236,
+"lvl": 2,
+"t": "Pathogenesis and Potential Outcomes"
+},
+{
+"ch": 12,
+"pg": 236,
+"lvl": 2,
+"t": "Clinical Manifestations"
+},
+{
+"ch": 12,
+"pg": 237,
+"lvl": 2,
+"t": "TUBAL PREGNANCY DiAGNOSiS"
+},
+{
+"ch": 12,
+"pg": 237,
+"lvl": 2,
+"t": "Beta-Human Chorionic Gonadotropin"
+},
+{
+"ch": 12,
+"pg": 237,
+"lvl": 2,
+"t": "Transvaginal Sonography"
+},
+{
+"ch": 12,
+"pg": 237,
+"lvl": 3,
+"t": "Pregnancy of Unknown Location"
+},
+{
+"ch": 12,
+"pg": 237,
+"lvl": 3,
+"t": "Endometrial Findings"
+},
+{
+"ch": 12,
+"pg": 238,
+"lvl": 3,
+"t": "Adnexal Findings"
+},
+{
+"ch": 12,
+"pg": 239,
+"lvl": 3,
+"t": "Hemoperitoneum"
+},
+{
+"ch": 12,
+"pg": 239,
+"lvl": 2,
+"t": "Serum Progesterone"
+},
+{
+"ch": 12,
+"pg": 239,
+"lvl": 2,
+"t": "Endometrial Sampling"
+},
+{
+"ch": 12,
+"pg": 240,
+"lvl": 2,
+"t": "Regimen Options"
+},
+{
+"ch": 12,
+"pg": 242,
+"lvl": 2,
+"t": "Persistent Trophoblast"
+},
+{
+"ch": 12,
+"pg": 242,
+"lvl": 2,
+"t": "Medical versus Surgical Therapy"
+},
+{
+"ch": 12,
+"pg": 242,
+"lvl": 2,
+"t": "Expectant Management"
+},
+{
+"ch": 12,
+"pg": 242,
+"lvl": 2,
+"t": "iNTERSTiTiAL PREGNANCY"
+},
+{
+"ch": 12,
+"pg": 244,
+"lvl": 1,
+"t": "Cesarean Scar Pregnancy"
+},
+{
+"ch": 12,
+"pg": 245,
+"lvl": 2,
+"t": "CERViCAL PREGNANCY"
+},
+{
+"ch": 12,
+"pg": 245,
+"lvl": 2,
+"t": "ABDOMiNAL PREGNANCY"
+},
+{
+"ch": 12,
+"pg": 246,
+"lvl": 2,
+"t": "HETEROTOPiC PREGNANCY"
+},
+{
+"ch": 13,
+"pg": 251,
+"lvl": 1,
+"t": "Hydatidiform Mole"
+},
+{
+"ch": 13,
+"pg": 252,
+"lvl": 3,
+"t": "Twin Pregnancy"
+},
+{
+"ch": 13,
+"pg": 253,
+"lvl": 3,
+"t": "Serum \u03b2-HCG Measurements"
+},
+{
+"ch": 13,
+"pg": 254,
+"lvl": 3,
+"t": "Molar Pregnancy Termination"
+},
+{
+"ch": 13,
+"pg": 255,
+"lvl": 3,
+"t": "Postevacuation Surveillance"
+},
+{
+"ch": 13,
+"pg": 255,
+"lvl": 1,
+"t": "Gestational Trophoblastic Neoplasia"
+},
+{
+"ch": 13,
+"pg": 256,
+"lvl": 2,
+"t": "Diagnosis, Staging, and Prognostic Scoring"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 2,
+"t": "Histological Classification"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 3,
+"t": "Invasive Mole"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 3,
+"t": "Gestational Choriocarcinoma"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 3,
+"t": "Placental Site Trophoblastic Tumor"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 3,
+"t": "Epithelioid Trophoblastic Tumor"
+},
+{
+"ch": 13,
+"pg": 257,
+"lvl": 1,
+"t": "Subsequent Pregnancy"
+},
+{
+"ch": 14,
+"pg": 261,
+"lvl": 1,
+"t": "Technology And Safety"
+},
+{
+"ch": 14,
+"pg": 262,
+"lvl": 2,
+"t": "Embryo and Fetal Safety"
+},
+{
+"ch": 14,
+"pg": 262,
+"lvl": 2,
+"t": "Operator Safety"
+},
+{
+"ch": 14,
+"pg": 262,
+"lvl": 1,
+"t": "Gestational Age Assessment"
+},
+{
+"ch": 14,
+"pg": 263,
+"lvl": 1,
+"t": "First-Trimester Ultrasound"
+},
+{
+"ch": 14,
+"pg": 264,
+"lvl": 2,
+"t": "Nuchal Translucency"
+},
+{
+"ch": 14,
+"pg": 265,
+"lvl": 1,
+"t": "Ultrasound"
+},
+{
+"ch": 14,
+"pg": 265,
+"lvl": 2,
+"t": "Standard Second- and Third-Trimester"
+},
+{
+"ch": 14,
+"pg": 265,
+"lvl": 2,
+"t": "Ultrasound Examinations"
+},
+{
+"ch": 14,
+"pg": 265,
+"lvl": 2,
+"t": "Detailed First-Trimester Ultrasound"
+},
+{
+"ch": 14,
+"pg": 265,
+"lvl": 2,
+"t": "Examination"
+},
+{
+"ch": 14,
+"pg": 266,
+"lvl": 2,
+"t": "Detailed Second- and Third-Trimester"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 2,
+"t": "Fetal Echocardiography"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 2,
+"t": "Limited Ultrasound Examination"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 2,
+"t": "Fetal Anomaly Detection"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 2,
+"t": "Three-Dimensional Ultrasound Examination"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 1,
+"t": "Placenta And Cervix"
+},
+{
+"ch": 14,
+"pg": 267,
+"lvl": 2,
+"t": "Placenta Previa and Low-lying Placenta"
+},
+{
+"ch": 14,
+"pg": 268,
+"lvl": 2,
+"t": "Placenta Accreta Spectrum"
+},
+{
+"ch": 14,
+"pg": 268,
+"lvl": 2,
+"t": "Cesarean Scar Pregnancy"
+},
+{
+"ch": 14,
+"pg": 269,
+"lvl": 2,
+"t": "Cervical Length"
+},
+{
+"ch": 14,
+"pg": 269,
+"lvl": 1,
+"t": "Amnionic Fluid"
+},
+{
+"ch": 14,
+"pg": 272,
+"lvl": 2,
+"t": "Semi-quantitative Assessment"
+},
+{
+"ch": 14,
+"pg": 272,
+"lvl": 2,
+"t": "Hydramnios"
+},
+{
+"ch": 14,
+"pg": 275,
+"lvl": 2,
+"t": "Oligohydramnios"
+},
+{
+"ch": 14,
+"pg": 275,
+"lvl": 3,
+"t": "Borderline Oligohydramnios"
+},
+{
+"ch": 14,
+"pg": 276,
+"lvl": 1,
+"t": "Doppler"
+},
+{
+"ch": 14,
+"pg": 277,
+"lvl": 2,
+"t": "Umbilical Artery"
+},
+{
+"ch": 14,
+"pg": 277,
+"lvl": 2,
+"t": "Ductus Arteriosus"
+},
+{
+"ch": 14,
+"pg": 277,
+"lvl": 2,
+"t": "Uterine Artery"
+},
+{
+"ch": 14,
+"pg": 277,
+"lvl": 2,
+"t": "Middle Cerebral Artery"
+},
+{
+"ch": 14,
+"pg": 278,
+"lvl": 2,
+"t": "Ductus Venosus"
+},
+{
+"ch": 14,
+"pg": 278,
+"lvl": 1,
+"t": "Magnetic Resonance Imaging"
+},
+{
+"ch": 14,
+"pg": 281,
+"lvl": 2,
+"t": "Fetal Anatomy Evaluation"
+},
+{
+"ch": 14,
+"pg": 281,
+"lvl": 2,
+"t": "Central Nervous System"
+},
+{
+"ch": 14,
+"pg": 281,
+"lvl": 2,
+"t": "Thorax"
+},
+{
+"ch": 14,
+"pg": 282,
+"lvl": 2,
+"t": "Abdomen"
+},
+{
+"ch": 14,
+"pg": 282,
+"lvl": 2,
+"t": "Adjunct to Fetal Therapy"
+},
+{
+"ch": 14,
+"pg": 282,
+"lvl": 2,
+"t": "Placenta"
+},
+{
+"ch": 15,
+"pg": 287,
+"lvl": 1,
+"t": "Biometry"
+},
+{
+"ch": 15,
+"pg": 293,
+"lvl": 2,
+"t": "Ventriculomegaly"
+},
+{
+"ch": 15,
+"pg": 293,
+"lvl": 2,
+"t": "Agenesis of the Corpus Callosum"
+},
+{
+"ch": 15,
+"pg": 294,
+"lvl": 2,
+"t": "Dandy-Walker Malformation"
+},
+{
+"ch": 15,
+"pg": 294,
+"lvl": 2,
+"t": "Holoprosencephaly"
+},
+{
+"ch": 15,
+"pg": 295,
+"lvl": 2,
+"t": "Schizencephaly and Porencephaly"
+},
+{
+"ch": 15,
+"pg": 295,
+"lvl": 2,
+"t": "Microcephaly"
+},
+{
+"ch": 15,
+"pg": 295,
+"lvl": 2,
+"t": "Sacrococcygeal Teratoma"
+},
+{
+"ch": 15,
+"pg": 295,
+"lvl": 2,
+"t": "Caudal Regression Sequence"
+},
+{
+"ch": 15,
+"pg": 295,
+"lvl": 2,
+"t": "Sirenomelia"
+},
+{
+"ch": 15,
+"pg": 296,
+"lvl": 2,
+"t": "Hemivertebrae"
+},
+{
+"ch": 15,
+"pg": 297,
+"lvl": 1,
+"t": "Head, Face, And Neck"
+},
+{
+"ch": 15,
+"pg": 298,
+"lvl": 2,
+"t": "Facial Clefts"
+},
+{
+"ch": 15,
+"pg": 298,
+"lvl": 2,
+"t": "Dolichocephaly and Brachycephaly"
+},
+{
+"ch": 15,
+"pg": 298,
+"lvl": 2,
+"t": "Abnormalities of Orbits and Nose"
+},
+{
+"ch": 15,
+"pg": 300,
+"lvl": 2,
+"t": "Micrognathia"
+},
+{
+"ch": 15,
+"pg": 300,
+"lvl": 2,
+"t": "Epignathus"
+},
+{
+"ch": 15,
+"pg": 300,
+"lvl": 2,
+"t": "Cystic Hygroma"
+},
+{
+"ch": 15,
+"pg": 301,
+"lvl": 1,
+"t": "Thorax"
+},
+{
+"ch": 15,
+"pg": 302,
+"lvl": 2,
+"t": "Congenital Cystic Adenomatoid"
+},
+{
+"ch": 15,
+"pg": 302,
+"lvl": 2,
+"t": "Malformation"
+},
+{
+"ch": 15,
+"pg": 302,
+"lvl": 2,
+"t": "Diaphragmatic Hernia"
+},
+{
+"ch": 15,
+"pg": 303,
+"lvl": 2,
+"t": "Pulmonary Sequestration"
+},
+{
+"ch": 15,
+"pg": 303,
+"lvl": 2,
+"t": "Congenital High Airway Obstruction"
+},
+{
+"ch": 15,
+"pg": 303,
+"lvl": 2,
+"t": "Sequence"
+},
+{
+"ch": 15,
+"pg": 303,
+"lvl": 1,
+"t": "Heart"
+},
+{
+"ch": 15,
+"pg": 303,
+"lvl": 2,
+"t": "Standard Cardiac Examination"
+},
+{
+"ch": 15,
+"pg": 306,
+"lvl": 2,
+"t": "Specialized Cardiac Examination"
+},
+{
+"ch": 15,
+"pg": 306,
+"lvl": 3,
+"t": "Ventricular Septal Defect"
+},
+{
+"ch": 15,
+"pg": 306,
+"lvl": 3,
+"t": "Endocardial Cushion Defect"
+},
+{
+"ch": 15,
+"pg": 307,
+"lvl": 3,
+"t": "Hypoplastic Left Heart Syndrome"
+},
+{
+"ch": 15,
+"pg": 307,
+"lvl": 3,
+"t": "Coarctation of the Aorta"
+},
+{
+"ch": 15,
+"pg": 307,
+"lvl": 3,
+"t": "Ebstein Anomaly"
+},
+{
+"ch": 15,
+"pg": 307,
+"lvl": 3,
+"t": "Tetralogy of Fallot"
+},
+{
+"ch": 15,
+"pg": 308,
+"lvl": 3,
+"t": "D-Transposition of the Great Arteries"
+},
+{
+"ch": 15,
+"pg": 308,
+"lvl": 3,
+"t": "Double-outlet Right Ventricle"
+},
+{
+"ch": 15,
+"pg": 308,
+"lvl": 3,
+"t": "Truncus Arteriosus"
+},
+{
+"ch": 15,
+"pg": 309,
+"lvl": 3,
+"t": "Cardiac Rhabdomyoma"
+},
+{
+"ch": 15,
+"pg": 309,
+"lvl": 2,
+"t": "M-Mode"
+},
+{
+"ch": 15,
+"pg": 309,
+"lvl": 3,
+"t": "Premature Atrial Contractions"
+},
+{
+"ch": 15,
+"pg": 310,
+"lvl": 1,
+"t": "Abdomen"
+},
+{
+"ch": 15,
+"pg": 311,
+"lvl": 2,
+"t": "Gastrointestinal Obstruction"
+},
+{
+"ch": 15,
+"pg": 311,
+"lvl": 3,
+"t": "Esophageal Atresia"
+},
+{
+"ch": 15,
+"pg": 311,
+"lvl": 3,
+"t": "Duodenal Atresia"
+},
+{
+"ch": 15,
+"pg": 311,
+"lvl": 3,
+"t": "Jejunoileal Atresia"
+},
+{
+"ch": 15,
+"pg": 311,
+"lvl": 3,
+"t": "Anal Atresia"
+},
+{
+"ch": 15,
+"pg": 312,
+"lvl": 3,
+"t": "Gastroschisis"
+},
+{
+"ch": 15,
+"pg": 312,
+"lvl": 3,
+"t": "Omphalocele"
+},
+{
+"ch": 15,
+"pg": 312,
+"lvl": 3,
+"t": "Body Stalk Anomaly"
+},
+{
+"ch": 15,
+"pg": 313,
+"lvl": 2,
+"t": "Kidneys and Genitourinary Tract"
+},
+{
+"ch": 15,
+"pg": 313,
+"lvl": 3,
+"t": "Renal Pelvis Dilatation"
+},
+{
+"ch": 15,
+"pg": 314,
+"lvl": 3,
+"t": "Renal Agenesis"
+},
+{
+"ch": 15,
+"pg": 315,
+"lvl": 3,
+"t": "Multicystic Dysplastic Kidney"
+},
+{
+"ch": 15,
+"pg": 315,
+"lvl": 3,
+"t": "Polycystic Kidney Disease"
+},
+{
+"ch": 15,
+"pg": 316,
+"lvl": 3,
+"t": "Bladder Outlet Obstruction"
+},
+{
+"ch": 15,
+"pg": 316,
+"lvl": 1,
+"t": "Skeleton"
+},
+{
+"ch": 15,
+"pg": 316,
+"lvl": 2,
+"t": "Skeletal Dysplasias"
+},
+{
+"ch": 15,
+"pg": 317,
+"lvl": 2,
+"t": "Polydactyly"
+},
+{
+"ch": 15,
+"pg": 318,
+"lvl": 2,
+"t": "Clubfoot\u2014Talipes Equinovarus"
+},
+{
+"ch": 15,
+"pg": 318,
+"lvl": 2,
+"t": "Limb-Reduction Defects"
+},
+{
+"ch": 16,
+"pg": 323,
+"lvl": 1,
+"t": "Genomics In Obstetrics"
+},
+{
+"ch": 16,
+"pg": 324,
+"lvl": 1,
+"t": "Chromosomal Abnormalities"
+},
+{
+"ch": 16,
+"pg": 324,
+"lvl": 2,
+"t": "Standard Nomenclature"
+},
+{
+"ch": 16,
+"pg": 324,
+"lvl": 2,
+"t": "Abnormalities of Chromosome Number"
+},
+{
+"ch": 16,
+"pg": 324,
+"lvl": 3,
+"t": "Autosomal Trisomies"
+},
+{
+"ch": 16,
+"pg": 328,
+"lvl": 3,
+"t": "Monosomy"
+},
+{
+"ch": 16,
+"pg": 328,
+"lvl": 3,
+"t": "Polyploidy"
+},
+{
+"ch": 16,
+"pg": 328,
+"lvl": 3,
+"t": "Sex Chromosome Abnormalities"
+},
+{
+"ch": 16,
+"pg": 329,
+"lvl": 2,
+"t": "Abnormalities of Chromosome Structure"
+},
+{
+"ch": 16,
+"pg": 329,
+"lvl": 3,
+"t": "Deletions and Duplications"
+},
+{
+"ch": 16,
+"pg": 330,
+"lvl": 3,
+"t": "Chromosomal Translocations"
+},
+{
+"ch": 16,
+"pg": 332,
+"lvl": 3,
+"t": "Isochromosomes"
+},
+{
+"ch": 16,
+"pg": 332,
+"lvl": 3,
+"t": "Chromosomal Inversions"
+},
+{
+"ch": 16,
+"pg": 332,
+"lvl": 3,
+"t": "Ring Chromosome"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 3,
+"t": "Gonadal Mosaicism"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 1,
+"t": "Modes Of Inheritance"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 2,
+"t": "Relationship between Phenotype"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 2,
+"t": "and Genotype"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 2,
+"t": "Mosaicism"
+},
+{
+"ch": 16,
+"pg": 333,
+"lvl": 3,
+"t": "Confined Placental Mosaicism"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 3,
+"t": "Heterogeneity"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 2,
+"t": "Autosomal Dominant Inheritance"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 3,
+"t": "Penetrance"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 3,
+"t": "Expressivity"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 3,
+"t": "Codominant Genes"
+},
+{
+"ch": 16,
+"pg": 334,
+"lvl": 3,
+"t": "Advanced Paternal Age"
+},
+{
+"ch": 16,
+"pg": 335,
+"lvl": 2,
+"t": "Autosomal Recessive Inheritance"
+},
+{
+"ch": 16,
+"pg": 335,
+"lvl": 3,
+"t": "Inborn Errors of Metabolism"
+},
+{
+"ch": 16,
+"pg": 335,
+"lvl": 3,
+"t": "Consanguinity"
+},
+{
+"ch": 16,
+"pg": 336,
+"lvl": 2,
+"t": "X-Linked and Y-Linked Inheritance"
+},
+{
+"ch": 16,
+"pg": 336,
+"lvl": 2,
+"t": "Mitochondrial Inheritance"
+},
+{
+"ch": 16,
+"pg": 336,
+"lvl": 2,
+"t": "DNA Triplet Repeat Expansion"
+},
+{
+"ch": 16,
+"pg": 336,
+"lvl": 3,
+"t": "Fragile X Syndrome"
+},
+{
+"ch": 16,
+"pg": 337,
+"lvl": 2,
+"t": "Uniparental Disomy"
+},
+{
+"ch": 16,
+"pg": 338,
+"lvl": 2,
+"t": "Multifactorial Inheritance"
+},
+{
+"ch": 16,
+"pg": 339,
+"lvl": 3,
+"t": "Threshold Traits"
+},
+{
+"ch": 16,
+"pg": 339,
+"lvl": 3,
+"t": "Cardiac Defects"
+},
+{
+"ch": 16,
+"pg": 339,
+"lvl": 3,
+"t": "Neural-tube Defects"
+},
+{
+"ch": 16,
+"pg": 339,
+"lvl": 1,
+"t": "Genetic Tests"
+},
+{
+"ch": 16,
+"pg": 339,
+"lvl": 2,
+"t": "Cytogenetic Analysis"
+},
+{
+"ch": 16,
+"pg": 340,
+"lvl": 2,
+"t": "Fluorescence In Situ Hybridization"
+},
+{
+"ch": 16,
+"pg": 340,
+"lvl": 2,
+"t": "Chromosomal Microarray Analysis"
+},
+{
+"ch": 16,
+"pg": 341,
+"lvl": 3,
+"t": "Clinical Applications"
+},
+{
+"ch": 16,
+"pg": 342,
+"lvl": 2,
+"t": "Whole Genome and Whole Exome"
+},
+{
+"ch": 16,
+"pg": 342,
+"lvl": 2,
+"t": "Sequencing"
+},
+{
+"ch": 16,
+"pg": 342,
+"lvl": 2,
+"t": "Fetal DNA in the Maternal Circulation"
+},
+{
+"ch": 16,
+"pg": 342,
+"lvl": 3,
+"t": "Cell-free DNA"
+},
+{
+"ch": 17,
+"pg": 347,
+"lvl": 1,
+"t": "Historical Perspective"
+},
+{
+"ch": 17,
+"pg": 348,
+"lvl": 1,
+"t": "Aneuploidy Screening"
+},
+{
+"ch": 17,
+"pg": 349,
+"lvl": 2,
+"t": "Test Characteristics"
+},
+{
+"ch": 17,
+"pg": 350,
+"lvl": 2,
+"t": "Cell-free DNA Screening"
+},
+{
+"ch": 17,
+"pg": 350,
+"lvl": 3,
+"t": "Limitations of cfDNA Screening"
+},
+{
+"ch": 17,
+"pg": 351,
+"lvl": 2,
+"t": "Analyte-based Aneuploidy Screening"
+},
+{
+"ch": 17,
+"pg": 352,
+"lvl": 3,
+"t": "First-trimester Aneuploidy Screening"
+},
+{
+"ch": 17,
+"pg": 353,
+"lvl": 3,
+"t": "Second-trimester Aneuploidy Screening"
+},
+{
+"ch": 17,
+"pg": 354,
+"lvl": 3,
+"t": "Integrated and Sequential Screening"
+},
+{
+"ch": 17,
+"pg": 354,
+"lvl": 2,
+"t": "Ultrasound Screening"
+},
+{
+"ch": 17,
+"pg": 355,
+"lvl": 3,
+"t": "Aneuploidy Markers"
+},
+{
+"ch": 17,
+"pg": 357,
+"lvl": 2,
+"t": "Cystic Fibrosis"
+},
+{
+"ch": 17,
+"pg": 357,
+"lvl": 1,
+"t": "Carrier Screening For Genetic"
+},
+{
+"ch": 17,
+"pg": 357,
+"lvl": 1,
+"t": "Disorders"
+},
+{
+"ch": 17,
+"pg": 358,
+"lvl": 3,
+"t": "Thalassemias"
+},
+{
+"ch": 17,
+"pg": 358,
+"lvl": 2,
+"t": "Recessive Diseases in Ashkenazi"
+},
+{
+"ch": 17,
+"pg": 358,
+"lvl": 2,
+"t": "Jewish Individuals"
+},
+{
+"ch": 17,
+"pg": 358,
+"lvl": 2,
+"t": "Hemoglobinopathies"
+},
+{
+"ch": 17,
+"pg": 358,
+"lvl": 3,
+"t": "Sickle Hemoglobinopathies"
+},
+{
+"ch": 17,
+"pg": 359,
+"lvl": 3,
+"t": "Tay-Sachs Disease"
+},
+{
+"ch": 17,
+"pg": 359,
+"lvl": 1,
+"t": "Prenatal And Preimplantation"
+},
+{
+"ch": 17,
+"pg": 359,
+"lvl": 1,
+"t": "Diagnostic Tests"
+},
+{
+"ch": 17,
+"pg": 359,
+"lvl": 2,
+"t": "Amniocentesis"
+},
+{
+"ch": 17,
+"pg": 361,
+"lvl": 3,
+"t": "Early Amniocentesis"
+},
+{
+"ch": 17,
+"pg": 361,
+"lvl": 2,
+"t": "Chorionic Villus Sampling"
+},
+{
+"ch": 17,
+"pg": 362,
+"lvl": 2,
+"t": "Fetal Blood Sampling"
+},
+{
+"ch": 17,
+"pg": 363,
+"lvl": 2,
+"t": "Preimplantation Genetic Tests"
+},
+{
+"ch": 18,
+"pg": 367,
+"lvl": 2,
+"t": "Red Cell Alloimmunization"
+},
+{
+"ch": 18,
+"pg": 367,
+"lvl": 1,
+"t": "Fetal Anemia"
+},
+{
+"ch": 18,
+"pg": 368,
+"lvl": 3,
+"t": "CDE (Rh) Blood Group Incompatibility"
+},
+{
+"ch": 18,
+"pg": 369,
+"lvl": 3,
+"t": "Alloimmunization to Minor Antigens"
+},
+{
+"ch": 18,
+"pg": 369,
+"lvl": 3,
+"t": "ABO Blood Group Incompatibility"
+},
+{
+"ch": 18,
+"pg": 370,
+"lvl": 2,
+"t": "Management of the Alloimmunized"
+},
+{
+"ch": 18,
+"pg": 370,
+"lvl": 3,
+"t": "Fetal Risk Assessment"
+},
+{
+"ch": 18,
+"pg": 371,
+"lvl": 3,
+"t": "Fetal Blood Transfusion"
+},
+{
+"ch": 18,
+"pg": 371,
+"lvl": 2,
+"t": "Prevention of Anti-D Alloimmunization"
+},
+{
+"ch": 18,
+"pg": 372,
+"lvl": 3,
+"t": "Serological Weak D Phenotypes"
+},
+{
+"ch": 18,
+"pg": 372,
+"lvl": 1,
+"t": "Fetomaternal Hemorrhage"
+},
+{
+"ch": 18,
+"pg": 373,
+"lvl": 2,
+"t": "Hemorrhage Quantification"
+},
+{
+"ch": 18,
+"pg": 374,
+"lvl": 1,
+"t": "Fetal Thrombocytopenia"
+},
+{
+"ch": 18,
+"pg": 374,
+"lvl": 2,
+"t": "Alloimmune Thrombocytopenia"
+},
+{
+"ch": 18,
+"pg": 374,
+"lvl": 3,
+"t": "Diagnosis and Management"
+},
+{
+"ch": 18,
+"pg": 374,
+"lvl": 2,
+"t": "Immune Thrombocytopenia"
+},
+{
+"ch": 18,
+"pg": 375,
+"lvl": 1,
+"t": "Hydrops Fetalis"
+},
+{
+"ch": 18,
+"pg": 375,
+"lvl": 2,
+"t": "Immune Hydrops"
+},
+{
+"ch": 18,
+"pg": 375,
+"lvl": 2,
+"t": "Nonimmune Hydrops"
+},
+{
+"ch": 18,
+"pg": 379,
+"lvl": 2,
+"t": "Mirror Syndrome"
+},
+{
+"ch": 19,
+"pg": 382,
+"lvl": 2,
+"t": "Arrhythmias"
+},
+{
+"ch": 19,
+"pg": 382,
+"lvl": 3,
+"t": "Premature Atrial Contractions"
+},
+{
+"ch": 19,
+"pg": 382,
+"lvl": 1,
+"t": "Medical Therapy"
+},
+{
+"ch": 19,
+"pg": 383,
+"lvl": 3,
+"t": "Tachyarrhythmias"
+},
+{
+"ch": 19,
+"pg": 383,
+"lvl": 3,
+"t": "Bradyarrhythmia"
+},
+{
+"ch": 19,
+"pg": 384,
+"lvl": 2,
+"t": "Congenital Adrenal Hyperplasia"
+},
+{
+"ch": 19,
+"pg": 385,
+"lvl": 2,
+"t": "Congenital Cystic Adenomatoid"
+},
+{
+"ch": 19,
+"pg": 385,
+"lvl": 2,
+"t": "Malformation"
+},
+{
+"ch": 19,
+"pg": 385,
+"lvl": 2,
+"t": "Thyroid Disease"
+},
+{
+"ch": 19,
+"pg": 385,
+"lvl": 3,
+"t": "Thyrotoxicosis"
+},
+{
+"ch": 19,
+"pg": 385,
+"lvl": 3,
+"t": "Hypothyroidism"
+},
+{
+"ch": 19,
+"pg": 386,
+"lvl": 1,
+"t": "Surgical Therapy"
+},
+{
+"ch": 19,
+"pg": 386,
+"lvl": 2,
+"t": "Open Fetal Surgery"
+},
+{
+"ch": 19,
+"pg": 386,
+"lvl": 3,
+"t": "Risks"
+},
+{
+"ch": 19,
+"pg": 387,
+"lvl": 3,
+"t": "Myelomeningocele Surgery"
+},
+{
+"ch": 19,
+"pg": 388,
+"lvl": 3,
+"t": "Thoracic Masses"
+},
+{
+"ch": 19,
+"pg": 388,
+"lvl": 3,
+"t": "Sacrococcygeal Teratoma"
+},
+{
+"ch": 19,
+"pg": 388,
+"lvl": 2,
+"t": "Fetoscopic Surgery"
+},
+{
+"ch": 19,
+"pg": 389,
+"lvl": 3,
+"t": "Twin-Twin Transfusion Syndrome"
+},
+{
+"ch": 19,
+"pg": 390,
+"lvl": 3,
+"t": "Congenital Diaphragmatic Hernia"
+},
+{
+"ch": 19,
+"pg": 390,
+"lvl": 3,
+"t": "Fetoscopic Myelomeningocele Repair"
+},
+{
+"ch": 19,
+"pg": 391,
+"lvl": 3,
+"t": "Urinary Shunts"
+},
+{
+"ch": 19,
+"pg": 391,
+"lvl": 2,
+"t": "Percutaneous Procedures"
+},
+{
+"ch": 19,
+"pg": 391,
+"lvl": 3,
+"t": "Thoracic Shunts"
+},
+{
+"ch": 19,
+"pg": 393,
+"lvl": 3,
+"t": "Radiofrequency Ablation"
+},
+{
+"ch": 19,
+"pg": 393,
+"lvl": 3,
+"t": "Intracardiac Catheter Procedures"
+},
+{
+"ch": 19,
+"pg": 393,
+"lvl": 2,
+"t": "Ex-Utero Intrapartum Treatment"
+},
+{
+"ch": 20,
+"pg": 398,
+"lvl": 1,
+"t": "Fetal Movements"
+},
+{
+"ch": 20,
+"pg": 398,
+"lvl": 2,
+"t": "Fetal Behavioral States"
+},
+{
+"ch": 20,
+"pg": 399,
+"lvl": 2,
+"t": "Determinants of Fetal Activity"
+},
+{
+"ch": 20,
+"pg": 399,
+"lvl": 2,
+"t": "Maternal Perception"
+},
+{
+"ch": 20,
+"pg": 399,
+"lvl": 2,
+"t": "Clinical Application"
+},
+{
+"ch": 20,
+"pg": 400,
+"lvl": 1,
+"t": "Fetal Breathing"
+},
+{
+"ch": 20,
+"pg": 401,
+"lvl": 1,
+"t": "Contraction Stress Test"
+},
+{
+"ch": 20,
+"pg": 401,
+"lvl": 1,
+"t": "Nonstress Test"
+},
+{
+"ch": 20,
+"pg": 402,
+"lvl": 2,
+"t": "Fetal Heart Rate Acceleration"
+},
+{
+"ch": 20,
+"pg": 402,
+"lvl": 2,
+"t": "Reactive (Normal) Nonstress Tests"
+},
+{
+"ch": 20,
+"pg": 403,
+"lvl": 2,
+"t": "Nonreactive (Abnormal)"
+},
+{
+"ch": 20,
+"pg": 403,
+"lvl": 2,
+"t": "Nonstress Tests"
+},
+{
+"ch": 20,
+"pg": 404,
+"lvl": 2,
+"t": "Interval Between Testing"
+},
+{
+"ch": 20,
+"pg": 404,
+"lvl": 2,
+"t": "Decelerations During Nonstress Testing"
+},
+{
+"ch": 20,
+"pg": 404,
+"lvl": 2,
+"t": "False-reactive Nonstress Tests"
+},
+{
+"ch": 20,
+"pg": 404,
+"lvl": 1,
+"t": "Biophysical Profile"
+},
+{
+"ch": 20,
+"pg": 405,
+"lvl": 2,
+"t": "Modified Biophysical Profile"
+},
+{
+"ch": 20,
+"pg": 406,
+"lvl": 1,
+"t": "Amnionic Fluid Volume"
+},
+{
+"ch": 20,
+"pg": 406,
+"lvl": 1,
+"t": "Doppler Velocimetry"
+},
+{
+"ch": 20,
+"pg": 406,
+"lvl": 2,
+"t": "Umbilical Artery"
+},
+{
+"ch": 20,
+"pg": 406,
+"lvl": 2,
+"t": "Ductus Venosus"
+},
+{
+"ch": 20,
+"pg": 407,
+"lvl": 2,
+"t": "Middle Cerebral Artery"
+},
+{
+"ch": 20,
+"pg": 407,
+"lvl": 2,
+"t": "Uterine Artery"
+},
+{
+"ch": 20,
+"pg": 407,
+"lvl": 1,
+"t": "Antenatal Testing Summary"
+},
+{
+"ch": 21,
+"pg": 413,
+"lvl": 1,
+"t": "Maternal And Fetal Compartments"
+},
+{
+"ch": 21,
+"pg": 413,
+"lvl": 2,
+"t": "Uterus and Cervix"
+},
+{
+"ch": 21,
+"pg": 414,
+"lvl": 2,
+"t": "Placenta"
+},
+{
+"ch": 21,
+"pg": 414,
+"lvl": 1,
+"t": "Sex Steroid Hormone Role"
+},
+{
+"ch": 21,
+"pg": 415,
+"lvl": 1,
+"t": "Prostaglandins Role"
+},
+{
+"ch": 21,
+"pg": 415,
+"lvl": 1,
+"t": "Phase 1: Uterine Quiescence And"
+},
+{
+"ch": 21,
+"pg": 415,
+"lvl": 1,
+"t": "Cervical Softening"
+},
+{
+"ch": 21,
+"pg": 416,
+"lvl": 2,
+"t": "Myometrial Relaxation"
+},
+{
+"ch": 21,
+"pg": 416,
+"lvl": 2,
+"t": "and Contraction"
+},
+{
+"ch": 21,
+"pg": 416,
+"lvl": 3,
+"t": "Actin\u2013Myosin Interactions"
+},
+{
+"ch": 21,
+"pg": 416,
+"lvl": 3,
+"t": "Regulation of Membrane Potentials"
+},
+{
+"ch": 21,
+"pg": 417,
+"lvl": 3,
+"t": "Myometrial Gap Junctions"
+},
+{
+"ch": 21,
+"pg": 418,
+"lvl": 3,
+"t": "G Protein\u2013Coupled Receptors"
+},
+{
+"ch": 21,
+"pg": 419,
+"lvl": 3,
+"t": "Cyclic Guanosine"
+},
+{
+"ch": 21,
+"pg": 419,
+"lvl": 3,
+"t": "Monophosphate"
+},
+{
+"ch": 21,
+"pg": 419,
+"lvl": 3,
+"t": "Accelerated Uterotonin"
+},
+{
+"ch": 21,
+"pg": 419,
+"lvl": 3,
+"t": "Degradation"
+},
+{
+"ch": 21,
+"pg": 419,
+"lvl": 2,
+"t": "Decidua"
+},
+{
+"ch": 21,
+"pg": 420,
+"lvl": 2,
+"t": "Cervical Connective Tissue"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 1,
+"t": "Phase 2: Preparation For Labor"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 2,
+"t": "Progesterone Withdrawal"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 2,
+"t": "Myometrial Changes"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 3,
+"t": "Oxytocin Receptors"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 2,
+"t": "Cervical Ripening"
+},
+{
+"ch": 21,
+"pg": 421,
+"lvl": 3,
+"t": "Glycosaminoglycans and Proteoglycans"
+},
+{
+"ch": 21,
+"pg": 422,
+"lvl": 3,
+"t": "Inflammatory Changes"
+},
+{
+"ch": 21,
+"pg": 422,
+"lvl": 3,
+"t": "Induction of Cervical Ripening"
+},
+{
+"ch": 21,
+"pg": 422,
+"lvl": 3,
+"t": "Endocervical Epithelia"
+},
+{
+"ch": 21,
+"pg": 422,
+"lvl": 2,
+"t": "Fetal Contributions to Parturition"
+},
+{
+"ch": 21,
+"pg": 422,
+"lvl": 3,
+"t": "Fetal Endocrine Cascades"
+},
+{
+"ch": 21,
+"pg": 423,
+"lvl": 3,
+"t": "Fetal Lung Surfactant and Platelet-activating Factor"
+},
+{
+"ch": 21,
+"pg": 423,
+"lvl": 3,
+"t": "Fetal Anomalies and Delayed Parturition"
+},
+{
+"ch": 21,
+"pg": 423,
+"lvl": 1,
+"t": "Phase 3: Labor"
+},
+{
+"ch": 21,
+"pg": 424,
+"lvl": 2,
+"t": "First Stage: Clinical Onset of Labor"
+},
+{
+"ch": 21,
+"pg": 424,
+"lvl": 3,
+"t": "Uterine Labor Contractions"
+},
+{
+"ch": 21,
+"pg": 424,
+"lvl": 3,
+"t": "Distinct Lower and Upper Uterine Segments"
+},
+{
+"ch": 21,
+"pg": 425,
+"lvl": 3,
+"t": "Changes in Uterine Shape"
+},
+{
+"ch": 21,
+"pg": 425,
+"lvl": 3,
+"t": "Cervical Changes"
+},
+{
+"ch": 21,
+"pg": 426,
+"lvl": 2,
+"t": "Second Stage: Fetal Descent"
+},
+{
+"ch": 21,
+"pg": 426,
+"lvl": 2,
+"t": "Pelvic Floor Changes"
+},
+{
+"ch": 21,
+"pg": 427,
+"lvl": 2,
+"t": "Third Stage: Delivery of Placenta"
+},
+{
+"ch": 21,
+"pg": 427,
+"lvl": 2,
+"t": "and Membranes"
+},
+{
+"ch": 21,
+"pg": 427,
+"lvl": 1,
+"t": "Uterotonins In Parturition Phase 3"
+},
+{
+"ch": 21,
+"pg": 427,
+"lvl": 2,
+"t": "Oxytocin"
+},
+{
+"ch": 21,
+"pg": 428,
+"lvl": 2,
+"t": "Prostaglandins"
+},
+{
+"ch": 21,
+"pg": 428,
+"lvl": 2,
+"t": "Endothelin 1"
+},
+{
+"ch": 21,
+"pg": 428,
+"lvl": 2,
+"t": "Angiotensin II"
+},
+{
+"ch": 21,
+"pg": 428,
+"lvl": 1,
+"t": "Phase 4: The Puerperium"
+},
+{
+"ch": 22,
+"pg": 432,
+"lvl": 2,
+"t": "Fetal Presentation"
+},
+{
+"ch": 22,
+"pg": 432,
+"lvl": 1,
+"t": "Fetal Orientation"
+},
+{
+"ch": 22,
+"pg": 432,
+"lvl": 2,
+"t": "Fetal Lie"
+},
+{
+"ch": 22,
+"pg": 433,
+"lvl": 2,
+"t": "Fetal Position"
+},
+{
+"ch": 22,
+"pg": 433,
+"lvl": 2,
+"t": "Fetal Attitude"
+},
+{
+"ch": 22,
+"pg": 435,
+"lvl": 1,
+"t": "Mechanisms Of Labor"
+},
+{
+"ch": 22,
+"pg": 435,
+"lvl": 2,
+"t": "Engagement"
+},
+{
+"ch": 22,
+"pg": 435,
+"lvl": 2,
+"t": "Descent"
+},
+{
+"ch": 22,
+"pg": 435,
+"lvl": 2,
+"t": "Flexion"
+},
+{
+"ch": 22,
+"pg": 435,
+"lvl": 2,
+"t": "Internal Rotation"
+},
+{
+"ch": 22,
+"pg": 437,
+"lvl": 2,
+"t": "Extension"
+},
+{
+"ch": 22,
+"pg": 438,
+"lvl": 2,
+"t": "External Rotation"
+},
+{
+"ch": 22,
+"pg": 438,
+"lvl": 2,
+"t": "Expulsion"
+},
+{
+"ch": 22,
+"pg": 438,
+"lvl": 2,
+"t": "Occiput Posterior Position"
+},
+{
+"ch": 22,
+"pg": 438,
+"lvl": 2,
+"t": "Fetal Head Shape Changes"
+},
+{
+"ch": 22,
+"pg": 439,
+"lvl": 1,
+"t": "Normal Labor Characteristics"
+},
+{
+"ch": 22,
+"pg": 439,
+"lvl": 2,
+"t": "First Stage of Labor"
+},
+{
+"ch": 22,
+"pg": 439,
+"lvl": 3,
+"t": "Latent Phase"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 3,
+"t": "Active Phase"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 2,
+"t": "Second Stage of Labor"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 2,
+"t": "Labor Duration"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 1,
+"t": "Management Of Normal Labor"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 2,
+"t": "Emergency Medical Treatment and Labor"
+},
+{
+"ch": 22,
+"pg": 440,
+"lvl": 2,
+"t": "Act\u2014EMTALA"
+},
+{
+"ch": 22,
+"pg": 441,
+"lvl": 2,
+"t": "Identification of Labor"
+},
+{
+"ch": 22,
+"pg": 441,
+"lvl": 2,
+"t": "Initial Evaluation"
+},
+{
+"ch": 22,
+"pg": 441,
+"lvl": 3,
+"t": "Ruptured Membranes"
+},
+{
+"ch": 22,
+"pg": 442,
+"lvl": 3,
+"t": "Cervical Assessment"
+},
+{
+"ch": 22,
+"pg": 442,
+"lvl": 3,
+"t": "Laboratory Studies"
+},
+{
+"ch": 22,
+"pg": 442,
+"lvl": 2,
+"t": "Management of First-stage Labor"
+},
+{
+"ch": 22,
+"pg": 442,
+"lvl": 3,
+"t": "Intrapartum Fetal Monitoring"
+},
+{
+"ch": 22,
+"pg": 442,
+"lvl": 3,
+"t": "Maternal Monitoring"
+},
+{
+"ch": 22,
+"pg": 443,
+"lvl": 3,
+"t": "Maternal Position"
+},
+{
+"ch": 22,
+"pg": 443,
+"lvl": 3,
+"t": "Pain Management"
+},
+{
+"ch": 22,
+"pg": 443,
+"lvl": 3,
+"t": "Oral Intake"
+},
+{
+"ch": 22,
+"pg": 443,
+"lvl": 3,
+"t": "Intravenous Fluids"
+},
+{
+"ch": 22,
+"pg": 443,
+"lvl": 3,
+"t": "Rupture of Membranes"
+},
+{
+"ch": 22,
+"pg": 444,
+"lvl": 3,
+"t": "Urinary Bladder Function"
+},
+{
+"ch": 22,
+"pg": 444,
+"lvl": 2,
+"t": "Management of Second-stage Labor"
+},
+{
+"ch": 22,
+"pg": 445,
+"lvl": 1,
+"t": "Labor Management Protocols"
+},
+{
+"ch": 23,
+"pg": 448,
+"lvl": 1,
+"t": "Dystocia"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 2,
+"t": "labor Disorders"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 3,
+"t": "Latent-phase Prolongation"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 3,
+"t": "Active-phase Disorders"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 2,
+"t": "AbNORMAlITIeS OF THe eXPUlSIVe FORCeS"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 2,
+"t": "Types of Uterine Dysfunction"
+},
+{
+"ch": 23,
+"pg": 449,
+"lvl": 2,
+"t": "Risk Factors for Uterine Dysfunction"
+},
+{
+"ch": 23,
+"pg": 452,
+"lvl": 3,
+"t": "Second-stage Descent Disorders"
+},
+{
+"ch": 23,
+"pg": 452,
+"lvl": 2,
+"t": "Maternal Pushing efforts"
+},
+{
+"ch": 23,
+"pg": 452,
+"lvl": 2,
+"t": "PReMATURelY RUPTUReD MeMbRANeS"
+},
+{
+"ch": 23,
+"pg": 452,
+"lvl": 2,
+"t": "AT TeRM"
+},
+{
+"ch": 23,
+"pg": 453,
+"lvl": 2,
+"t": "PReCIPITOUS lAbOR AND DelIVeRY"
+},
+{
+"ch": 23,
+"pg": 453,
+"lvl": 2,
+"t": "FeTOPelVIC DISPROPORTION"
+},
+{
+"ch": 23,
+"pg": 453,
+"lvl": 2,
+"t": "Pelvic Capacity"
+},
+{
+"ch": 23,
+"pg": 453,
+"lvl": 3,
+"t": "Contracted Inlet"
+},
+{
+"ch": 23,
+"pg": 454,
+"lvl": 3,
+"t": "Contracted Midpelvis"
+},
+{
+"ch": 23,
+"pg": 454,
+"lvl": 3,
+"t": "Contracted Outlet"
+},
+{
+"ch": 23,
+"pg": 454,
+"lvl": 3,
+"t": "Pelvic Fractures"
+},
+{
+"ch": 23,
+"pg": 454,
+"lvl": 2,
+"t": "Radiologic Assessment"
+},
+{
+"ch": 23,
+"pg": 455,
+"lvl": 2,
+"t": "Face Presentation"
+},
+{
+"ch": 23,
+"pg": 455,
+"lvl": 3,
+"t": "Etiology and Diagnosis"
+},
+{
+"ch": 23,
+"pg": 455,
+"lvl": 3,
+"t": "Mechanism of Labor"
+},
+{
+"ch": 23,
+"pg": 456,
+"lvl": 2,
+"t": "brow Presentation"
+},
+{
+"ch": 23,
+"pg": 456,
+"lvl": 2,
+"t": "Transverse lie"
+},
+{
+"ch": 23,
+"pg": 457,
+"lvl": 2,
+"t": "Umbilical Cord Prolapse"
+},
+{
+"ch": 23,
+"pg": 458,
+"lvl": 2,
+"t": "Compound Presentation"
+},
+{
+"ch": 23,
+"pg": 458,
+"lvl": 2,
+"t": "COMPlICATIONS WITH DYSTOCIA"
+},
+{
+"ch": 24,
+"pg": 461,
+"lvl": 1,
+"t": "Electronic Fetal Monitoring"
+},
+{
+"ch": 24,
+"pg": 461,
+"lvl": 2,
+"t": "Internal (Direct) Electronic Monitoring"
+},
+{
+"ch": 24,
+"pg": 462,
+"lvl": 2,
+"t": "Fetal Heart Rate Patterns"
+},
+{
+"ch": 24,
+"pg": 462,
+"lvl": 2,
+"t": "External (Indirect) Electronic Monitoring"
+},
+{
+"ch": 24,
+"pg": 464,
+"lvl": 2,
+"t": "Baseline Fetal Heart Activity"
+},
+{
+"ch": 24,
+"pg": 464,
+"lvl": 3,
+"t": "Rate"
+},
+{
+"ch": 24,
+"pg": 464,
+"lvl": 3,
+"t": "Baseline Variability"
+},
+{
+"ch": 24,
+"pg": 465,
+"lvl": 3,
+"t": "Cardiac Arrhythmia"
+},
+{
+"ch": 24,
+"pg": 466,
+"lvl": 3,
+"t": "Sinusoidal Heart Rate"
+},
+{
+"ch": 24,
+"pg": 466,
+"lvl": 2,
+"t": "Periodic Fetal Heart Rate Changes"
+},
+{
+"ch": 24,
+"pg": 466,
+"lvl": 3,
+"t": "Accelerations"
+},
+{
+"ch": 24,
+"pg": 466,
+"lvl": 3,
+"t": "Early Deceleration"
+},
+{
+"ch": 24,
+"pg": 467,
+"lvl": 3,
+"t": "Late Deceleration"
+},
+{
+"ch": 24,
+"pg": 467,
+"lvl": 3,
+"t": "Variable Deceleration"
+},
+{
+"ch": 24,
+"pg": 468,
+"lvl": 3,
+"t": "Prolonged Deceleration"
+},
+{
+"ch": 24,
+"pg": 469,
+"lvl": 2,
+"t": "Fetal Heart Rate Patterns During"
+},
+{
+"ch": 24,
+"pg": 469,
+"lvl": 2,
+"t": "Second-stage Labor"
+},
+{
+"ch": 24,
+"pg": 469,
+"lvl": 2,
+"t": "Computerized Interpretation"
+},
+{
+"ch": 24,
+"pg": 470,
+"lvl": 1,
+"t": "Other Intrapartum Assessment"
+},
+{
+"ch": 24,
+"pg": 470,
+"lvl": 1,
+"t": "Techniques"
+},
+{
+"ch": 24,
+"pg": 470,
+"lvl": 2,
+"t": "Fetal Scalp Blood Sampling"
+},
+{
+"ch": 24,
+"pg": 470,
+"lvl": 2,
+"t": "Scalp Stimulation"
+},
+{
+"ch": 24,
+"pg": 471,
+"lvl": 2,
+"t": "Vibroacoustic Stimulation"
+},
+{
+"ch": 24,
+"pg": 471,
+"lvl": 2,
+"t": "Fetal Pulse Oximetry"
+},
+{
+"ch": 24,
+"pg": 471,
+"lvl": 2,
+"t": "Fetal Electrocardiography"
+},
+{
+"ch": 24,
+"pg": 472,
+"lvl": 1,
+"t": "Nonreassuring Fetal Status"
+},
+{
+"ch": 24,
+"pg": 473,
+"lvl": 2,
+"t": "Meconium in the Amnionic Fluid"
+},
+{
+"ch": 24,
+"pg": 473,
+"lvl": 2,
+"t": "Management Options"
+},
+{
+"ch": 24,
+"pg": 474,
+"lvl": 3,
+"t": "Tocolysis"
+},
+{
+"ch": 24,
+"pg": 474,
+"lvl": 3,
+"t": "Amnioinfusion"
+},
+{
+"ch": 24,
+"pg": 475,
+"lvl": 2,
+"t": "Benefits of Electronic Fetal Heart"
+},
+{
+"ch": 24,
+"pg": 475,
+"lvl": 2,
+"t": "Rate Monitoring"
+},
+{
+"ch": 24,
+"pg": 476,
+"lvl": 2,
+"t": "Current Recommendations"
+},
+{
+"ch": 24,
+"pg": 476,
+"lvl": 1,
+"t": "Intrapartum Surveillance"
+},
+{
+"ch": 24,
+"pg": 476,
+"lvl": 1,
+"t": "Of Uterine Activity"
+},
+{
+"ch": 24,
+"pg": 477,
+"lvl": 2,
+"t": "Patterns of Uterine Activity"
+},
+{
+"ch": 24,
+"pg": 478,
+"lvl": 2,
+"t": "Uterine Contraction Terminology"
+},
+{
+"ch": 24,
+"pg": 478,
+"lvl": 2,
+"t": "Electronic Fetal Monitoring Complications"
+},
+{
+"ch": 25,
+"pg": 482,
+"lvl": 1,
+"t": "General Principles"
+},
+{
+"ch": 25,
+"pg": 482,
+"lvl": 2,
+"t": "Obstetrical Anesthesia Services"
+},
+{
+"ch": 25,
+"pg": 483,
+"lvl": 2,
+"t": "Principles of Pain Relief"
+},
+{
+"ch": 25,
+"pg": 483,
+"lvl": 1,
+"t": "Analgesia And Sedation During Labor"
+},
+{
+"ch": 25,
+"pg": 483,
+"lvl": 2,
+"t": "Parenteral Agents"
+},
+{
+"ch": 25,
+"pg": 483,
+"lvl": 3,
+"t": "Meperidine and Promethazine"
+},
+{
+"ch": 25,
+"pg": 484,
+"lvl": 3,
+"t": "Butorphanol"
+},
+{
+"ch": 25,
+"pg": 484,
+"lvl": 3,
+"t": "Fentanyl"
+},
+{
+"ch": 25,
+"pg": 484,
+"lvl": 3,
+"t": "Remifentanil"
+},
+{
+"ch": 25,
+"pg": 484,
+"lvl": 3,
+"t": "Parenteral Agent Safety"
+},
+{
+"ch": 25,
+"pg": 484,
+"lvl": 2,
+"t": "Nitrous Oxide"
+},
+{
+"ch": 25,
+"pg": 485,
+"lvl": 1,
+"t": "Nerve Blocks"
+},
+{
+"ch": 25,
+"pg": 485,
+"lvl": 2,
+"t": "Anesthetic Agents"
+},
+{
+"ch": 25,
+"pg": 485,
+"lvl": 3,
+"t": "Central Nervous System Toxicity"
+},
+{
+"ch": 25,
+"pg": 486,
+"lvl": 3,
+"t": "Cardiovascular Toxicity"
+},
+{
+"ch": 25,
+"pg": 486,
+"lvl": 2,
+"t": "Pudendal Block"
+},
+{
+"ch": 25,
+"pg": 487,
+"lvl": 1,
+"t": "Neuraxial Analgesia"
+},
+{
+"ch": 25,
+"pg": 487,
+"lvl": 2,
+"t": "Neuraxial Regional Blocks"
+},
+{
+"ch": 25,
+"pg": 487,
+"lvl": 3,
+"t": "Vaginal Delivery"
+},
+{
+"ch": 25,
+"pg": 487,
+"lvl": 3,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 25,
+"pg": 489,
+"lvl": 3,
+"t": "Contraindications to Spinal Analgesia"
+},
+{
+"ch": 25,
+"pg": 490,
+"lvl": 2,
+"t": "Epidural Analgesia"
+},
+{
+"ch": 25,
+"pg": 490,
+"lvl": 2,
+"t": "Continuous Lumbar Epidural Analgesia"
+},
+{
+"ch": 25,
+"pg": 492,
+"lvl": 3,
+"t": "Effect on Labor"
+},
+{
+"ch": 25,
+"pg": 494,
+"lvl": 2,
+"t": "Epidural Opioid Analgesia"
+},
+{
+"ch": 25,
+"pg": 494,
+"lvl": 2,
+"t": "Combined Spinal\u2013Epidural Techniques"
+},
+{
+"ch": 25,
+"pg": 494,
+"lvl": 2,
+"t": "Continuous Spinal Analgesia During Labor"
+},
+{
+"ch": 25,
+"pg": 494,
+"lvl": 2,
+"t": "Dural-Puncture Epidural Analgesia"
+},
+{
+"ch": 25,
+"pg": 494,
+"lvl": 2,
+"t": "Local Infiltration Analgesia"
+},
+{
+"ch": 25,
+"pg": 495,
+"lvl": 2,
+"t": "Transversus Abdominis Plane Block"
+},
+{
+"ch": 25,
+"pg": 495,
+"lvl": 1,
+"t": "General Anesthesia"
+},
+{
+"ch": 25,
+"pg": 495,
+"lvl": 2,
+"t": "Patient Preparation"
+},
+{
+"ch": 25,
+"pg": 496,
+"lvl": 2,
+"t": "Induction of Anesthesia"
+},
+{
+"ch": 25,
+"pg": 496,
+"lvl": 2,
+"t": "Intubation"
+},
+{
+"ch": 25,
+"pg": 496,
+"lvl": 2,
+"t": "Inhalational Anesthetics"
+},
+{
+"ch": 25,
+"pg": 496,
+"lvl": 2,
+"t": "Extubation"
+},
+{
+"ch": 25,
+"pg": 496,
+"lvl": 2,
+"t": "Fasting"
+},
+{
+"ch": 25,
+"pg": 497,
+"lvl": 2,
+"t": "Aspiration"
+},
+{
+"ch": 26,
+"pg": 501,
+"lvl": 2,
+"t": "Risks"
+},
+{
+"ch": 26,
+"pg": 501,
+"lvl": 1,
+"t": "Labor Induction"
+},
+{
+"ch": 26,
+"pg": 502,
+"lvl": 2,
+"t": "Elective Labor Induction"
+},
+{
+"ch": 26,
+"pg": 502,
+"lvl": 2,
+"t": "Factors Affecting Induction Success"
+},
+{
+"ch": 26,
+"pg": 503,
+"lvl": 1,
+"t": "Preinduction Cervical Ripening"
+},
+{
+"ch": 26,
+"pg": 503,
+"lvl": 2,
+"t": "Cervical \u201cFavorability\u201d"
+},
+{
+"ch": 26,
+"pg": 504,
+"lvl": 2,
+"t": "Pharmacological Agents"
+},
+{
+"ch": 26,
+"pg": 504,
+"lvl": 2,
+"t": "Prostaglandin E2"
+},
+{
+"ch": 26,
+"pg": 505,
+"lvl": 3,
+"t": "Administration"
+},
+{
+"ch": 26,
+"pg": 505,
+"lvl": 2,
+"t": "Prostaglandin E1"
+},
+{
+"ch": 26,
+"pg": 505,
+"lvl": 3,
+"t": "Vaginal Administration"
+},
+{
+"ch": 26,
+"pg": 505,
+"lvl": 3,
+"t": "Oral Administration"
+},
+{
+"ch": 26,
+"pg": 506,
+"lvl": 2,
+"t": "Nitric Oxide Donors"
+},
+{
+"ch": 26,
+"pg": 506,
+"lvl": 2,
+"t": "Mechanical Techniques"
+},
+{
+"ch": 26,
+"pg": 506,
+"lvl": 3,
+"t": "Transcervical Catheter"
+},
+{
+"ch": 26,
+"pg": 507,
+"lvl": 3,
+"t": "Hygroscopic Cervical Dilators"
+},
+{
+"ch": 26,
+"pg": 507,
+"lvl": 1,
+"t": "Methods Of Induction"
+},
+{
+"ch": 26,
+"pg": 507,
+"lvl": 1,
+"t": "And Augmentation"
+},
+{
+"ch": 26,
+"pg": 507,
+"lvl": 2,
+"t": "Oxytocin"
+},
+{
+"ch": 26,
+"pg": 507,
+"lvl": 3,
+"t": "Intravenous Oxytocin Administration"
+},
+{
+"ch": 26,
+"pg": 508,
+"lvl": 3,
+"t": "Oxytocin Regimens"
+},
+{
+"ch": 26,
+"pg": 508,
+"lvl": 3,
+"t": "Interval Between Incremental Dosing"
+},
+{
+"ch": 26,
+"pg": 508,
+"lvl": 3,
+"t": "Maximal Oxytocin Dosage"
+},
+{
+"ch": 26,
+"pg": 508,
+"lvl": 2,
+"t": "Risks versus Benefits"
+},
+{
+"ch": 26,
+"pg": 509,
+"lvl": 2,
+"t": "Uterine Contraction Pressures"
+},
+{
+"ch": 26,
+"pg": 509,
+"lvl": 2,
+"t": "Amniotomy for Induction"
+},
+{
+"ch": 26,
+"pg": 509,
+"lvl": 2,
+"t": "Membrane Stripping for Labor Induction"
+},
+{
+"ch": 27,
+"pg": 513,
+"lvl": 1,
+"t": "Delivery Technique"
+},
+{
+"ch": 27,
+"pg": 513,
+"lvl": 2,
+"t": "Preparation"
+},
+{
+"ch": 27,
+"pg": 513,
+"lvl": 2,
+"t": "Delivery of the Head"
+},
+{
+"ch": 27,
+"pg": 514,
+"lvl": 2,
+"t": "Delivery of the Shoulders"
+},
+{
+"ch": 27,
+"pg": 515,
+"lvl": 2,
+"t": "Cord Clamping"
+},
+{
+"ch": 27,
+"pg": 515,
+"lvl": 2,
+"t": "Occiput Transverse Position"
+},
+{
+"ch": 27,
+"pg": 515,
+"lvl": 2,
+"t": "Persistent Occiput Posterior Position"
+},
+{
+"ch": 27,
+"pg": 516,
+"lvl": 1,
+"t": "Shoulder Dystocia"
+},
+{
+"ch": 27,
+"pg": 516,
+"lvl": 2,
+"t": "Maternal and Neonatal Consequences"
+},
+{
+"ch": 27,
+"pg": 516,
+"lvl": 2,
+"t": "Prediction and Prevention"
+},
+{
+"ch": 27,
+"pg": 519,
+"lvl": 2,
+"t": "Water Birth"
+},
+{
+"ch": 27,
+"pg": 519,
+"lvl": 2,
+"t": "Female Genital Mutilation"
+},
+{
+"ch": 27,
+"pg": 519,
+"lvl": 1,
+"t": "Special Populations"
+},
+{
+"ch": 27,
+"pg": 519,
+"lvl": 2,
+"t": "Home Birth"
+},
+{
+"ch": 27,
+"pg": 520,
+"lvl": 2,
+"t": "Prior Pelvic Reconstructive Surgery"
+},
+{
+"ch": 27,
+"pg": 520,
+"lvl": 2,
+"t": "Anomalous Fetuses"
+},
+{
+"ch": 27,
+"pg": 521,
+"lvl": 1,
+"t": "Third Stage Of Labor"
+},
+{
+"ch": 27,
+"pg": 521,
+"lvl": 2,
+"t": "Delivery of the Placenta"
+},
+{
+"ch": 27,
+"pg": 521,
+"lvl": 2,
+"t": "Management of the Third Stage"
+},
+{
+"ch": 27,
+"pg": 522,
+"lvl": 3,
+"t": "High-dose Oxytocin"
+},
+{
+"ch": 27,
+"pg": 522,
+"lvl": 3,
+"t": "Other Agents"
+},
+{
+"ch": 27,
+"pg": 522,
+"lvl": 2,
+"t": "Manual Removal of Placenta"
+},
+{
+"ch": 27,
+"pg": 522,
+"lvl": 1,
+"t": "Immediate Postpartum Care"
+},
+{
+"ch": 27,
+"pg": 523,
+"lvl": 2,
+"t": "Skin-to-skin Contact"
+},
+{
+"ch": 27,
+"pg": 523,
+"lvl": 2,
+"t": "Lower Genital Tract Lacerations"
+},
+{
+"ch": 27,
+"pg": 524,
+"lvl": 2,
+"t": "Episiotomy"
+},
+{
+"ch": 27,
+"pg": 525,
+"lvl": 2,
+"t": "Laceration and Episiotomy Repairs"
+},
+{
+"ch": 27,
+"pg": 528,
+"lvl": 2,
+"t": "Perineal Laceration Care"
+},
+{
+"ch": 28,
+"pg": 534,
+"lvl": 2,
+"t": "Examination"
+},
+{
+"ch": 28,
+"pg": 534,
+"lvl": 1,
+"t": "Delivery Route"
+},
+{
+"ch": 28,
+"pg": 535,
+"lvl": 2,
+"t": "Term Breech Fetus"
+},
+{
+"ch": 28,
+"pg": 535,
+"lvl": 2,
+"t": "Preterm Breech Fetus"
+},
+{
+"ch": 28,
+"pg": 536,
+"lvl": 2,
+"t": "Delivery Complications"
+},
+{
+"ch": 28,
+"pg": 537,
+"lvl": 3,
+"t": "Pelvimetry"
+},
+{
+"ch": 28,
+"pg": 537,
+"lvl": 2,
+"t": "Labor Management"
+},
+{
+"ch": 28,
+"pg": 537,
+"lvl": 2,
+"t": "Labor Induction or Augmentation"
+},
+{
+"ch": 28,
+"pg": 538,
+"lvl": 2,
+"t": "Vaginal Delivery Methods"
+},
+{
+"ch": 28,
+"pg": 538,
+"lvl": 2,
+"t": "Spontaneous Breech Delivery"
+},
+{
+"ch": 28,
+"pg": 539,
+"lvl": 3,
+"t": "Nuchal Arm"
+},
+{
+"ch": 28,
+"pg": 540,
+"lvl": 3,
+"t": "Delivery of the"
+},
+{
+"ch": 28,
+"pg": 540,
+"lvl": 3,
+"t": "Aftercoming Head"
+},
+{
+"ch": 28,
+"pg": 542,
+"lvl": 3,
+"t": "Head Entrapment"
+},
+{
+"ch": 28,
+"pg": 542,
+"lvl": 2,
+"t": "Total Breech Extraction"
+},
+{
+"ch": 28,
+"pg": 542,
+"lvl": 3,
+"t": "Frank Breech"
+},
+{
+"ch": 28,
+"pg": 542,
+"lvl": 3,
+"t": "Incomplete or Complete Breech"
+},
+{
+"ch": 28,
+"pg": 543,
+"lvl": 1,
+"t": "External Cephalic Version"
+},
+{
+"ch": 28,
+"pg": 544,
+"lvl": 3,
+"t": "Tocolysis"
+},
+{
+"ch": 28,
+"pg": 544,
+"lvl": 3,
+"t": "Conduction Analgesia"
+},
+{
+"ch": 28,
+"pg": 544,
+"lvl": 2,
+"t": "Moxibustion"
+},
+{
+"ch": 29,
+"pg": 548,
+"lvl": 1,
+"t": "Classification And Prerequisites"
+},
+{
+"ch": 29,
+"pg": 548,
+"lvl": 1,
+"t": "Incidence And Indications"
+},
+{
+"ch": 29,
+"pg": 550,
+"lvl": 3,
+"t": "Lacerations"
+},
+{
+"ch": 29,
+"pg": 550,
+"lvl": 3,
+"t": "Infection and Subsequent-pregnancy Morbidity"
+},
+{
+"ch": 29,
+"pg": 550,
+"lvl": 3,
+"t": "Pelvic Floor Disorders"
+},
+{
+"ch": 29,
+"pg": 550,
+"lvl": 2,
+"t": "Perinatal Morbidity"
+},
+{
+"ch": 29,
+"pg": 550,
+"lvl": 3,
+"t": "Acute Perinatal Injury"
+},
+{
+"ch": 29,
+"pg": 551,
+"lvl": 3,
+"t": "Mechanisms of Acute Injury"
+},
+{
+"ch": 29,
+"pg": 551,
+"lvl": 3,
+"t": "Long-term Infant Morbidity"
+},
+{
+"ch": 29,
+"pg": 551,
+"lvl": 3,
+"t": "Trial of Operative Vaginal Delivery"
+},
+{
+"ch": 29,
+"pg": 552,
+"lvl": 1,
+"t": "Forceps Delivery"
+},
+{
+"ch": 29,
+"pg": 552,
+"lvl": 2,
+"t": "Design"
+},
+{
+"ch": 29,
+"pg": 552,
+"lvl": 2,
+"t": "Blade Application and Delivery"
+},
+{
+"ch": 29,
+"pg": 555,
+"lvl": 2,
+"t": "Manual Rotation"
+},
+{
+"ch": 29,
+"pg": 555,
+"lvl": 2,
+"t": "Persistent Occiput Posterior Positions"
+},
+{
+"ch": 29,
+"pg": 556,
+"lvl": 2,
+"t": "Occiput Transverse Positions"
+},
+{
+"ch": 29,
+"pg": 557,
+"lvl": 2,
+"t": "Face Presentations"
+},
+{
+"ch": 29,
+"pg": 557,
+"lvl": 1,
+"t": "Vacuum-Assisted Delivery"
+},
+{
+"ch": 29,
+"pg": 557,
+"lvl": 2,
+"t": "Vacuum Extractor Design"
+},
+{
+"ch": 29,
+"pg": 559,
+"lvl": 1,
+"t": "Training"
+},
+{
+"ch": 30,
+"pg": 563,
+"lvl": 1,
+"t": "Cesarean Delivery Risks"
+},
+{
+"ch": 30,
+"pg": 563,
+"lvl": 2,
+"t": "Maternal Mortality and Morbidity"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 2,
+"t": "Neonatal Morbidity"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 2,
+"t": "Cesarean Delivery on Maternal Request"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 1,
+"t": "Patient Preparation"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 2,
+"t": "Delivery Availability"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 2,
+"t": "Informed Consent"
+},
+{
+"ch": 30,
+"pg": 564,
+"lvl": 2,
+"t": "Timing of Scheduled Cesarean Delivery"
+},
+{
+"ch": 30,
+"pg": 565,
+"lvl": 2,
+"t": "Preoperative Care"
+},
+{
+"ch": 30,
+"pg": 565,
+"lvl": 2,
+"t": "Infection Prevention"
+},
+{
+"ch": 30,
+"pg": 565,
+"lvl": 3,
+"t": "Antibiotic Prophylaxis"
+},
+{
+"ch": 30,
+"pg": 566,
+"lvl": 3,
+"t": "Other Preventions"
+},
+{
+"ch": 30,
+"pg": 566,
+"lvl": 2,
+"t": "Surgical Safety"
+},
+{
+"ch": 30,
+"pg": 566,
+"lvl": 1,
+"t": "Cesarean Delivery Technique"
+},
+{
+"ch": 30,
+"pg": 566,
+"lvl": 2,
+"t": "Laparotomy"
+},
+{
+"ch": 30,
+"pg": 567,
+"lvl": 3,
+"t": "Transverse Incisions"
+},
+{
+"ch": 30,
+"pg": 567,
+"lvl": 3,
+"t": "Midline Vertical Incision"
+},
+{
+"ch": 30,
+"pg": 568,
+"lvl": 3,
+"t": "Low Transverse Cesarean Incision"
+},
+{
+"ch": 30,
+"pg": 573,
+"lvl": 3,
+"t": "Adhesions"
+},
+{
+"ch": 30,
+"pg": 573,
+"lvl": 3,
+"t": "Abdominal Closure"
+},
+{
+"ch": 30,
+"pg": 573,
+"lvl": 3,
+"t": "Joel-Cohen and Misgav Ladach Techniques"
+},
+{
+"ch": 30,
+"pg": 574,
+"lvl": 3,
+"t": "Classical Cesarean Incision"
+},
+{
+"ch": 30,
+"pg": 575,
+"lvl": 1,
+"t": "Peripartum Hysterectomy"
+},
+{
+"ch": 30,
+"pg": 575,
+"lvl": 2,
+"t": "Hysterectomy Technique"
+},
+{
+"ch": 30,
+"pg": 577,
+"lvl": 3,
+"t": "Total Hysterectomy"
+},
+{
+"ch": 30,
+"pg": 578,
+"lvl": 3,
+"t": "Supracervical Hysterectomy"
+},
+{
+"ch": 30,
+"pg": 578,
+"lvl": 3,
+"t": "Salpingo-oophorectomy"
+},
+{
+"ch": 30,
+"pg": 578,
+"lvl": 2,
+"t": "Urinary Tract or Bowel Injury"
+},
+{
+"ch": 30,
+"pg": 578,
+"lvl": 3,
+"t": "Cystotomy"
+},
+{
+"ch": 30,
+"pg": 579,
+"lvl": 3,
+"t": "Ureteral Injury"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 3,
+"t": "Bowel Injury"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 1,
+"t": "Postoperative Care"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 2,
+"t": "Euvolemia Evaluation"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 2,
+"t": "Recovery Suite"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 2,
+"t": "Hospital Care until Discharge"
+},
+{
+"ch": 30,
+"pg": 580,
+"lvl": 3,
+"t": "Analgesia, Vital Signs, Intravenous Fluids"
+},
+{
+"ch": 30,
+"pg": 581,
+"lvl": 3,
+"t": "Bladder and Bowel Function"
+},
+{
+"ch": 30,
+"pg": 581,
+"lvl": 2,
+"t": "Hospital Discharge"
+},
+{
+"ch": 31,
+"pg": 586,
+"lvl": 1,
+"t": "100 Years Of Controversy"
+},
+{
+"ch": 31,
+"pg": 587,
+"lvl": 1,
+"t": "Influencing Factors"
+},
+{
+"ch": 31,
+"pg": 588,
+"lvl": 1,
+"t": "Delivery Route Risks"
+},
+{
+"ch": 31,
+"pg": 588,
+"lvl": 2,
+"t": "Maternal Risks"
+},
+{
+"ch": 31,
+"pg": 589,
+"lvl": 2,
+"t": "perinatal Risks"
+},
+{
+"ch": 31,
+"pg": 589,
+"lvl": 1,
+"t": "Trial Of Labor Selection"
+},
+{
+"ch": 31,
+"pg": 589,
+"lvl": 1,
+"t": "Considerations"
+},
+{
+"ch": 31,
+"pg": 590,
+"lvl": 2,
+"t": "prior Uterine Incision"
+},
+{
+"ch": 31,
+"pg": 590,
+"lvl": 3,
+"t": "Prior Incision Type"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 3,
+"t": "Prior Incision Closure"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 3,
+"t": "Number of Prior Cesarean Incisions"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 3,
+"t": "Imaging of Prior Incision"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 2,
+"t": "prior Uterine Ruhture"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 2,
+"t": "Interdelivery Interval"
+},
+{
+"ch": 31,
+"pg": 591,
+"lvl": 2,
+"t": "prior Vaginal Delivery"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 2,
+"t": "Fetal Size and Lie"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 2,
+"t": "Multifetal Gestation"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 2,
+"t": "Maternal Obesity"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 2,
+"t": "Fetal Death"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 1,
+"t": "Labor And Delivery Considerations"
+},
+{
+"ch": 31,
+"pg": 592,
+"lvl": 2,
+"t": "Timing"
+},
+{
+"ch": 31,
+"pg": 593,
+"lvl": 2,
+"t": "Cervical Rihening and Labor Stimulation"
+},
+{
+"ch": 31,
+"pg": 593,
+"lvl": 3,
+"t": "Oxytocin"
+},
+{
+"ch": 31,
+"pg": 593,
+"lvl": 3,
+"t": "Prostaglandins"
+},
+{
+"ch": 31,
+"pg": 593,
+"lvl": 3,
+"t": "Mechanical Methods"
+},
+{
+"ch": 31,
+"pg": 593,
+"lvl": 2,
+"t": "Ehidural Analgesia"
+},
+{
+"ch": 31,
+"pg": 594,
+"lvl": 2,
+"t": "UTERINE SCAR RUpTURE"
+},
+{
+"ch": 31,
+"pg": 595,
+"lvl": 2,
+"t": "MULTIpLE REpEAT CESAREAN DELIVERIES"
+},
+{
+"ch": 31,
+"pg": 596,
+"lvl": 2,
+"t": "VAGINAL BIRTh AFTER CESAREAN\u20142021"
+},
+{
+"ch": 32,
+"pg": 601,
+"lvl": 1,
+"t": "Transition To Air Breathing"
+},
+{
+"ch": 32,
+"pg": 602,
+"lvl": 1,
+"t": "Care In The Delivery Room"
+},
+{
+"ch": 32,
+"pg": 602,
+"lvl": 2,
+"t": "Immediate Care"
+},
+{
+"ch": 32,
+"pg": 602,
+"lvl": 2,
+"t": "Umbilical Cord Management"
+},
+{
+"ch": 32,
+"pg": 602,
+"lvl": 2,
+"t": "Newborn Resuscitation"
+},
+{
+"ch": 32,
+"pg": 603,
+"lvl": 2,
+"t": "Resuscitation Protocol"
+},
+{
+"ch": 32,
+"pg": 603,
+"lvl": 3,
+"t": "Initial Assessment"
+},
+{
+"ch": 32,
+"pg": 604,
+"lvl": 3,
+"t": "Mask Ventilation"
+},
+{
+"ch": 32,
+"pg": 604,
+"lvl": 3,
+"t": "Alternative Airway"
+},
+{
+"ch": 32,
+"pg": 605,
+"lvl": 3,
+"t": "Resuscitation Discontinuation"
+},
+{
+"ch": 32,
+"pg": 605,
+"lvl": 1,
+"t": "Evaluation Of Newborn Condition"
+},
+{
+"ch": 32,
+"pg": 605,
+"lvl": 2,
+"t": "Apgar Score"
+},
+{
+"ch": 32,
+"pg": 605,
+"lvl": 3,
+"t": "Chest Compressions"
+},
+{
+"ch": 32,
+"pg": 606,
+"lvl": 2,
+"t": "Umbilical Cord Blood Acid\u2013Base Studies"
+},
+{
+"ch": 32,
+"pg": 606,
+"lvl": 2,
+"t": "Fetal Acid\u2013Base Physiology"
+},
+{
+"ch": 32,
+"pg": 607,
+"lvl": 2,
+"t": "Clinical Significance"
+},
+{
+"ch": 32,
+"pg": 607,
+"lvl": 2,
+"t": "of Acidemia"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 3,
+"t": "Respiratory Acidemia"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 3,
+"t": "Metabolic Acidemia"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 2,
+"t": "Recommendations for Cord Blood Gas"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 2,
+"t": "Determinations"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 1,
+"t": "Preventive Care"
+},
+{
+"ch": 32,
+"pg": 608,
+"lvl": 2,
+"t": "Eye Infection Prophylaxis"
+},
+{
+"ch": 32,
+"pg": 609,
+"lvl": 2,
+"t": "Hepatitis B Immunization"
+},
+{
+"ch": 32,
+"pg": 609,
+"lvl": 2,
+"t": "Vitamin K"
+},
+{
+"ch": 32,
+"pg": 609,
+"lvl": 1,
+"t": "Covid-19"
+},
+{
+"ch": 32,
+"pg": 609,
+"lvl": 2,
+"t": "Newborn Screening"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Gestational Age Estimation"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Care of Skin and Umbilical Cord"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Feeding and Weight Loss"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Stools and Urine"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Neonatal Hyperbilirubinemia"
+},
+{
+"ch": 32,
+"pg": 610,
+"lvl": 2,
+"t": "Male Circumcision"
+},
+{
+"ch": 32,
+"pg": 611,
+"lvl": 2,
+"t": "Rooming In and Hospital Discharge"
+},
+{
+"ch": 33,
+"pg": 614,
+"lvl": 2,
+"t": "Transient Tachypnea of the Newborn"
+},
+{
+"ch": 33,
+"pg": 614,
+"lvl": 1,
+"t": "Respiratory Distress"
+},
+{
+"ch": 33,
+"pg": 615,
+"lvl": 2,
+"t": "Respiratory Distress Syndrome"
+},
+{
+"ch": 33,
+"pg": 615,
+"lvl": 2,
+"t": "Meconium Aspiration Syndrome"
+},
+{
+"ch": 33,
+"pg": 616,
+"lvl": 1,
+"t": "Neonatal Encephalopathy And"
+},
+{
+"ch": 33,
+"pg": 616,
+"lvl": 1,
+"t": "Cerebral Palsy"
+},
+{
+"ch": 33,
+"pg": 616,
+"lvl": 2,
+"t": "Neonatal Encephalopathy"
+},
+{
+"ch": 33,
+"pg": 616,
+"lvl": 3,
+"t": "Criteria for Hypoxic-Ischemic Encephalopathy"
+},
+{
+"ch": 33,
+"pg": 617,
+"lvl": 3,
+"t": "Incidence and Epidemiological Correlates"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 3,
+"t": "Intrapartum Fetal Heart Rate Monitoring"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 3,
+"t": "Apgar Scores"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 3,
+"t": "Umbilical Cord Blood Gas Studies"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 3,
+"t": "Nucleated Red Blood Cells and Lymphocytes"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 2,
+"t": "Neuroimaging Studies in Encephalopathy"
+},
+{
+"ch": 33,
+"pg": 619,
+"lvl": 2,
+"t": "and Cerebral Palsy"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 3,
+"t": "Neuroimaging in Older Children with Cerebral Palsy"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 2,
+"t": "Intellectual Disability and Seizure Disorders"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 3,
+"t": "Autism Spectrum Disorders"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 1,
+"t": "Neonatal Abstinence Syndrome"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 1,
+"t": "Hematological Disorders"
+},
+{
+"ch": 33,
+"pg": 620,
+"lvl": 2,
+"t": "Anemia"
+},
+{
+"ch": 33,
+"pg": 621,
+"lvl": 2,
+"t": "Polycythemia"
+},
+{
+"ch": 33,
+"pg": 621,
+"lvl": 2,
+"t": "Hyperbilirubinemia"
+},
+{
+"ch": 33,
+"pg": 621,
+"lvl": 2,
+"t": "Vitamin K Deficiency Bleeding"
+},
+{
+"ch": 33,
+"pg": 622,
+"lvl": 1,
+"t": "Newborn Injuries"
+},
+{
+"ch": 33,
+"pg": 622,
+"lvl": 2,
+"t": "Cranial Injuries"
+},
+{
+"ch": 33,
+"pg": 622,
+"lvl": 3,
+"t": "Intracranial Hemorrhage"
+},
+{
+"ch": 33,
+"pg": 623,
+"lvl": 3,
+"t": "Extracranial Hemorrhage"
+},
+{
+"ch": 33,
+"pg": 624,
+"lvl": 3,
+"t": "Skull Fractures"
+},
+{
+"ch": 33,
+"pg": 624,
+"lvl": 2,
+"t": "Spinal Cord Injury"
+},
+{
+"ch": 33,
+"pg": 624,
+"lvl": 2,
+"t": "Peripheral Nerve Injuries"
+},
+{
+"ch": 33,
+"pg": 624,
+"lvl": 3,
+"t": "Brachial Plexopathy"
+},
+{
+"ch": 33,
+"pg": 625,
+"lvl": 3,
+"t": "Facial Paralysis"
+},
+{
+"ch": 33,
+"pg": 625,
+"lvl": 2,
+"t": "Fractures"
+},
+{
+"ch": 33,
+"pg": 625,
+"lvl": 2,
+"t": "Soft Tissue Injury"
+},
+{
+"ch": 33,
+"pg": 625,
+"lvl": 2,
+"t": "Congenital Deformity Injuries"
+},
+{
+"ch": 34,
+"pg": 630,
+"lvl": 2,
+"t": "Etiopathogenesis"
+},
+{
+"ch": 34,
+"pg": 630,
+"lvl": 1,
+"t": "Respiratory Distress Syndrome"
+},
+{
+"ch": 34,
+"pg": 632,
+"lvl": 3,
+"t": "Surfactant Prophylaxis and Rescue Therapy"
+},
+{
+"ch": 34,
+"pg": 632,
+"lvl": 3,
+"t": "Antenatal Corticosteroids"
+},
+{
+"ch": 34,
+"pg": 632,
+"lvl": 3,
+"t": "Amniocentesis to Assess Fetal Lung Maturity"
+},
+{
+"ch": 34,
+"pg": 632,
+"lvl": 1,
+"t": "Necrotizing Enterocolitis"
+},
+{
+"ch": 34,
+"pg": 633,
+"lvl": 1,
+"t": "Retinopathy Of Prematurity"
+},
+{
+"ch": 34,
+"pg": 633,
+"lvl": 1,
+"t": "Brain Disorders"
+},
+{
+"ch": 34,
+"pg": 633,
+"lvl": 2,
+"t": "Intracranial Hemorrhage"
+},
+{
+"ch": 34,
+"pg": 633,
+"lvl": 2,
+"t": "Intraventricular Hemorrhage"
+},
+{
+"ch": 34,
+"pg": 634,
+"lvl": 3,
+"t": "Incidence and Severity"
+},
+{
+"ch": 34,
+"pg": 634,
+"lvl": 3,
+"t": "Other Preventive Methods"
+},
+{
+"ch": 34,
+"pg": 635,
+"lvl": 2,
+"t": "Periventricular Leukomalacia"
+},
+{
+"ch": 34,
+"pg": 635,
+"lvl": 1,
+"t": "Cerebral Palsy"
+},
+{
+"ch": 34,
+"pg": 635,
+"lvl": 2,
+"t": "Risks"
+},
+{
+"ch": 34,
+"pg": 635,
+"lvl": 3,
+"t": "Ischemia"
+},
+{
+"ch": 34,
+"pg": 635,
+"lvl": 3,
+"t": "Perinatal Infection/Inflammation"
+},
+{
+"ch": 34,
+"pg": 636,
+"lvl": 2,
+"t": "Prevention\u2014Neuroprotection"
+},
+{
+"ch": 35,
+"pg": 640,
+"lvl": 1,
+"t": "Etiologies"
+},
+{
+"ch": 35,
+"pg": 641,
+"lvl": 1,
+"t": "Evaluation Of The Stillborn Fetus"
+},
+{
+"ch": 35,
+"pg": 641,
+"lvl": 2,
+"t": "Clinical Examination"
+},
+{
+"ch": 35,
+"pg": 643,
+"lvl": 2,
+"t": "Placental Examination"
+},
+{
+"ch": 35,
+"pg": 643,
+"lvl": 2,
+"t": "Autopsy"
+},
+{
+"ch": 35,
+"pg": 643,
+"lvl": 1,
+"t": "Perinatal Care"
+},
+{
+"ch": 35,
+"pg": 643,
+"lvl": 1,
+"t": "Prior Stillbirth"
+},
+{
+"ch": 35,
+"pg": 644,
+"lvl": 1,
+"t": "Changes In Stillbirth Rates"
+},
+{
+"ch": 36,
+"pg": 649,
+"lvl": 1,
+"t": "The Fourth Trimester"
+},
+{
+"ch": 36,
+"pg": 650,
+"lvl": 1,
+"t": "Reproductive Tract Involution"
+},
+{
+"ch": 36,
+"pg": 650,
+"lvl": 2,
+"t": "Birth Canal"
+},
+{
+"ch": 36,
+"pg": 650,
+"lvl": 2,
+"t": "Uterus"
+},
+{
+"ch": 36,
+"pg": 651,
+"lvl": 1,
+"t": "Placental Site Involution"
+},
+{
+"ch": 36,
+"pg": 651,
+"lvl": 2,
+"t": "Subinvolution"
+},
+{
+"ch": 36,
+"pg": 652,
+"lvl": 2,
+"t": "Late Postpartum Hemorrhage"
+},
+{
+"ch": 36,
+"pg": 652,
+"lvl": 1,
+"t": "Urinary Tract"
+},
+{
+"ch": 36,
+"pg": 653,
+"lvl": 1,
+"t": "Peritoneum And Abdominal Wall"
+},
+{
+"ch": 36,
+"pg": 653,
+"lvl": 1,
+"t": "Blood And Blood Volume"
+},
+{
+"ch": 36,
+"pg": 653,
+"lvl": 2,
+"t": "Hematological and Coagulation Changes"
+},
+{
+"ch": 36,
+"pg": 653,
+"lvl": 2,
+"t": "Pregnancy-Induced Hypervolemia"
+},
+{
+"ch": 36,
+"pg": 653,
+"lvl": 2,
+"t": "Postpartum Diuresis"
+},
+{
+"ch": 36,
+"pg": 654,
+"lvl": 1,
+"t": "Lactation And Breastfeeding"
+},
+{
+"ch": 36,
+"pg": 654,
+"lvl": 2,
+"t": "Breast Anatomy and Secretory Products"
+},
+{
+"ch": 36,
+"pg": 655,
+"lvl": 2,
+"t": "Immunological Consequences"
+},
+{
+"ch": 36,
+"pg": 655,
+"lvl": 2,
+"t": "of Breastfeeding"
+},
+{
+"ch": 36,
+"pg": 655,
+"lvl": 2,
+"t": "Breast Care"
+},
+{
+"ch": 36,
+"pg": 656,
+"lvl": 2,
+"t": "Breastfeeding Contraindications"
+},
+{
+"ch": 36,
+"pg": 656,
+"lvl": 2,
+"t": "Drugs Secreted in Milk"
+},
+{
+"ch": 36,
+"pg": 657,
+"lvl": 2,
+"t": "Breast Engorgement"
+},
+{
+"ch": 36,
+"pg": 657,
+"lvl": 2,
+"t": "Other Lactation Issues"
+},
+{
+"ch": 36,
+"pg": 657,
+"lvl": 1,
+"t": "Hospital Care"
+},
+{
+"ch": 36,
+"pg": 658,
+"lvl": 2,
+"t": "Perineal Care"
+},
+{
+"ch": 36,
+"pg": 658,
+"lvl": 2,
+"t": "Bladder Function"
+},
+{
+"ch": 36,
+"pg": 658,
+"lvl": 2,
+"t": "Pain, Mood, and Cognition"
+},
+{
+"ch": 36,
+"pg": 659,
+"lvl": 2,
+"t": "Neuromusculoskeletal Problems"
+},
+{
+"ch": 36,
+"pg": 659,
+"lvl": 2,
+"t": "Immunizations"
+},
+{
+"ch": 36,
+"pg": 660,
+"lvl": 2,
+"t": "Hospital Discharge"
+},
+{
+"ch": 36,
+"pg": 660,
+"lvl": 1,
+"t": "Home Care"
+},
+{
+"ch": 36,
+"pg": 660,
+"lvl": 2,
+"t": "Coitus"
+},
+{
+"ch": 36,
+"pg": 660,
+"lvl": 2,
+"t": "Follow-Up Care"
+},
+{
+"ch": 37,
+"pg": 664,
+"lvl": 1,
+"t": "Puerperal Pelvic Infections"
+},
+{
+"ch": 37,
+"pg": 664,
+"lvl": 2,
+"t": "Puerperal Fever"
+},
+{
+"ch": 37,
+"pg": 665,
+"lvl": 2,
+"t": "Uterine Infection"
+},
+{
+"ch": 37,
+"pg": 665,
+"lvl": 3,
+"t": "Predisposing Factors"
+},
+{
+"ch": 37,
+"pg": 665,
+"lvl": 3,
+"t": "Microbiology"
+},
+{
+"ch": 37,
+"pg": 667,
+"lvl": 3,
+"t": "Perioperative Prophylaxis"
+},
+{
+"ch": 37,
+"pg": 668,
+"lvl": 2,
+"t": "Complications of Uterine"
+},
+{
+"ch": 37,
+"pg": 668,
+"lvl": 2,
+"t": "and Pelvic Infections"
+},
+{
+"ch": 37,
+"pg": 668,
+"lvl": 2,
+"t": "Abdominal Incisional Infections"
+},
+{
+"ch": 37,
+"pg": 669,
+"lvl": 3,
+"t": "Vacuum-Assisted Wound Closure"
+},
+{
+"ch": 37,
+"pg": 669,
+"lvl": 3,
+"t": "Fascial Dehiscence"
+},
+{
+"ch": 37,
+"pg": 669,
+"lvl": 2,
+"t": "Necrotizing Fasciitis"
+},
+{
+"ch": 37,
+"pg": 671,
+"lvl": 2,
+"t": "Peritonitis and Adnexal Abscesses"
+},
+{
+"ch": 37,
+"pg": 671,
+"lvl": 2,
+"t": "Parametrial Phlegmon"
+},
+{
+"ch": 37,
+"pg": 671,
+"lvl": 3,
+"t": "Imaging Studies"
+},
+{
+"ch": 37,
+"pg": 672,
+"lvl": 2,
+"t": "Perineal Infections"
+},
+{
+"ch": 37,
+"pg": 673,
+"lvl": 3,
+"t": "Pathogenesis and Clinical Course"
+},
+{
+"ch": 37,
+"pg": 674,
+"lvl": 2,
+"t": "Toxic Shock Syndrome"
+},
+{
+"ch": 37,
+"pg": 675,
+"lvl": 2,
+"t": "Breast Abscess"
+},
+{
+"ch": 38,
+"pg": 679,
+"lvl": 1,
+"t": "Intrauterine Devices"
+},
+{
+"ch": 38,
+"pg": 680,
+"lvl": 2,
+"t": "Contraceptive Action"
+},
+{
+"ch": 38,
+"pg": 680,
+"lvl": 2,
+"t": "Method-specific Adverse Effects"
+},
+{
+"ch": 38,
+"pg": 680,
+"lvl": 3,
+"t": "Ectopic Pregnancy"
+},
+{
+"ch": 38,
+"pg": 680,
+"lvl": 3,
+"t": "Lost Device"
+},
+{
+"ch": 38,
+"pg": 681,
+"lvl": 3,
+"t": "Perforation"
+},
+{
+"ch": 38,
+"pg": 681,
+"lvl": 3,
+"t": "Menstrual Changes"
+},
+{
+"ch": 38,
+"pg": 681,
+"lvl": 3,
+"t": "Pregnancy with an IUD"
+},
+{
+"ch": 38,
+"pg": 682,
+"lvl": 2,
+"t": "Intrauterine Device Insertion"
+},
+{
+"ch": 38,
+"pg": 682,
+"lvl": 3,
+"t": "Timing"
+},
+{
+"ch": 38,
+"pg": 683,
+"lvl": 3,
+"t": "Postpregnancy Insertion Techniques"
+},
+{
+"ch": 38,
+"pg": 683,
+"lvl": 3,
+"t": "Interval Insertion Technique"
+},
+{
+"ch": 38,
+"pg": 684,
+"lvl": 2,
+"t": "Actions and Side Effects"
+},
+{
+"ch": 38,
+"pg": 684,
+"lvl": 2,
+"t": "Progestin Contraindications"
+},
+{
+"ch": 38,
+"pg": 684,
+"lvl": 2,
+"t": "Progestin Implants"
+},
+{
+"ch": 38,
+"pg": 684,
+"lvl": 3,
+"t": "Implant Insertion"
+},
+{
+"ch": 38,
+"pg": 685,
+"lvl": 2,
+"t": "Injectable Progestin Contraceptives"
+},
+{
+"ch": 38,
+"pg": 685,
+"lvl": 2,
+"t": "Progestin-only Pills"
+},
+{
+"ch": 38,
+"pg": 686,
+"lvl": 1,
+"t": "Combination Hormonal"
+},
+{
+"ch": 38,
+"pg": 686,
+"lvl": 1,
+"t": "Contraceptives"
+},
+{
+"ch": 38,
+"pg": 686,
+"lvl": 2,
+"t": "Mechanism of Action"
+},
+{
+"ch": 38,
+"pg": 686,
+"lvl": 2,
+"t": "Combination Oral Contraceptive Pills"
+},
+{
+"ch": 38,
+"pg": 686,
+"lvl": 3,
+"t": "Composition"
+},
+{
+"ch": 38,
+"pg": 687,
+"lvl": 2,
+"t": "Method-specific Effects"
+},
+{
+"ch": 38,
+"pg": 687,
+"lvl": 3,
+"t": "Altered Drug Efficacy"
+},
+{
+"ch": 38,
+"pg": 687,
+"lvl": 3,
+"t": "Metabolic Changes, Risks, and Benefits"
+},
+{
+"ch": 38,
+"pg": 688,
+"lvl": 2,
+"t": "Intravaginal Rings"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 2,
+"t": "Transdermal Patches"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 1,
+"t": "Barrier Methods"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 2,
+"t": "Male Condom"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 2,
+"t": "Female Condom"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 2,
+"t": "Diaphragm plus Spermicide"
+},
+{
+"ch": 38,
+"pg": 689,
+"lvl": 2,
+"t": "Cervical Cap"
+},
+{
+"ch": 38,
+"pg": 690,
+"lvl": 1,
+"t": "Fertility Awareness\u2013Based Methods"
+},
+{
+"ch": 38,
+"pg": 690,
+"lvl": 1,
+"t": "Spermicides"
+},
+{
+"ch": 38,
+"pg": 690,
+"lvl": 2,
+"t": "Contraceptive Sponge"
+},
+{
+"ch": 38,
+"pg": 691,
+"lvl": 1,
+"t": "Emergency Contraception"
+},
+{
+"ch": 38,
+"pg": 691,
+"lvl": 2,
+"t": "Hormonal Emergency Contraception"
+},
+{
+"ch": 38,
+"pg": 691,
+"lvl": 2,
+"t": "Copper-containing Intrauterine Devices"
+},
+{
+"ch": 39,
+"pg": 696,
+"lvl": 2,
+"t": "Method Selection"
+},
+{
+"ch": 39,
+"pg": 696,
+"lvl": 1,
+"t": "Puerperal Tubal Sterilization"
+},
+{
+"ch": 39,
+"pg": 696,
+"lvl": 2,
+"t": "Timing"
+},
+{
+"ch": 39,
+"pg": 698,
+"lvl": 1,
+"t": "Nonpuerperal Tubal Sterilization"
+},
+{
+"ch": 39,
+"pg": 698,
+"lvl": 1,
+"t": "Long-Term Complications"
+},
+{
+"ch": 39,
+"pg": 698,
+"lvl": 2,
+"t": "Contraceptive Failure"
+},
+{
+"ch": 39,
+"pg": 699,
+"lvl": 2,
+"t": "Other Effects"
+},
+{
+"ch": 39,
+"pg": 699,
+"lvl": 2,
+"t": "Tubal Sterilization Reversal"
+},
+{
+"ch": 39,
+"pg": 699,
+"lvl": 1,
+"t": "Transcervical Sterilization"
+},
+{
+"ch": 39,
+"pg": 700,
+"lvl": 1,
+"t": "Vasectomy"
+},
+{
+"ch": 40,
+"pg": 703,
+"lvl": 1,
+"t": "Terminology And Diagnosis"
+},
+{
+"ch": 40,
+"pg": 703,
+"lvl": 2,
+"t": "Diagnosis of Hypertensive Disorders"
+},
+{
+"ch": 40,
+"pg": 704,
+"lvl": 2,
+"t": "Preeclampsia Syndrome"
+},
+{
+"ch": 40,
+"pg": 705,
+"lvl": 2,
+"t": "Hypertension"
+},
+{
+"ch": 40,
+"pg": 705,
+"lvl": 1,
+"t": "Incidence And Risk Factors"
+},
+{
+"ch": 40,
+"pg": 706,
+"lvl": 1,
+"t": "Etiopathogenesis"
+},
+{
+"ch": 40,
+"pg": 706,
+"lvl": 2,
+"t": "Phenotypic Expression"
+},
+{
+"ch": 40,
+"pg": 707,
+"lvl": 2,
+"t": "Stage I\u2014Placental Syndrome"
+},
+{
+"ch": 40,
+"pg": 707,
+"lvl": 3,
+"t": "Immunological Factors"
+},
+{
+"ch": 40,
+"pg": 708,
+"lvl": 3,
+"t": "Genetic Factors"
+},
+{
+"ch": 40,
+"pg": 708,
+"lvl": 2,
+"t": "Stage II\u2014Maternal Syndrome"
+},
+{
+"ch": 40,
+"pg": 708,
+"lvl": 3,
+"t": "Endothelial Cell Activation"
+},
+{
+"ch": 40,
+"pg": 708,
+"lvl": 3,
+"t": "Vasospasm and Hypertension"
+},
+{
+"ch": 40,
+"pg": 708,
+"lvl": 3,
+"t": "Increased Pressor Responses"
+},
+{
+"ch": 40,
+"pg": 709,
+"lvl": 3,
+"t": "Angiogenic and Antiangiogenic Factors"
+},
+{
+"ch": 40,
+"pg": 710,
+"lvl": 2,
+"t": "Cardiovascular System"
+},
+{
+"ch": 40,
+"pg": 710,
+"lvl": 3,
+"t": "Hemodynamic Changes and Cardiac Function"
+},
+{
+"ch": 40,
+"pg": 710,
+"lvl": 3,
+"t": "Myocardial Function"
+},
+{
+"ch": 40,
+"pg": 710,
+"lvl": 3,
+"t": "Ventricular Function"
+},
+{
+"ch": 40,
+"pg": 711,
+"lvl": 2,
+"t": "Blood Volume"
+},
+{
+"ch": 40,
+"pg": 711,
+"lvl": 2,
+"t": "Hematological Changes"
+},
+{
+"ch": 40,
+"pg": 711,
+"lvl": 3,
+"t": "Thrombocytopenia"
+},
+{
+"ch": 40,
+"pg": 711,
+"lvl": 3,
+"t": "Hemolysis"
+},
+{
+"ch": 40,
+"pg": 711,
+"lvl": 3,
+"t": "Coagulation Changes"
+},
+{
+"ch": 40,
+"pg": 712,
+"lvl": 2,
+"t": "Endocrine and Hormonal Alterations"
+},
+{
+"ch": 40,
+"pg": 712,
+"lvl": 2,
+"t": "Fluid and Electrolyte Alterations"
+},
+{
+"ch": 40,
+"pg": 712,
+"lvl": 2,
+"t": "Kidney"
+},
+{
+"ch": 40,
+"pg": 712,
+"lvl": 3,
+"t": "Proteinuria"
+},
+{
+"ch": 40,
+"pg": 712,
+"lvl": 3,
+"t": "Anatomical Changes"
+},
+{
+"ch": 40,
+"pg": 713,
+"lvl": 3,
+"t": "Acute Kidney Injury"
+},
+{
+"ch": 40,
+"pg": 713,
+"lvl": 2,
+"t": "Liver"
+},
+{
+"ch": 40,
+"pg": 714,
+"lvl": 3,
+"t": "Hepatic Hematoma"
+},
+{
+"ch": 40,
+"pg": 714,
+"lvl": 3,
+"t": "HELLP Syndrome"
+},
+{
+"ch": 40,
+"pg": 714,
+"lvl": 2,
+"t": "Central Nervous System"
+},
+{
+"ch": 40,
+"pg": 715,
+"lvl": 3,
+"t": "Cerebrovascular Pathophysiology"
+},
+{
+"ch": 40,
+"pg": 716,
+"lvl": 3,
+"t": "Neurological Manifestations"
+},
+{
+"ch": 40,
+"pg": 716,
+"lvl": 3,
+"t": "Neuroimaging Studies"
+},
+{
+"ch": 40,
+"pg": 716,
+"lvl": 3,
+"t": "Visual Changes and Blindness"
+},
+{
+"ch": 40,
+"pg": 716,
+"lvl": 3,
+"t": "Cerebral Edema"
+},
+{
+"ch": 40,
+"pg": 717,
+"lvl": 2,
+"t": "Uteroplacental Perfusion"
+},
+{
+"ch": 40,
+"pg": 717,
+"lvl": 3,
+"t": "Fetal-growth Restriction"
+},
+{
+"ch": 40,
+"pg": 717,
+"lvl": 1,
+"t": "Prediction"
+},
+{
+"ch": 40,
+"pg": 717,
+"lvl": 2,
+"t": "Vascular Resistance Testing"
+},
+{
+"ch": 40,
+"pg": 717,
+"lvl": 2,
+"t": "and Placental Perfusion"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Fetal-Placental Unit Endocrine Function"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Renal Function Tests"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Endothelial Dysfunction"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "and Oxidative Stress"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Angiogenic and Antiangiogenic"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Factor Imbalance"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Other Markers"
+},
+{
+"ch": 40,
+"pg": 718,
+"lvl": 2,
+"t": "Dietary and Lifestyle Modifications"
+},
+{
+"ch": 40,
+"pg": 719,
+"lvl": 2,
+"t": "Antihypertensive Drugs"
+},
+{
+"ch": 40,
+"pg": 719,
+"lvl": 2,
+"t": "Antioxidants"
+},
+{
+"ch": 40,
+"pg": 719,
+"lvl": 2,
+"t": "Antithrombotic Agents"
+},
+{
+"ch": 41,
+"pg": 726,
+"lvl": 1,
+"t": "Diagnosis And Evaluation"
+},
+{
+"ch": 41,
+"pg": 727,
+"lvl": 2,
+"t": "Consideration for Delivery"
+},
+{
+"ch": 41,
+"pg": 727,
+"lvl": 2,
+"t": "Inpatient or Outpatient Care"
+},
+{
+"ch": 41,
+"pg": 728,
+"lvl": 2,
+"t": "Antihypertensive Therapy for Mild to"
+},
+{
+"ch": 41,
+"pg": 728,
+"lvl": 2,
+"t": "Moderate Hypertension"
+},
+{
+"ch": 41,
+"pg": 729,
+"lvl": 2,
+"t": "Expectant Management of Preterm"
+},
+{
+"ch": 41,
+"pg": 729,
+"lvl": 2,
+"t": "Severe Preeclampsia"
+},
+{
+"ch": 41,
+"pg": 730,
+"lvl": 2,
+"t": "Expectant Management of Midtrimester"
+},
+{
+"ch": 41,
+"pg": 730,
+"lvl": 2,
+"t": "Preeclampsia"
+},
+{
+"ch": 41,
+"pg": 730,
+"lvl": 3,
+"t": "Corticosteroids for Lung Maturation"
+},
+{
+"ch": 41,
+"pg": 731,
+"lvl": 3,
+"t": "Corticosteroids to Ameliorate HELLP Syndrome"
+},
+{
+"ch": 41,
+"pg": 731,
+"lvl": 2,
+"t": "Expectant Management"
+},
+{
+"ch": 41,
+"pg": 732,
+"lvl": 2,
+"t": "Experimental Therapies"
+},
+{
+"ch": 41,
+"pg": 732,
+"lvl": 1,
+"t": "Severe Preeclampsia And Eclampsia"
+},
+{
+"ch": 41,
+"pg": 732,
+"lvl": 2,
+"t": "Eclampsia"
+},
+{
+"ch": 41,
+"pg": 732,
+"lvl": 2,
+"t": "Clinical Findings with Eclampsia"
+},
+{
+"ch": 41,
+"pg": 734,
+"lvl": 1,
+"t": "Management Of Severe"
+},
+{
+"ch": 41,
+"pg": 734,
+"lvl": 1,
+"t": "Preeclampsia-Eclampsia"
+},
+{
+"ch": 41,
+"pg": 735,
+"lvl": 3,
+"t": "Pharmacology and Toxicology"
+},
+{
+"ch": 41,
+"pg": 735,
+"lvl": 3,
+"t": "Other Effects"
+},
+{
+"ch": 41,
+"pg": 736,
+"lvl": 3,
+"t": "Who Should Be Given Magnesium Sulfate?"
+},
+{
+"ch": 41,
+"pg": 736,
+"lvl": 3,
+"t": "Fetal and Neonatal Effects"
+},
+{
+"ch": 41,
+"pg": 736,
+"lvl": 2,
+"t": "Neuroprophylaxis\u2014Prevention of Seizures"
+},
+{
+"ch": 41,
+"pg": 737,
+"lvl": 3,
+"t": "Maternal Safety and Efficacy"
+},
+{
+"ch": 41,
+"pg": 737,
+"lvl": 2,
+"t": "Severe Hypertension Treatment"
+},
+{
+"ch": 41,
+"pg": 737,
+"lvl": 3,
+"t": "Hydralazine"
+},
+{
+"ch": 41,
+"pg": 738,
+"lvl": 3,
+"t": "Labetalol"
+},
+{
+"ch": 41,
+"pg": 738,
+"lvl": 3,
+"t": "Nifedipine"
+},
+{
+"ch": 41,
+"pg": 738,
+"lvl": 3,
+"t": "Diuretics"
+},
+{
+"ch": 41,
+"pg": 739,
+"lvl": 2,
+"t": "Fluid Therapy"
+},
+{
+"ch": 41,
+"pg": 739,
+"lvl": 3,
+"t": "Pulmonary Edema"
+},
+{
+"ch": 41,
+"pg": 739,
+"lvl": 3,
+"t": "Invasive Hemodynamic Monitoring"
+},
+{
+"ch": 41,
+"pg": 739,
+"lvl": 2,
+"t": "Plasma Volume Expansion"
+},
+{
+"ch": 41,
+"pg": 739,
+"lvl": 2,
+"t": "Analgesia and Anesthesia"
+},
+{
+"ch": 41,
+"pg": 740,
+"lvl": 2,
+"t": "Persistent Severe Postpartum Hypertension"
+},
+{
+"ch": 41,
+"pg": 740,
+"lvl": 3,
+"t": "Furosemide"
+},
+{
+"ch": 41,
+"pg": 740,
+"lvl": 3,
+"t": "Thrombotic Microangiopathy"
+},
+{
+"ch": 41,
+"pg": 740,
+"lvl": 3,
+"t": "Reversible Cerebral Vasoconstriction Syndrome"
+},
+{
+"ch": 41,
+"pg": 740,
+"lvl": 2,
+"t": "Future Pregnancies"
+},
+{
+"ch": 41,
+"pg": 741,
+"lvl": 2,
+"t": "Cardiovascular Morbidity"
+},
+{
+"ch": 41,
+"pg": 741,
+"lvl": 2,
+"t": "Renal Sequelae"
+},
+{
+"ch": 42,
+"pg": 746,
+"lvl": 1,
+"t": "General Considerations"
+},
+{
+"ch": 42,
+"pg": 746,
+"lvl": 2,
+"t": "Mechanisms of Normal Hemostasis"
+},
+{
+"ch": 42,
+"pg": 746,
+"lvl": 2,
+"t": "Definition and Incidence"
+},
+{
+"ch": 42,
+"pg": 747,
+"lvl": 2,
+"t": "Blood Loss Assessment"
+},
+{
+"ch": 42,
+"pg": 748,
+"lvl": 2,
+"t": "Timing of Hemorrhage"
+},
+{
+"ch": 42,
+"pg": 749,
+"lvl": 1,
+"t": "Uterine Atony"
+},
+{
+"ch": 42,
+"pg": 749,
+"lvl": 2,
+"t": "Third-stage Labor Management"
+},
+{
+"ch": 42,
+"pg": 749,
+"lvl": 2,
+"t": "Appreciation of Estimated Blood Loss"
+},
+{
+"ch": 42,
+"pg": 750,
+"lvl": 2,
+"t": "Evaluation and Management"
+},
+{
+"ch": 42,
+"pg": 750,
+"lvl": 3,
+"t": "Manual Removal of the Placenta"
+},
+{
+"ch": 42,
+"pg": 751,
+"lvl": 3,
+"t": "Uterotonic Agents"
+},
+{
+"ch": 42,
+"pg": 751,
+"lvl": 3,
+"t": "Tranexamic Acid"
+},
+{
+"ch": 42,
+"pg": 751,
+"lvl": 3,
+"t": "Bleeding Unresponsive to Uterotonic Agents"
+},
+{
+"ch": 42,
+"pg": 752,
+"lvl": 1,
+"t": "Uterine Inversion"
+},
+{
+"ch": 42,
+"pg": 753,
+"lvl": 2,
+"t": "Recognition and Management"
+},
+{
+"ch": 42,
+"pg": 754,
+"lvl": 2,
+"t": "Surgical Intervention"
+},
+{
+"ch": 42,
+"pg": 754,
+"lvl": 1,
+"t": "Birth Canal Injuries"
+},
+{
+"ch": 42,
+"pg": 754,
+"lvl": 2,
+"t": "Vulvovaginal Lacerations"
+},
+{
+"ch": 42,
+"pg": 754,
+"lvl": 2,
+"t": "Cervical Lacerations"
+},
+{
+"ch": 42,
+"pg": 755,
+"lvl": 2,
+"t": "Puerperal Hematomas"
+},
+{
+"ch": 42,
+"pg": 757,
+"lvl": 2,
+"t": "Predisposing Factors"
+},
+{
+"ch": 42,
+"pg": 758,
+"lvl": 2,
+"t": "Management and Outcomes"
+},
+{
+"ch": 42,
+"pg": 758,
+"lvl": 1,
+"t": "Amnionic Fluid Embolism"
+},
+{
+"ch": 42,
+"pg": 759,
+"lvl": 2,
+"t": "Incidence and Risk Factors"
+},
+{
+"ch": 42,
+"pg": 760,
+"lvl": 2,
+"t": "Clinical Outcomes"
+},
+{
+"ch": 43,
+"pg": 764,
+"lvl": 1,
+"t": "Placental Abruption"
+},
+{
+"ch": 43,
+"pg": 764,
+"lvl": 2,
+"t": "Etiopathogenesis"
+},
+{
+"ch": 43,
+"pg": 765,
+"lvl": 3,
+"t": "Chronic Abruption"
+},
+{
+"ch": 43,
+"pg": 766,
+"lvl": 2,
+"t": "Frequency"
+},
+{
+"ch": 43,
+"pg": 766,
+"lvl": 2,
+"t": "Perinatal Morbidity and Mortality"
+},
+{
+"ch": 43,
+"pg": 766,
+"lvl": 2,
+"t": "Predisposing Factors"
+},
+{
+"ch": 43,
+"pg": 766,
+"lvl": 3,
+"t": "Demographic Factors"
+},
+{
+"ch": 43,
+"pg": 767,
+"lvl": 3,
+"t": "Preterm Prelabor Ruptured Membranes"
+},
+{
+"ch": 43,
+"pg": 767,
+"lvl": 3,
+"t": "Prior Abruption"
+},
+{
+"ch": 43,
+"pg": 767,
+"lvl": 3,
+"t": "Other Associations"
+},
+{
+"ch": 43,
+"pg": 767,
+"lvl": 3,
+"t": "Pregnancy-associated Hypertension"
+},
+{
+"ch": 43,
+"pg": 768,
+"lvl": 3,
+"t": "Consumptive Coagulopathy"
+},
+{
+"ch": 43,
+"pg": 768,
+"lvl": 3,
+"t": "Couvelaire Uterus"
+},
+{
+"ch": 43,
+"pg": 768,
+"lvl": 3,
+"t": "End-organ Injury"
+},
+{
+"ch": 43,
+"pg": 769,
+"lvl": 3,
+"t": "Differential Diagnosis"
+},
+{
+"ch": 43,
+"pg": 769,
+"lvl": 3,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 43,
+"pg": 769,
+"lvl": 3,
+"t": "Vaginal Delivery"
+},
+{
+"ch": 43,
+"pg": 770,
+"lvl": 3,
+"t": "Expectant Management"
+},
+{
+"ch": 43,
+"pg": 770,
+"lvl": 1,
+"t": "Placenta Previa"
+},
+{
+"ch": 43,
+"pg": 771,
+"lvl": 2,
+"t": "Placental Migration"
+},
+{
+"ch": 43,
+"pg": 771,
+"lvl": 2,
+"t": "Incidence and Associated Factors"
+},
+{
+"ch": 43,
+"pg": 774,
+"lvl": 1,
+"t": "Placenta Accreta Spectrum"
+},
+{
+"ch": 43,
+"pg": 775,
+"lvl": 2,
+"t": "Incidence and Risk Factors"
+},
+{
+"ch": 43,
+"pg": 778,
+"lvl": 3,
+"t": "Delivery Timing"
+},
+{
+"ch": 43,
+"pg": 778,
+"lvl": 3,
+"t": "Preoperative Prophylactic Catheterization"
+},
+{
+"ch": 43,
+"pg": 778,
+"lvl": 3,
+"t": "Cesarean Delivery and Hysterectomy"
+},
+{
+"ch": 43,
+"pg": 779,
+"lvl": 3,
+"t": "Conservative Management"
+},
+{
+"ch": 44,
+"pg": 785,
+"lvl": 1,
+"t": "Management Of Hemorrhage"
+},
+{
+"ch": 44,
+"pg": 785,
+"lvl": 2,
+"t": "Hypovolemic Shock"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 2,
+"t": "Fluid Resuscitation"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 3,
+"t": "Crystalloid Versus Colloid Solutions"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 2,
+"t": "Blood Replacement"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 3,
+"t": "Type and Screen Versus Crossmatch"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 3,
+"t": "Transfusion Thresholds"
+},
+{
+"ch": 44,
+"pg": 786,
+"lvl": 3,
+"t": "Blood Component Products"
+},
+{
+"ch": 44,
+"pg": 787,
+"lvl": 3,
+"t": "Whole Blood and Packed Red Blood Cells"
+},
+{
+"ch": 44,
+"pg": 787,
+"lvl": 3,
+"t": "Dilutional Coagulopathy"
+},
+{
+"ch": 44,
+"pg": 787,
+"lvl": 3,
+"t": "Platelets"
+},
+{
+"ch": 44,
+"pg": 788,
+"lvl": 3,
+"t": "Tranexamic Acid"
+},
+{
+"ch": 44,
+"pg": 788,
+"lvl": 3,
+"t": "Massive Transfusion Protocols"
+},
+{
+"ch": 44,
+"pg": 788,
+"lvl": 3,
+"t": "Fresh-frozen Plasma"
+},
+{
+"ch": 44,
+"pg": 788,
+"lvl": 3,
+"t": "Cryoprecipitate and Fibrinogen Concentrate"
+},
+{
+"ch": 44,
+"pg": 788,
+"lvl": 3,
+"t": "Recombinant Activated Factor VII"
+},
+{
+"ch": 44,
+"pg": 789,
+"lvl": 3,
+"t": "Viscoelastic Assays"
+},
+{
+"ch": 44,
+"pg": 789,
+"lvl": 3,
+"t": "Cell Salvage and Autologous Transfusion"
+},
+{
+"ch": 44,
+"pg": 789,
+"lvl": 2,
+"t": "Transfusion Complications"
+},
+{
+"ch": 44,
+"pg": 790,
+"lvl": 1,
+"t": "Obstetrical Coagulopathies"
+},
+{
+"ch": 44,
+"pg": 790,
+"lvl": 2,
+"t": "Pregnancy-induced Coagulation Changes"
+},
+{
+"ch": 44,
+"pg": 790,
+"lvl": 2,
+"t": "Disseminated Intravascular Coagulation"
+},
+{
+"ch": 44,
+"pg": 790,
+"lvl": 2,
+"t": "Activation of Normal Coagulation"
+},
+{
+"ch": 44,
+"pg": 790,
+"lvl": 2,
+"t": "Activation of Pathological Coagulation"
+},
+{
+"ch": 44,
+"pg": 791,
+"lvl": 2,
+"t": "Inciting Conditions"
+},
+{
+"ch": 44,
+"pg": 792,
+"lvl": 2,
+"t": "General Management"
+},
+{
+"ch": 44,
+"pg": 792,
+"lvl": 1,
+"t": "Surgical Management Of Hemorrhage"
+},
+{
+"ch": 44,
+"pg": 793,
+"lvl": 2,
+"t": "Uterine Compression Sutures"
+},
+{
+"ch": 44,
+"pg": 794,
+"lvl": 2,
+"t": "Artery Ligation"
+},
+{
+"ch": 44,
+"pg": 794,
+"lvl": 2,
+"t": "Angiographic Embolization"
+},
+{
+"ch": 44,
+"pg": 795,
+"lvl": 2,
+"t": "Aortic Compression"
+},
+{
+"ch": 44,
+"pg": 795,
+"lvl": 2,
+"t": "Pelvic Packing"
+},
+{
+"ch": 45,
+"pg": 798,
+"lvl": 1,
+"t": "Preterm Birth Rate Trends"
+},
+{
+"ch": 45,
+"pg": 798,
+"lvl": 1,
+"t": "Definition Of Preterm Birth"
+},
+{
+"ch": 45,
+"pg": 799,
+"lvl": 1,
+"t": "Preterm Newborn Morbidity"
+},
+{
+"ch": 45,
+"pg": 799,
+"lvl": 1,
+"t": "And Mortality"
+},
+{
+"ch": 45,
+"pg": 800,
+"lvl": 2,
+"t": "Threshold of Viability"
+},
+{
+"ch": 45,
+"pg": 800,
+"lvl": 3,
+"t": "Periviable Neonatal Survival"
+},
+{
+"ch": 45,
+"pg": 802,
+"lvl": 1,
+"t": "Causes Of Preterm Birth"
+},
+{
+"ch": 45,
+"pg": 803,
+"lvl": 2,
+"t": "Spontaneous Preterm Labor"
+},
+{
+"ch": 45,
+"pg": 803,
+"lvl": 3,
+"t": "Uterine Overdistention"
+},
+{
+"ch": 45,
+"pg": 805,
+"lvl": 2,
+"t": "Preterm Prelabor Rupture of Membranes"
+},
+{
+"ch": 45,
+"pg": 805,
+"lvl": 3,
+"t": "Molecular Changes"
+},
+{
+"ch": 45,
+"pg": 805,
+"lvl": 2,
+"t": "Maternal-Fetal Stress"
+},
+{
+"ch": 45,
+"pg": 806,
+"lvl": 1,
+"t": "Contributing Factors"
+},
+{
+"ch": 45,
+"pg": 806,
+"lvl": 2,
+"t": "Prior Preterm Birth"
+},
+{
+"ch": 45,
+"pg": 806,
+"lvl": 2,
+"t": "Pregnancy Factors"
+},
+{
+"ch": 45,
+"pg": 806,
+"lvl": 2,
+"t": "Lifestyle Factors"
+},
+{
+"ch": 45,
+"pg": 806,
+"lvl": 2,
+"t": "Genetic Factors"
+},
+{
+"ch": 45,
+"pg": 807,
+"lvl": 2,
+"t": "Periodontal Disease"
+},
+{
+"ch": 45,
+"pg": 807,
+"lvl": 2,
+"t": "Interpregnancy Interval"
+},
+{
+"ch": 45,
+"pg": 807,
+"lvl": 3,
+"t": "Antimicrobial Prophylaxis"
+},
+{
+"ch": 45,
+"pg": 807,
+"lvl": 3,
+"t": "Bacterial Vaginosis"
+},
+{
+"ch": 45,
+"pg": 807,
+"lvl": 1,
+"t": "Covid-19"
+},
+{
+"ch": 45,
+"pg": 808,
+"lvl": 2,
+"t": "Cervical Change"
+},
+{
+"ch": 45,
+"pg": 808,
+"lvl": 2,
+"t": "Ambulatory Uterine Monitoring"
+},
+{
+"ch": 45,
+"pg": 808,
+"lvl": 2,
+"t": "Biomarkers"
+},
+{
+"ch": 45,
+"pg": 808,
+"lvl": 2,
+"t": "Cervical Length Measurement"
+},
+{
+"ch": 45,
+"pg": 809,
+"lvl": 1,
+"t": "Preterm Birth Prevention"
+},
+{
+"ch": 45,
+"pg": 809,
+"lvl": 2,
+"t": "Cervical Cerclage"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 2,
+"t": "Prophylaxis with Progestogen Compounds"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 2,
+"t": "Prior Preterm Birth and Progestogen"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 2,
+"t": "Compounds"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 3,
+"t": "Maternal-Fetal Medicine Units Network Trial"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 3,
+"t": "Pricing Concerns"
+},
+{
+"ch": 45,
+"pg": 810,
+"lvl": 3,
+"t": "Metabolism"
+},
+{
+"ch": 45,
+"pg": 811,
+"lvl": 3,
+"t": "PROLONG Trial"
+},
+{
+"ch": 45,
+"pg": 811,
+"lvl": 3,
+"t": "FDA Recommendations"
+},
+{
+"ch": 45,
+"pg": 812,
+"lvl": 2,
+"t": "Progesterone Prophylaxis"
+},
+{
+"ch": 45,
+"pg": 812,
+"lvl": 2,
+"t": "with Shortened Cervix"
+},
+{
+"ch": 45,
+"pg": 812,
+"lvl": 2,
+"t": "Progestogens Summary"
+},
+{
+"ch": 45,
+"pg": 813,
+"lvl": 2,
+"t": "Geography-based Public"
+},
+{
+"ch": 45,
+"pg": 813,
+"lvl": 2,
+"t": "Health-care Programs"
+},
+{
+"ch": 45,
+"pg": 813,
+"lvl": 2,
+"t": "Aspirin"
+},
+{
+"ch": 45,
+"pg": 813,
+"lvl": 1,
+"t": "Management Of Preterm Prelabor"
+},
+{
+"ch": 45,
+"pg": 813,
+"lvl": 1,
+"t": "Rupture Of Membranes"
+},
+{
+"ch": 45,
+"pg": 814,
+"lvl": 2,
+"t": "Hospitalization"
+},
+{
+"ch": 45,
+"pg": 816,
+"lvl": 2,
+"t": "Clinical Chorioamnionitis"
+},
+{
+"ch": 45,
+"pg": 816,
+"lvl": 2,
+"t": "Antimicrobial Therapy"
+},
+{
+"ch": 45,
+"pg": 816,
+"lvl": 2,
+"t": "Corticosteroid Therapy"
+},
+{
+"ch": 45,
+"pg": 817,
+"lvl": 1,
+"t": "Management Of Preterm Labor"
+},
+{
+"ch": 45,
+"pg": 817,
+"lvl": 1,
+"t": "With Intact Membranes"
+},
+{
+"ch": 45,
+"pg": 817,
+"lvl": 2,
+"t": "Amniocentesis to Detect Infection"
+},
+{
+"ch": 45,
+"pg": 817,
+"lvl": 3,
+"t": "Agent Selection"
+},
+{
+"ch": 45,
+"pg": 817,
+"lvl": 3,
+"t": "Late-preterm Delivery"
+},
+{
+"ch": 45,
+"pg": 818,
+"lvl": 3,
+"t": "Repeated Courses"
+},
+{
+"ch": 45,
+"pg": 818,
+"lvl": 3,
+"t": "Rescue Therapy"
+},
+{
+"ch": 45,
+"pg": 818,
+"lvl": 2,
+"t": "Magnesium Sulfate for Neuroprotection"
+},
+{
+"ch": 45,
+"pg": 819,
+"lvl": 2,
+"t": "Antimicrobial Treatment"
+},
+{
+"ch": 45,
+"pg": 819,
+"lvl": 2,
+"t": "Bed Rest"
+},
+{
+"ch": 45,
+"pg": 819,
+"lvl": 2,
+"t": "Cervical Pessaries"
+},
+{
+"ch": 45,
+"pg": 819,
+"lvl": 2,
+"t": "Emergency or Rescue Cerclage"
+},
+{
+"ch": 45,
+"pg": 820,
+"lvl": 2,
+"t": "Tocolysis"
+},
+{
+"ch": 45,
+"pg": 820,
+"lvl": 3,
+"t": "Magnesium Sulfate"
+},
+{
+"ch": 45,
+"pg": 821,
+"lvl": 3,
+"t": "Prostaglandin Inhibitors"
+},
+{
+"ch": 45,
+"pg": 821,
+"lvl": 3,
+"t": "Calcium-channel Blockers"
+},
+{
+"ch": 45,
+"pg": 821,
+"lvl": 3,
+"t": "Other Agents"
+},
+{
+"ch": 46,
+"pg": 830,
+"lvl": 1,
+"t": "Estimated Gestational Age"
+},
+{
+"ch": 46,
+"pg": 831,
+"lvl": 1,
+"t": "Perinatal Mortality And Morbidity"
+},
+{
+"ch": 46,
+"pg": 831,
+"lvl": 2,
+"t": "Postmaturity Syndrome"
+},
+{
+"ch": 46,
+"pg": 832,
+"lvl": 2,
+"t": "Placental Dysfunction"
+},
+{
+"ch": 46,
+"pg": 832,
+"lvl": 2,
+"t": "Fetal Distress and Oligohydramnios"
+},
+{
+"ch": 46,
+"pg": 833,
+"lvl": 2,
+"t": "Oligohydramnios"
+},
+{
+"ch": 46,
+"pg": 834,
+"lvl": 2,
+"t": "Macrosomia"
+},
+{
+"ch": 46,
+"pg": 834,
+"lvl": 2,
+"t": "Induction Factors"
+},
+{
+"ch": 46,
+"pg": 834,
+"lvl": 2,
+"t": "Induction versus Fetal Testing"
+},
+{
+"ch": 46,
+"pg": 835,
+"lvl": 2,
+"t": "Management Strategies"
+},
+{
+"ch": 47,
+"pg": 838,
+"lvl": 1,
+"t": "Normal Fetal Growth"
+},
+{
+"ch": 47,
+"pg": 839,
+"lvl": 2,
+"t": "Physiology of Fetal Growth"
+},
+{
+"ch": 47,
+"pg": 839,
+"lvl": 2,
+"t": "Normal Birthweight"
+},
+{
+"ch": 47,
+"pg": 840,
+"lvl": 1,
+"t": "Fetal-Growth Restriction"
+},
+{
+"ch": 47,
+"pg": 841,
+"lvl": 2,
+"t": "Detection"
+},
+{
+"ch": 47,
+"pg": 841,
+"lvl": 3,
+"t": "Uterine Fundal Height"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Gestational Weight Gain and Nutrition"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Socioeconomic Factors"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Vascular and Renal Disease"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Pregestational Diabetes"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Chronic Hypoxia"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Anemia"
+},
+{
+"ch": 47,
+"pg": 842,
+"lvl": 3,
+"t": "Antiphospholipid Syndrome"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Placental, Cord, and Uterine Abnormalities"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Multifetal Gestation"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Medications and Other Substances"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Maternal and Fetal Infections"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Congenital Malformations"
+},
+{
+"ch": 47,
+"pg": 843,
+"lvl": 3,
+"t": "Genetic Abnormalities"
+},
+{
+"ch": 47,
+"pg": 845,
+"lvl": 3,
+"t": "Doppler Velocimetry"
+},
+{
+"ch": 47,
+"pg": 845,
+"lvl": 3,
+"t": "Management of the Near-term Fetus"
+},
+{
+"ch": 47,
+"pg": 846,
+"lvl": 3,
+"t": "Management of the Fetus Remote from Term"
+},
+{
+"ch": 47,
+"pg": 846,
+"lvl": 3,
+"t": "Early-onset Growth Restriction"
+},
+{
+"ch": 47,
+"pg": 846,
+"lvl": 3,
+"t": "Barker Hypothesis"
+},
+{
+"ch": 47,
+"pg": 847,
+"lvl": 1,
+"t": "Fetal Macrosomia"
+},
+{
+"ch": 47,
+"pg": 848,
+"lvl": 3,
+"t": "\u201cProphylactic\u201d Labor Induction"
+},
+{
+"ch": 47,
+"pg": 848,
+"lvl": 3,
+"t": "Elective Cesarean Delivery"
+},
+{
+"ch": 48,
+"pg": 854,
+"lvl": 1,
+"t": "Mechanisms Of Multifetal Gestations"
+},
+{
+"ch": 48,
+"pg": 854,
+"lvl": 2,
+"t": "Dizygotic versus Monozygotic Twinning"
+},
+{
+"ch": 48,
+"pg": 854,
+"lvl": 2,
+"t": "Monozygotic Twinning"
+},
+{
+"ch": 48,
+"pg": 854,
+"lvl": 2,
+"t": "Factors Affecting Twinning"
+},
+{
+"ch": 48,
+"pg": 855,
+"lvl": 2,
+"t": "Superfecundation and Superfetation"
+},
+{
+"ch": 48,
+"pg": 855,
+"lvl": 1,
+"t": "Diagnosis Of Multifetal Gestation"
+},
+{
+"ch": 48,
+"pg": 855,
+"lvl": 2,
+"t": "Clinical Evaluation"
+},
+{
+"ch": 48,
+"pg": 858,
+"lvl": 1,
+"t": "Pregnancy Complications"
+},
+{
+"ch": 48,
+"pg": 858,
+"lvl": 2,
+"t": "Spontaneous Abortion and Vanishing Fetus"
+},
+{
+"ch": 48,
+"pg": 858,
+"lvl": 2,
+"t": "Placental Examination"
+},
+{
+"ch": 48,
+"pg": 858,
+"lvl": 1,
+"t": "Maternal Physiological Adaptations"
+},
+{
+"ch": 48,
+"pg": 859,
+"lvl": 2,
+"t": "Congenital Malformations"
+},
+{
+"ch": 48,
+"pg": 859,
+"lvl": 2,
+"t": "Low Birthweight"
+},
+{
+"ch": 48,
+"pg": 859,
+"lvl": 2,
+"t": "Hypertension"
+},
+{
+"ch": 48,
+"pg": 860,
+"lvl": 2,
+"t": "Long-term Infant Development"
+},
+{
+"ch": 48,
+"pg": 860,
+"lvl": 1,
+"t": "Unique Fetal Complications"
+},
+{
+"ch": 48,
+"pg": 860,
+"lvl": 2,
+"t": "Monoamnionic Twins"
+},
+{
+"ch": 48,
+"pg": 860,
+"lvl": 2,
+"t": "Unique and Aberrant Twinning"
+},
+{
+"ch": 48,
+"pg": 861,
+"lvl": 3,
+"t": "External Parasitic Twins and Fetus-in-fetu"
+},
+{
+"ch": 48,
+"pg": 861,
+"lvl": 2,
+"t": "Monochorionic Twins and"
+},
+{
+"ch": 48,
+"pg": 861,
+"lvl": 2,
+"t": "Vascular Anastomoses"
+},
+{
+"ch": 48,
+"pg": 862,
+"lvl": 3,
+"t": "Twin-Twin Transfusion Syndrome"
+},
+{
+"ch": 48,
+"pg": 864,
+"lvl": 3,
+"t": "Twin Anemia\u2013Polycythemia Sequence"
+},
+{
+"ch": 48,
+"pg": 865,
+"lvl": 3,
+"t": "Twin Reversed-arterial-perfusion Sequence"
+},
+{
+"ch": 48,
+"pg": 866,
+"lvl": 2,
+"t": "Hydatidiform Mole with Coexisting"
+},
+{
+"ch": 48,
+"pg": 866,
+"lvl": 2,
+"t": "Normal Fetus"
+},
+{
+"ch": 48,
+"pg": 866,
+"lvl": 1,
+"t": "Discordant Growth"
+},
+{
+"ch": 48,
+"pg": 867,
+"lvl": 3,
+"t": "Selective Fetal-growth Restriction"
+},
+{
+"ch": 48,
+"pg": 868,
+"lvl": 2,
+"t": "Prediction"
+},
+{
+"ch": 48,
+"pg": 869,
+"lvl": 3,
+"t": "Bed Rest"
+},
+{
+"ch": 48,
+"pg": 869,
+"lvl": 3,
+"t": "Prophylactic Tocolysis"
+},
+{
+"ch": 48,
+"pg": 869,
+"lvl": 3,
+"t": "Progesterone Therapy"
+},
+{
+"ch": 48,
+"pg": 869,
+"lvl": 3,
+"t": "Cervical Cerclage"
+},
+{
+"ch": 48,
+"pg": 869,
+"lvl": 3,
+"t": "Pessary"
+},
+{
+"ch": 48,
+"pg": 870,
+"lvl": 2,
+"t": "Preterm Prelabor Membrane Rupture"
+},
+{
+"ch": 48,
+"pg": 870,
+"lvl": 2,
+"t": "Delayed Delivery of Second Twin"
+},
+{
+"ch": 48,
+"pg": 870,
+"lvl": 2,
+"t": "Delivery Timing"
+},
+{
+"ch": 48,
+"pg": 870,
+"lvl": 2,
+"t": "Preparations"
+},
+{
+"ch": 48,
+"pg": 871,
+"lvl": 2,
+"t": "Analgesia and Anesthesia"
+},
+{
+"ch": 48,
+"pg": 871,
+"lvl": 2,
+"t": "Fetal Presentation"
+},
+{
+"ch": 48,
+"pg": 871,
+"lvl": 3,
+"t": "Cephalic First Twin"
+},
+{
+"ch": 48,
+"pg": 872,
+"lvl": 3,
+"t": "Breech First Twin"
+},
+{
+"ch": 48,
+"pg": 872,
+"lvl": 2,
+"t": "Labor Augmentation or Induction"
+},
+{
+"ch": 48,
+"pg": 872,
+"lvl": 2,
+"t": "Vaginal Delivery"
+},
+{
+"ch": 48,
+"pg": 873,
+"lvl": 2,
+"t": "Trial of Labor after Cesarean Delivery"
+},
+{
+"ch": 48,
+"pg": 873,
+"lvl": 2,
+"t": "Cesarean Delivery Technique"
+},
+{
+"ch": 48,
+"pg": 873,
+"lvl": 2,
+"t": "Triplet or Higher-order Gestation"
+},
+{
+"ch": 48,
+"pg": 873,
+"lvl": 1,
+"t": "Reducing Fetal Number"
+},
+{
+"ch": 48,
+"pg": 874,
+"lvl": 2,
+"t": "Selective Reduction or Selective Termination"
+},
+{
+"ch": 49,
+"pg": 881,
+"lvl": 1,
+"t": "Maternal Physiology And"
+},
+{
+"ch": 49,
+"pg": 881,
+"lvl": 1,
+"t": "Laboratory Values"
+},
+{
+"ch": 49,
+"pg": 882,
+"lvl": 1,
+"t": "Nonobstetrical Surgery"
+},
+{
+"ch": 49,
+"pg": 882,
+"lvl": 2,
+"t": "Perinatal Morbidity"
+},
+{
+"ch": 49,
+"pg": 882,
+"lvl": 1,
+"t": "Laparoscopic Surgery"
+},
+{
+"ch": 49,
+"pg": 883,
+"lvl": 2,
+"t": "Hemodynamic Effects"
+},
+{
+"ch": 49,
+"pg": 885,
+"lvl": 1,
+"t": "Radiography"
+},
+{
+"ch": 49,
+"pg": 885,
+"lvl": 2,
+"t": "Ionizing Radiation"
+},
+{
+"ch": 49,
+"pg": 886,
+"lvl": 2,
+"t": "Deterministic Effects"
+},
+{
+"ch": 49,
+"pg": 886,
+"lvl": 3,
+"t": "Animal Studies"
+},
+{
+"ch": 49,
+"pg": 886,
+"lvl": 3,
+"t": "Human Data"
+},
+{
+"ch": 49,
+"pg": 887,
+"lvl": 3,
+"t": "Summary of Fetal Radiation Exposure"
+},
+{
+"ch": 49,
+"pg": 887,
+"lvl": 2,
+"t": "X-Ray Dosimetry"
+},
+{
+"ch": 49,
+"pg": 888,
+"lvl": 2,
+"t": "Diagnostic Radiation"
+},
+{
+"ch": 49,
+"pg": 888,
+"lvl": 3,
+"t": "Radiographs"
+},
+{
+"ch": 49,
+"pg": 888,
+"lvl": 3,
+"t": "Fluoroscopy and Angiography"
+},
+{
+"ch": 49,
+"pg": 888,
+"lvl": 3,
+"t": "Computed Tomography"
+},
+{
+"ch": 49,
+"pg": 890,
+"lvl": 3,
+"t": "Radiographic Contrast Agents"
+},
+{
+"ch": 49,
+"pg": 890,
+"lvl": 3,
+"t": "Nuclear Medicine Studies"
+},
+{
+"ch": 49,
+"pg": 890,
+"lvl": 1,
+"t": "Magnetic Resonance Imaging"
+},
+{
+"ch": 49,
+"pg": 891,
+"lvl": 2,
+"t": "Contrast Agents"
+},
+{
+"ch": 49,
+"pg": 891,
+"lvl": 2,
+"t": "Maternal Indications"
+},
+{
+"ch": 49,
+"pg": 892,
+"lvl": 2,
+"t": "Fetal Indications"
+},
+{
+"ch": 49,
+"pg": 892,
+"lvl": 1,
+"t": "Imaging During Pregnancy"
+},
+{
+"ch": 50,
+"pg": 896,
+"lvl": 2,
+"t": "Organization of Critical Care"
+},
+{
+"ch": 50,
+"pg": 896,
+"lvl": 2,
+"t": "Obstetrical Critical Care"
+},
+{
+"ch": 50,
+"pg": 896,
+"lvl": 1,
+"t": "Critical Care"
+},
+{
+"ch": 50,
+"pg": 897,
+"lvl": 2,
+"t": "Severe Maternal Morbidity"
+},
+{
+"ch": 50,
+"pg": 897,
+"lvl": 2,
+"t": "Hemodynamic Changes in Pregnancy"
+},
+{
+"ch": 50,
+"pg": 898,
+"lvl": 1,
+"t": "Acute Pulmonary Edema"
+},
+{
+"ch": 50,
+"pg": 898,
+"lvl": 2,
+"t": "Noncardiogenic Permeability Edema"
+},
+{
+"ch": 50,
+"pg": 898,
+"lvl": 2,
+"t": "Cardiogenic Hydrostatic Edema"
+},
+{
+"ch": 50,
+"pg": 899,
+"lvl": 1,
+"t": "Acute Respiratory Distress Syndrome"
+},
+{
+"ch": 50,
+"pg": 899,
+"lvl": 2,
+"t": "Etiopathogenesis"
+},
+{
+"ch": 50,
+"pg": 900,
+"lvl": 2,
+"t": "Mechanical Ventilation"
+},
+{
+"ch": 50,
+"pg": 901,
+"lvl": 3,
+"t": "Positive End-Expiratory Pressure"
+},
+{
+"ch": 50,
+"pg": 901,
+"lvl": 3,
+"t": "Extracorporeal Membrane Oxygenation"
+},
+{
+"ch": 50,
+"pg": 901,
+"lvl": 3,
+"t": "Fetal Oxygenation"
+},
+{
+"ch": 50,
+"pg": 901,
+"lvl": 3,
+"t": "Intravenous Fluids"
+},
+{
+"ch": 50,
+"pg": 902,
+"lvl": 2,
+"t": "Long-Term Outcomes"
+},
+{
+"ch": 50,
+"pg": 902,
+"lvl": 1,
+"t": "Sepsis And Septic Shock"
+},
+{
+"ch": 50,
+"pg": 903,
+"lvl": 2,
+"t": "Clinical Manifestations"
+},
+{
+"ch": 50,
+"pg": 904,
+"lvl": 3,
+"t": "Surgical Treatment"
+},
+{
+"ch": 50,
+"pg": 906,
+"lvl": 3,
+"t": "Adjunctive Therapy"
+},
+{
+"ch": 50,
+"pg": 906,
+"lvl": 1,
+"t": "Trauma"
+},
+{
+"ch": 50,
+"pg": 906,
+"lvl": 2,
+"t": "Intimate Partner Violence"
+},
+{
+"ch": 50,
+"pg": 907,
+"lvl": 2,
+"t": "Sexual Assault"
+},
+{
+"ch": 50,
+"pg": 907,
+"lvl": 2,
+"t": "Automobile Accidents"
+},
+{
+"ch": 50,
+"pg": 907,
+"lvl": 2,
+"t": "Other Blunt Trauma"
+},
+{
+"ch": 50,
+"pg": 909,
+"lvl": 2,
+"t": "Placental Injuries"
+},
+{
+"ch": 50,
+"pg": 909,
+"lvl": 2,
+"t": "Uterine Rupture"
+},
+{
+"ch": 50,
+"pg": 909,
+"lvl": 2,
+"t": "Penetrating Trauma"
+},
+{
+"ch": 50,
+"pg": 910,
+"lvl": 2,
+"t": "Management of Trauma"
+},
+{
+"ch": 50,
+"pg": 911,
+"lvl": 3,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 50,
+"pg": 911,
+"lvl": 3,
+"t": "Electronic Monitoring"
+},
+{
+"ch": 50,
+"pg": 911,
+"lvl": 2,
+"t": "Fetal-Maternal Hemorrhage"
+},
+{
+"ch": 50,
+"pg": 911,
+"lvl": 1,
+"t": "Thermal Injury"
+},
+{
+"ch": 50,
+"pg": 912,
+"lvl": 2,
+"t": "Electrical and Lightning Injuries"
+},
+{
+"ch": 50,
+"pg": 912,
+"lvl": 1,
+"t": "Cardiopulmonary Resuscitation"
+},
+{
+"ch": 50,
+"pg": 912,
+"lvl": 2,
+"t": "Perimortem Cesarean Delivery"
+},
+{
+"ch": 50,
+"pg": 913,
+"lvl": 2,
+"t": "Maternal Brain Death"
+},
+{
+"ch": 50,
+"pg": 913,
+"lvl": 1,
+"t": "Envenomation"
+},
+{
+"ch": 51,
+"pg": 917,
+"lvl": 2,
+"t": "Adipose Pathophysiology"
+},
+{
+"ch": 51,
+"pg": 917,
+"lvl": 1,
+"t": "General Considerations"
+},
+{
+"ch": 51,
+"pg": 917,
+"lvl": 2,
+"t": "Definitions and Prevalence"
+},
+{
+"ch": 51,
+"pg": 918,
+"lvl": 2,
+"t": "Metabolic Syndrome"
+},
+{
+"ch": 51,
+"pg": 919,
+"lvl": 2,
+"t": "Nonalcoholic Fatty Liver Disease"
+},
+{
+"ch": 51,
+"pg": 919,
+"lvl": 2,
+"t": "Obesity-associated Morbidity"
+},
+{
+"ch": 51,
+"pg": 919,
+"lvl": 2,
+"t": "Obesity Treatment"
+},
+{
+"ch": 51,
+"pg": 919,
+"lvl": 1,
+"t": "Pregnancy And Obesity"
+},
+{
+"ch": 51,
+"pg": 921,
+"lvl": 2,
+"t": "Perinatal Morbidity"
+},
+{
+"ch": 51,
+"pg": 922,
+"lvl": 2,
+"t": "Long-term Offspring Morbidity"
+},
+{
+"ch": 51,
+"pg": 922,
+"lvl": 2,
+"t": "Maternal Weight Gain"
+},
+{
+"ch": 51,
+"pg": 922,
+"lvl": 2,
+"t": "Dietary Intervention"
+},
+{
+"ch": 51,
+"pg": 923,
+"lvl": 2,
+"t": "Labor Induction"
+},
+{
+"ch": 51,
+"pg": 923,
+"lvl": 2,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 51,
+"pg": 924,
+"lvl": 2,
+"t": "Surgical Concerns"
+},
+{
+"ch": 51,
+"pg": 925,
+"lvl": 1,
+"t": "Bariatric Surgery"
+},
+{
+"ch": 51,
+"pg": 925,
+"lvl": 2,
+"t": "Restrictive Procedures"
+},
+{
+"ch": 51,
+"pg": 925,
+"lvl": 2,
+"t": "Restrictive Malabsorptive Procedures"
+},
+{
+"ch": 52,
+"pg": 930,
+"lvl": 1,
+"t": "Physiological Considerations"
+},
+{
+"ch": 52,
+"pg": 930,
+"lvl": 1,
+"t": "In Pregnancy"
+},
+{
+"ch": 52,
+"pg": 930,
+"lvl": 2,
+"t": "Cardiovascular Physiology"
+},
+{
+"ch": 52,
+"pg": 931,
+"lvl": 2,
+"t": "Ventricular Function in Pregnancy"
+},
+{
+"ch": 52,
+"pg": 931,
+"lvl": 1,
+"t": "Diagnosis Of Heart Disease"
+},
+{
+"ch": 52,
+"pg": 931,
+"lvl": 2,
+"t": "Diagnostic Studies"
+},
+{
+"ch": 52,
+"pg": 933,
+"lvl": 2,
+"t": "Functional Classification of Heart Disease"
+},
+{
+"ch": 52,
+"pg": 933,
+"lvl": 1,
+"t": "General Pregnancy Considerations"
+},
+{
+"ch": 52,
+"pg": 935,
+"lvl": 2,
+"t": "Antepartum Care"
+},
+{
+"ch": 52,
+"pg": 935,
+"lvl": 3,
+"t": "Analgesia and Anesthesia"
+},
+{
+"ch": 52,
+"pg": 936,
+"lvl": 3,
+"t": "Intrapartum Heart Failure"
+},
+{
+"ch": 52,
+"pg": 936,
+"lvl": 1,
+"t": "Heart Failure"
+},
+{
+"ch": 52,
+"pg": 937,
+"lvl": 1,
+"t": "Surgically Corrected Heart Disease"
+},
+{
+"ch": 52,
+"pg": 937,
+"lvl": 2,
+"t": "Valve Replacement Before Pregnancy"
+},
+{
+"ch": 52,
+"pg": 937,
+"lvl": 3,
+"t": "Anticoagulation"
+},
+{
+"ch": 52,
+"pg": 938,
+"lvl": 3,
+"t": "Recommendations for Anticoagulation"
+},
+{
+"ch": 52,
+"pg": 938,
+"lvl": 2,
+"t": "Cardiac Surgery During Pregnancy"
+},
+{
+"ch": 52,
+"pg": 938,
+"lvl": 2,
+"t": "Pregnancy after Heart Transplantation"
+},
+{
+"ch": 52,
+"pg": 939,
+"lvl": 1,
+"t": "Valvular Heart Disease"
+},
+{
+"ch": 52,
+"pg": 939,
+"lvl": 2,
+"t": "Mitral Stenosis"
+},
+{
+"ch": 52,
+"pg": 941,
+"lvl": 2,
+"t": "Mitral Insufficiency"
+},
+{
+"ch": 52,
+"pg": 941,
+"lvl": 2,
+"t": "Aortic Stenosis"
+},
+{
+"ch": 52,
+"pg": 942,
+"lvl": 2,
+"t": "Aortic Insufficiency"
+},
+{
+"ch": 52,
+"pg": 942,
+"lvl": 2,
+"t": "Pulmonic Stenosis"
+},
+{
+"ch": 52,
+"pg": 942,
+"lvl": 1,
+"t": "Congenital Heart Disease"
+},
+{
+"ch": 52,
+"pg": 942,
+"lvl": 2,
+"t": "Atrial Septal Defects"
+},
+{
+"ch": 52,
+"pg": 943,
+"lvl": 2,
+"t": "Ventricular Septal Defects"
+},
+{
+"ch": 52,
+"pg": 943,
+"lvl": 2,
+"t": "Atrioventricular Septal Defects"
+},
+{
+"ch": 52,
+"pg": 943,
+"lvl": 2,
+"t": "Persistent (Patent) Ductus Arteriosus"
+},
+{
+"ch": 52,
+"pg": 943,
+"lvl": 2,
+"t": "Cyanotic Heart Disease"
+},
+{
+"ch": 52,
+"pg": 944,
+"lvl": 2,
+"t": "Pregnancy after Surgical Repair"
+},
+{
+"ch": 52,
+"pg": 944,
+"lvl": 3,
+"t": "Transposition of the Great Vessels"
+},
+{
+"ch": 52,
+"pg": 944,
+"lvl": 2,
+"t": "Eisenmenger Syndrome"
+},
+{
+"ch": 52,
+"pg": 945,
+"lvl": 1,
+"t": "Pulmonary Hypertension"
+},
+{
+"ch": 52,
+"pg": 947,
+"lvl": 1,
+"t": "Cardiomyopathies"
+},
+{
+"ch": 52,
+"pg": 947,
+"lvl": 2,
+"t": "Hypertrophic Cardiomyopathy"
+},
+{
+"ch": 52,
+"pg": 947,
+"lvl": 2,
+"t": "Dilated Cardiomyopathy"
+},
+{
+"ch": 52,
+"pg": 947,
+"lvl": 2,
+"t": "Peripartum Cardiomyopathy"
+},
+{
+"ch": 52,
+"pg": 949,
+"lvl": 3,
+"t": "Subsequent Pregnancy"
+},
+{
+"ch": 52,
+"pg": 949,
+"lvl": 2,
+"t": "Other Cardiomyopathy Types"
+},
+{
+"ch": 52,
+"pg": 949,
+"lvl": 1,
+"t": "Infective Endocarditis"
+},
+{
+"ch": 52,
+"pg": 949,
+"lvl": 2,
+"t": "Endocarditis Prophylaxis"
+},
+{
+"ch": 52,
+"pg": 950,
+"lvl": 1,
+"t": "Arrhythmias"
+},
+{
+"ch": 52,
+"pg": 950,
+"lvl": 2,
+"t": "Bradyarrhythmias"
+},
+{
+"ch": 52,
+"pg": 950,
+"lvl": 2,
+"t": "Supraventricular Tachycardias"
+},
+{
+"ch": 52,
+"pg": 951,
+"lvl": 2,
+"t": "Ventricular Tachycardia"
+},
+{
+"ch": 52,
+"pg": 951,
+"lvl": 2,
+"t": "Prolonged QT-Interval"
+},
+{
+"ch": 52,
+"pg": 951,
+"lvl": 1,
+"t": "Diseases Of The Aorta"
+},
+{
+"ch": 52,
+"pg": 951,
+"lvl": 2,
+"t": "Aortic Dissection"
+},
+{
+"ch": 52,
+"pg": 951,
+"lvl": 2,
+"t": "Marfan Syndrome"
+},
+{
+"ch": 52,
+"pg": 952,
+"lvl": 2,
+"t": "Aortic Coarctation"
+},
+{
+"ch": 52,
+"pg": 952,
+"lvl": 1,
+"t": "Ischemic Heart Disease"
+},
+{
+"ch": 52,
+"pg": 952,
+"lvl": 2,
+"t": "Acute Coronary Syndrome"
+},
+{
+"ch": 52,
+"pg": 953,
+"lvl": 2,
+"t": "Pregnancy with Prior Ischemic Heart Disease"
+},
+{
+"ch": 52,
+"pg": 953,
+"lvl": 1,
+"t": "Common Obstetrical Medications"
+},
+{
+"ch": 53,
+"pg": 959,
+"lvl": 1,
+"t": "General Considerations"
+},
+{
+"ch": 53,
+"pg": 959,
+"lvl": 2,
+"t": "Definition and Classification"
+},
+{
+"ch": 53,
+"pg": 960,
+"lvl": 1,
+"t": "Pregnancy Considerations"
+},
+{
+"ch": 53,
+"pg": 960,
+"lvl": 2,
+"t": "Diagnosis and Evaluation"
+},
+{
+"ch": 53,
+"pg": 960,
+"lvl": 2,
+"t": "Treatment and Benefits for"
+},
+{
+"ch": 53,
+"pg": 960,
+"lvl": 2,
+"t": "Nonpregnant Adults"
+},
+{
+"ch": 53,
+"pg": 961,
+"lvl": 2,
+"t": "Physiological Effects of Chronic Hypertension"
+},
+{
+"ch": 53,
+"pg": 961,
+"lvl": 1,
+"t": "Adverse Pregnancy Effects"
+},
+{
+"ch": 53,
+"pg": 961,
+"lvl": 2,
+"t": "Maternal Morbidity and Mortality"
+},
+{
+"ch": 53,
+"pg": 962,
+"lvl": 2,
+"t": "Superimposed Preeclampsia"
+},
+{
+"ch": 53,
+"pg": 962,
+"lvl": 3,
+"t": "Prediction"
+},
+{
+"ch": 53,
+"pg": 962,
+"lvl": 3,
+"t": "Placental Abruption"
+},
+{
+"ch": 53,
+"pg": 963,
+"lvl": 2,
+"t": "Perinatal Morbidity and Mortality"
+},
+{
+"ch": 53,
+"pg": 963,
+"lvl": 1,
+"t": "Management During Pregnancy"
+},
+{
+"ch": 53,
+"pg": 963,
+"lvl": 2,
+"t": "Antihypertensive Drugs"
+},
+{
+"ch": 53,
+"pg": 964,
+"lvl": 3,
+"t": "Adrenergic Receptor\u2013Blocking Agents"
+},
+{
+"ch": 53,
+"pg": 964,
+"lvl": 3,
+"t": "Calcium Channel\u2013Blocking Agents"
+},
+{
+"ch": 53,
+"pg": 964,
+"lvl": 3,
+"t": "Diuretics"
+},
+{
+"ch": 53,
+"pg": 964,
+"lvl": 3,
+"t": "Vasodilators"
+},
+{
+"ch": 53,
+"pg": 964,
+"lvl": 3,
+"t": "Angiotensin-Converting Enzyme Inhibitors"
+},
+{
+"ch": 53,
+"pg": 965,
+"lvl": 3,
+"t": "Mild or Moderate Hypertension"
+},
+{
+"ch": 53,
+"pg": 965,
+"lvl": 3,
+"t": "Severe Chronic Hypertension"
+},
+{
+"ch": 53,
+"pg": 965,
+"lvl": 3,
+"t": "\u201cTight Control\u201d"
+},
+{
+"ch": 53,
+"pg": 966,
+"lvl": 3,
+"t": "Recommendations for Therapy"
+},
+{
+"ch": 53,
+"pg": 967,
+"lvl": 3,
+"t": "Expectant Management of Early-Onset Preeclampsia"
+},
+{
+"ch": 53,
+"pg": 967,
+"lvl": 2,
+"t": "Delivery Timing"
+},
+{
+"ch": 53,
+"pg": 967,
+"lvl": 2,
+"t": "Intrapartum Considerations"
+},
+{
+"ch": 54,
+"pg": 971,
+"lvl": 1,
+"t": "Asthma"
+},
+{
+"ch": 54,
+"pg": 972,
+"lvl": 3,
+"t": "Effects of Pregnancy on Asthma"
+},
+{
+"ch": 54,
+"pg": 973,
+"lvl": 2,
+"t": "Clinical Evaluation"
+},
+{
+"ch": 54,
+"pg": 974,
+"lvl": 2,
+"t": "Management of Chronic Asthma"
+},
+{
+"ch": 54,
+"pg": 974,
+"lvl": 3,
+"t": "Agents for Chronic Treatment"
+},
+{
+"ch": 54,
+"pg": 974,
+"lvl": 3,
+"t": "Vitamin D"
+},
+{
+"ch": 54,
+"pg": 975,
+"lvl": 2,
+"t": "Management of Acute Asthma"
+},
+{
+"ch": 54,
+"pg": 975,
+"lvl": 3,
+"t": "Early Treatment"
+},
+{
+"ch": 54,
+"pg": 976,
+"lvl": 1,
+"t": "Acute Bronchitis"
+},
+{
+"ch": 54,
+"pg": 976,
+"lvl": 1,
+"t": "Pneumonia"
+},
+{
+"ch": 54,
+"pg": 977,
+"lvl": 2,
+"t": "Bacterial Pneumonia"
+},
+{
+"ch": 54,
+"pg": 977,
+"lvl": 3,
+"t": "Incidence and Causes"
+},
+{
+"ch": 54,
+"pg": 978,
+"lvl": 2,
+"t": "Influenza Pneumonia"
+},
+{
+"ch": 54,
+"pg": 979,
+"lvl": 2,
+"t": "Coronavirus"
+},
+{
+"ch": 54,
+"pg": 980,
+"lvl": 2,
+"t": "Varicella Pneumonia"
+},
+{
+"ch": 54,
+"pg": 980,
+"lvl": 2,
+"t": "Pneumocystis Pneumonia"
+},
+{
+"ch": 54,
+"pg": 980,
+"lvl": 2,
+"t": "Fungal Pneumonia"
+},
+{
+"ch": 54,
+"pg": 980,
+"lvl": 1,
+"t": "Tuberculosis"
+},
+{
+"ch": 54,
+"pg": 981,
+"lvl": 3,
+"t": "Latent Infection"
+},
+{
+"ch": 54,
+"pg": 982,
+"lvl": 3,
+"t": "Active Infection"
+},
+{
+"ch": 54,
+"pg": 982,
+"lvl": 1,
+"t": "Sarcoidosis"
+},
+{
+"ch": 54,
+"pg": 983,
+"lvl": 2,
+"t": "Sarcoidosis and Pregnancy"
+},
+{
+"ch": 54,
+"pg": 983,
+"lvl": 1,
+"t": "Cystic Fibrosis"
+},
+{
+"ch": 54,
+"pg": 984,
+"lvl": 2,
+"t": "Lung Transplantation"
+},
+{
+"ch": 54,
+"pg": 984,
+"lvl": 1,
+"t": "Carbon Monoxide Poisoning"
+},
+{
+"ch": 54,
+"pg": 985,
+"lvl": 2,
+"t": "Pregnancy and Carbon Monoxide Poisoning"
+},
+{
+"ch": 55,
+"pg": 991,
+"lvl": 3,
+"t": "Antithrombin Deficiency"
+},
+{
+"ch": 55,
+"pg": 991,
+"lvl": 3,
+"t": "Protein C Deficiency"
+},
+{
+"ch": 55,
+"pg": 991,
+"lvl": 1,
+"t": "Thrombophilias"
+},
+{
+"ch": 55,
+"pg": 991,
+"lvl": 2,
+"t": "Inherited Thrombophilias"
+},
+{
+"ch": 55,
+"pg": 993,
+"lvl": 3,
+"t": "Protein S Deficiency"
+},
+{
+"ch": 55,
+"pg": 993,
+"lvl": 3,
+"t": "Factor V Leiden Mutation"
+},
+{
+"ch": 55,
+"pg": 993,
+"lvl": 3,
+"t": "Prothrombin G20210A Mutation"
+},
+{
+"ch": 55,
+"pg": 994,
+"lvl": 3,
+"t": "Hyperhomocysteinemia"
+},
+{
+"ch": 55,
+"pg": 994,
+"lvl": 3,
+"t": "Other Thrombophilia Mutations"
+},
+{
+"ch": 55,
+"pg": 994,
+"lvl": 2,
+"t": "Acquired Thrombophilias"
+},
+{
+"ch": 55,
+"pg": 994,
+"lvl": 3,
+"t": "Antiphospholipid Syndrome"
+},
+{
+"ch": 55,
+"pg": 994,
+"lvl": 2,
+"t": "Thrombophilias and Pregnancy"
+},
+{
+"ch": 55,
+"pg": 995,
+"lvl": 2,
+"t": "Thrombophilia Screening"
+},
+{
+"ch": 55,
+"pg": 995,
+"lvl": 1,
+"t": "Deep-Vein Thrombosis"
+},
+{
+"ch": 55,
+"pg": 996,
+"lvl": 3,
+"t": "Compression"
+},
+{
+"ch": 55,
+"pg": 996,
+"lvl": 3,
+"t": "Ultrasonography"
+},
+{
+"ch": 55,
+"pg": 996,
+"lvl": 3,
+"t": "Magnetic Resonance Imaging"
+},
+{
+"ch": 55,
+"pg": 996,
+"lvl": 3,
+"t": "d-dimer Screening Tests"
+},
+{
+"ch": 55,
+"pg": 997,
+"lvl": 2,
+"t": "Management of Venous Thromboembolism"
+},
+{
+"ch": 55,
+"pg": 998,
+"lvl": 3,
+"t": "Unfractionated Heparin"
+},
+{
+"ch": 55,
+"pg": 998,
+"lvl": 3,
+"t": "Low-molecular-weight Heparin"
+},
+{
+"ch": 55,
+"pg": 1000,
+"lvl": 3,
+"t": "Warfarin Compounds"
+},
+{
+"ch": 55,
+"pg": 1000,
+"lvl": 3,
+"t": "Direct-acting Oral Anticoagulants"
+},
+{
+"ch": 55,
+"pg": 1000,
+"lvl": 2,
+"t": "Complications of Anticoagulation"
+},
+{
+"ch": 55,
+"pg": 1000,
+"lvl": 3,
+"t": "Heparin-induced Thrombocytopenia"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 3,
+"t": "Heparin-induced Osteoporosis"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 2,
+"t": "Anticoagulation and Abortion"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 2,
+"t": "Anticoagulation and Delivery"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 1,
+"t": "Superficial Venous Thrombophlebitis"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 1,
+"t": "Pulmonary Embolism"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 2,
+"t": "Massive and Submassive Pulmonary"
+},
+{
+"ch": 55,
+"pg": 1001,
+"lvl": 2,
+"t": "Embolism"
+},
+{
+"ch": 55,
+"pg": 1002,
+"lvl": 3,
+"t": "Computed Tomographic Pulmonary Angiography"
+},
+{
+"ch": 55,
+"pg": 1003,
+"lvl": 3,
+"t": "Ventilation-Perfusion Scintigraphy Lung Scan"
+},
+{
+"ch": 55,
+"pg": 1003,
+"lvl": 3,
+"t": "Intravascular Pulmonary Angiography"
+},
+{
+"ch": 55,
+"pg": 1003,
+"lvl": 3,
+"t": "Vena Caval Filters"
+},
+{
+"ch": 55,
+"pg": 1003,
+"lvl": 3,
+"t": "Thrombolysis"
+},
+{
+"ch": 55,
+"pg": 1004,
+"lvl": 3,
+"t": "Embolectomy"
+},
+{
+"ch": 55,
+"pg": 1004,
+"lvl": 1,
+"t": "Thromboprophylaxis"
+},
+{
+"ch": 55,
+"pg": 1004,
+"lvl": 2,
+"t": "Prior Venous Thromboembolism"
+},
+{
+"ch": 55,
+"pg": 1004,
+"lvl": 2,
+"t": "Cesarean Delivery"
+},
+{
+"ch": 56,
+"pg": 1009,
+"lvl": 2,
+"t": "Assessment of Renal Function"
+},
+{
+"ch": 56,
+"pg": 1009,
+"lvl": 2,
+"t": "During Pregnancy"
+},
+{
+"ch": 56,
+"pg": 1009,
+"lvl": 1,
+"t": "Pregnancy-Induced Urinary"
+},
+{
+"ch": 56,
+"pg": 1009,
+"lvl": 1,
+"t": "Tract Changes"
+},
+{
+"ch": 56,
+"pg": 1010,
+"lvl": 2,
+"t": "Pregnancy After Unilateral Nephrectomy"
+},
+{
+"ch": 56,
+"pg": 1010,
+"lvl": 1,
+"t": "Urinary Tract Infections"
+},
+{
+"ch": 56,
+"pg": 1011,
+"lvl": 2,
+"t": "Asymptomatic Bacteriuria"
+},
+{
+"ch": 56,
+"pg": 1011,
+"lvl": 3,
+"t": "Significance"
+},
+{
+"ch": 56,
+"pg": 1012,
+"lvl": 2,
+"t": "Cystitis and Urethritis"
+},
+{
+"ch": 56,
+"pg": 1012,
+"lvl": 2,
+"t": "Acute Pyelonephritis"
+},
+{
+"ch": 56,
+"pg": 1013,
+"lvl": 3,
+"t": "Persistent Infection"
+},
+{
+"ch": 56,
+"pg": 1013,
+"lvl": 3,
+"t": "Outpatient Management of Pyelonephritis"
+},
+{
+"ch": 56,
+"pg": 1013,
+"lvl": 2,
+"t": "Reflux Nephropathy"
+},
+{
+"ch": 56,
+"pg": 1013,
+"lvl": 1,
+"t": "Nephrolithiasis"
+},
+{
+"ch": 56,
+"pg": 1014,
+"lvl": 2,
+"t": "Stone Disease During Pregnancy"
+},
+{
+"ch": 56,
+"pg": 1015,
+"lvl": 1,
+"t": "Pregnancy After Renal"
+},
+{
+"ch": 56,
+"pg": 1015,
+"lvl": 1,
+"t": "Transplantation"
+},
+{
+"ch": 56,
+"pg": 1016,
+"lvl": 1,
+"t": "Polycystic Kidney Disease"
+},
+{
+"ch": 56,
+"pg": 1016,
+"lvl": 1,
+"t": "Glomerular Diseases"
+},
+{
+"ch": 56,
+"pg": 1017,
+"lvl": 2,
+"t": "Acute Nephritic Syndromes"
+},
+{
+"ch": 56,
+"pg": 1017,
+"lvl": 2,
+"t": "Nephrotic Syndromes"
+},
+{
+"ch": 56,
+"pg": 1018,
+"lvl": 3,
+"t": "Long-Term Outcomes"
+},
+{
+"ch": 56,
+"pg": 1018,
+"lvl": 1,
+"t": "Chronic Kidney Disease"
+},
+{
+"ch": 56,
+"pg": 1018,
+"lvl": 2,
+"t": "Pregnancy and Chronic Kidney Disease"
+},
+{
+"ch": 56,
+"pg": 1019,
+"lvl": 3,
+"t": "Renal Disease with Preserved Function"
+},
+{
+"ch": 56,
+"pg": 1019,
+"lvl": 3,
+"t": "Chronic Renal Insufficiency"
+},
+{
+"ch": 56,
+"pg": 1020,
+"lvl": 2,
+"t": "Long-Term Effects"
+},
+{
+"ch": 56,
+"pg": 1020,
+"lvl": 2,
+"t": "Dialysis During Pregnancy"
+},
+{
+"ch": 56,
+"pg": 1020,
+"lvl": 1,
+"t": "Acute Kidney Injury"
+},
+{
+"ch": 56,
+"pg": 1021,
+"lvl": 2,
+"t": "Diagnosis and Management"
+},
+{
+"ch": 56,
+"pg": 1022,
+"lvl": 2,
+"t": "Obstructive Renal Failure"
+},
+{
+"ch": 56,
+"pg": 1022,
+"lvl": 1,
+"t": "Lower Urinary Tract Lesions"
+},
+{
+"ch": 56,
+"pg": 1022,
+"lvl": 2,
+"t": "Urethral Diverticulum"
+},
+{
+"ch": 56,
+"pg": 1022,
+"lvl": 2,
+"t": "Urinary Tract Fistulas"
+},
+{
+"ch": 57,
+"pg": 1027,
+"lvl": 1,
+"t": "General Considerations"
+},
+{
+"ch": 57,
+"pg": 1027,
+"lvl": 2,
+"t": "Diagnostic Techniques"
+},
+{
+"ch": 57,
+"pg": 1027,
+"lvl": 3,
+"t": "Endoscopy"
+},
+{
+"ch": 57,
+"pg": 1028,
+"lvl": 3,
+"t": "Noninvasive Imaging Techniques"
+},
+{
+"ch": 57,
+"pg": 1028,
+"lvl": 3,
+"t": "Laparotomy and Laparoscopy"
+},
+{
+"ch": 57,
+"pg": 1028,
+"lvl": 2,
+"t": "Nutritional Support"
+},
+{
+"ch": 57,
+"pg": 1029,
+"lvl": 1,
+"t": "Upper Gastrointestinal"
+},
+{
+"ch": 57,
+"pg": 1029,
+"lvl": 1,
+"t": "Tract Disorders"
+},
+{
+"ch": 57,
+"pg": 1029,
+"lvl": 2,
+"t": "Hyperemesis Gravidarum"
+},
+{
+"ch": 57,
+"pg": 1031,
+"lvl": 2,
+"t": "Gastroesophageal Reflux Disease"
+},
+{
+"ch": 57,
+"pg": 1032,
+"lvl": 2,
+"t": "Hiatal Hernia"
+},
+{
+"ch": 57,
+"pg": 1032,
+"lvl": 2,
+"t": "Diaphragmatic Hernia"
+},
+{
+"ch": 57,
+"pg": 1032,
+"lvl": 2,
+"t": "Achalasia"
+},
+{
+"ch": 57,
+"pg": 1032,
+"lvl": 2,
+"t": "Peptic Ulcer Disease"
+},
+{
+"ch": 57,
+"pg": 1033,
+"lvl": 2,
+"t": "Upper Gastrointestinal Bleeding"
+},
+{
+"ch": 57,
+"pg": 1033,
+"lvl": 1,
+"t": "Small Bowel And Colon Disorders"
+},
+{
+"ch": 57,
+"pg": 1033,
+"lvl": 2,
+"t": "Acute Diarrhea"
+},
+{
+"ch": 57,
+"pg": 1034,
+"lvl": 3,
+"t": "Clostridioides difficile Infection"
+},
+{
+"ch": 57,
+"pg": 1035,
+"lvl": 3,
+"t": "Crohn Disease"
+},
+{
+"ch": 57,
+"pg": 1035,
+"lvl": 2,
+"t": "Inflammatory Bowel Disease"
+},
+{
+"ch": 57,
+"pg": 1035,
+"lvl": 3,
+"t": "Ulcerative Colitis"
+},
+{
+"ch": 57,
+"pg": 1036,
+"lvl": 3,
+"t": "Inflammatory Bowel Disease and Pregnancy"
+},
+{
+"ch": 57,
+"pg": 1037,
+"lvl": 2,
+"t": "Ostomy and Pregnancy"
+},
+{
+"ch": 57,
+"pg": 1037,
+"lvl": 2,
+"t": "Intestinal Obstruction"
+},
+{
+"ch": 57,
+"pg": 1038,
+"lvl": 2,
+"t": "Colonic Pseudo-Obstruction"
+},
+{
+"ch": 57,
+"pg": 1038,
+"lvl": 2,
+"t": "Appendicitis"
+},
+{
+"ch": 57,
+"pg": 1039,
+"lvl": 3,
+"t": "Antimicrobial versus Surgical Treatment"
+},
+{
+"ch": 58,
+"pg": 1045,
+"lvl": 2,
+"t": "Acute Liver Failure in Pregnancy"
+},
+{
+"ch": 58,
+"pg": 1045,
+"lvl": 1,
+"t": "Hepatic Disorders"
+},
+{
+"ch": 58,
+"pg": 1048,
+"lvl": 3,
+"t": "Fetal Effects of Bile Acids"
+},
+{
+"ch": 58,
+"pg": 1048,
+"lvl": 2,
+"t": "Acute Fatty Liver of Pregnancy"
+},
+{
+"ch": 58,
+"pg": 1048,
+"lvl": 3,
+"t": "Etiopathogenesis"
+},
+{
+"ch": 58,
+"pg": 1050,
+"lvl": 2,
+"t": "Viral Hepatitis"
+},
+{
+"ch": 58,
+"pg": 1051,
+"lvl": 3,
+"t": "Hepatitis A"
+},
+{
+"ch": 58,
+"pg": 1051,
+"lvl": 3,
+"t": "Hepatitis B"
+},
+{
+"ch": 58,
+"pg": 1053,
+"lvl": 3,
+"t": "Hepatitis D"
+},
+{
+"ch": 58,
+"pg": 1053,
+"lvl": 3,
+"t": "Hepatitis C"
+},
+{
+"ch": 58,
+"pg": 1054,
+"lvl": 3,
+"t": "Hepatitis E"
+},
+{
+"ch": 58,
+"pg": 1054,
+"lvl": 2,
+"t": "Autoimmune Hepatitis"
+},
+{
+"ch": 58,
+"pg": 1054,
+"lvl": 2,
+"t": "Iron and Copper Overload"
+},
+{
+"ch": 58,
+"pg": 1055,
+"lvl": 2,
+"t": "Nonalcoholic Fatty Liver Disease"
+},
+{
+"ch": 58,
+"pg": 1055,
+"lvl": 2,
+"t": "Cirrhosis"
+},
+{
+"ch": 58,
+"pg": 1055,
+"lvl": 2,
+"t": "Portal Hypertension and Esophageal Varices"
+},
+{
+"ch": 58,
+"pg": 1056,
+"lvl": 2,
+"t": "Acetaminophen Hepatotoxicity"
+},
+{
+"ch": 58,
+"pg": 1056,
+"lvl": 2,
+"t": "Focal Nodular Hyperplasia"
+},
+{
+"ch": 58,
+"pg": 1056,
+"lvl": 2,
+"t": "Hepatocellular Adenoma"
+},
+{
+"ch": 58,
+"pg": 1057,
+"lvl": 2,
+"t": "Liver Transplantation"
+},
+{
+"ch": 58,
+"pg": 1057,
+"lvl": 1,
+"t": "Gallbladder Disorders"
+},
+{
+"ch": 58,
+"pg": 1057,
+"lvl": 2,
+"t": "Cholelithiasis and Cholecystitis"
+},
+{
+"ch": 58,
+"pg": 1057,
+"lvl": 2,
+"t": "Gallbladder Disease During Pregnancy"
+},
+{
+"ch": 58,
+"pg": 1057,
+"lvl": 2,
+"t": "Medical versus Surgical Management"
+},
+{
+"ch": 58,
+"pg": 1058,
+"lvl": 2,
+"t": "Endoscopic Retrograde"
+},
+{
+"ch": 58,
+"pg": 1058,
+"lvl": 2,
+"t": "Cholangiopancreatography"
+},
+{
+"ch": 58,
+"pg": 1058,
+"lvl": 1,
+"t": "Pancreatic Disorders"
+},
+{
+"ch": 58,
+"pg": 1058,
+"lvl": 2,
+"t": "Pancreatitis"
+},
+{
+"ch": 58,
+"pg": 1059,
+"lvl": 2,
+"t": "Pancreatic Transplantation"
+},
+{
+"ch": 59,
+"pg": 1063,
+"lvl": 1,
+"t": "Anemias"
+},
+{
+"ch": 59,
+"pg": 1063,
+"lvl": 2,
+"t": "Definition and Incidence"
+},
+{
+"ch": 59,
+"pg": 1064,
+"lvl": 2,
+"t": "Effects on pregnancy Outcomes"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 2,
+"t": "Anemia from Acute Blood Loss"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 2,
+"t": "Anemia of Chronic Disease"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 2,
+"t": "Megaloblastic Anemia"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 3,
+"t": "Folic Acid Deficiency"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 3,
+"t": "Vitamin B12 Deficiency"
+},
+{
+"ch": 59,
+"pg": 1065,
+"lvl": 2,
+"t": "hemolytic Anemia"
+},
+{
+"ch": 59,
+"pg": 1066,
+"lvl": 3,
+"t": "Paroxysmal Nocturnal Hemoglobinuria"
+},
+{
+"ch": 59,
+"pg": 1066,
+"lvl": 3,
+"t": "Bacterial Toxins"
+},
+{
+"ch": 59,
+"pg": 1066,
+"lvl": 3,
+"t": "Autoimmune Hemolysis"
+},
+{
+"ch": 59,
+"pg": 1066,
+"lvl": 3,
+"t": "Drug-induced Hemolysis"
+},
+{
+"ch": 59,
+"pg": 1066,
+"lvl": 3,
+"t": "Pregnancy-associated Hemolysis"
+},
+{
+"ch": 59,
+"pg": 1067,
+"lvl": 3,
+"t": "Erythrocyte Enzyme Deficiencies"
+},
+{
+"ch": 59,
+"pg": 1067,
+"lvl": 2,
+"t": "Aplastic and hypoplastic Anemia"
+},
+{
+"ch": 59,
+"pg": 1068,
+"lvl": 3,
+"t": "Bone Marrow Transplantation"
+},
+{
+"ch": 59,
+"pg": 1068,
+"lvl": 2,
+"t": "pOLYCYThEMIAS"
+},
+{
+"ch": 59,
+"pg": 1068,
+"lvl": 2,
+"t": "hEMOGLOBINOpAThIES"
+},
+{
+"ch": 59,
+"pg": 1068,
+"lvl": 2,
+"t": "Sickle-cell hemoglobinopathies"
+},
+{
+"ch": 59,
+"pg": 1069,
+"lvl": 2,
+"t": "Sickle-cell Syndromes During pregnancy"
+},
+{
+"ch": 59,
+"pg": 1070,
+"lvl": 3,
+"t": "Prophylactic Red Cell Transfusions"
+},
+{
+"ch": 59,
+"pg": 1070,
+"lvl": 2,
+"t": "Sickle-cell Trait"
+},
+{
+"ch": 59,
+"pg": 1071,
+"lvl": 2,
+"t": "ThALASSEMIA SYNDrOMES"
+},
+{
+"ch": 59,
+"pg": 1071,
+"lvl": 2,
+"t": "Alpha Thalassemias"
+},
+{
+"ch": 59,
+"pg": 1071,
+"lvl": 2,
+"t": "hemoglobin C and C-\u03b2-Thalassemia"
+},
+{
+"ch": 59,
+"pg": 1071,
+"lvl": 2,
+"t": "hemoglobin E"
+},
+{
+"ch": 59,
+"pg": 1071,
+"lvl": 2,
+"t": "hemoglobinopathy in the Newborn"
+},
+{
+"ch": 59,
+"pg": 1072,
+"lvl": 2,
+"t": "Beta Thalassemias"
+},
+{
+"ch": 59,
+"pg": 1073,
+"lvl": 2,
+"t": "pLATELET DISOrDErS"
+},
+{
+"ch": 59,
+"pg": 1073,
+"lvl": 2,
+"t": "Thrombocytopenia"
+},
+{
+"ch": 59,
+"pg": 1073,
+"lvl": 2,
+"t": "Gestational Thrombocytopenia"
+},
+{
+"ch": 59,
+"pg": 1074,
+"lvl": 2,
+"t": "Inherited Thrombocytopenias"
+},
+{
+"ch": 59,
+"pg": 1074,
+"lvl": 2,
+"t": "Immune Thrombocytopenic purpura"
+},
+{
+"ch": 59,
+"pg": 1074,
+"lvl": 3,
+"t": "Fetal and Neonatal Effects"
+},
+{
+"ch": 59,
+"pg": 1075,
+"lvl": 3,
+"t": "Alloimmune Thrombocytopenia"
+},
+{
+"ch": 59,
+"pg": 1075,
+"lvl": 2,
+"t": "Thrombocytosis"
+},
+{
+"ch": 59,
+"pg": 1075,
+"lvl": 2,
+"t": "ThrOMBOTIC MICrOANGIOpAThIES"
+},
+{
+"ch": 59,
+"pg": 1076,
+"lvl": 2,
+"t": "INhErITED COAGULATION DEFECTS"
+},
+{
+"ch": 59,
+"pg": 1076,
+"lvl": 2,
+"t": "hemophilias A and B"
+},
+{
+"ch": 59,
+"pg": 1077,
+"lvl": 2,
+"t": "Factor VIII or IX Inhibitors"
+},
+{
+"ch": 59,
+"pg": 1078,
+"lvl": 2,
+"t": "Other Factor Deficiencies"
+},
+{
+"ch": 59,
+"pg": 1078,
+"lvl": 2,
+"t": "ThrOMBOphILIAS"
+},
+{
+"ch": 60,
+"pg": 1083,
+"lvl": 1,
+"t": "Types Of Diabetes"
+},
+{
+"ch": 60,
+"pg": 1083,
+"lvl": 2,
+"t": "Classification During Pregnancy"
+},
+{
+"ch": 60,
+"pg": 1084,
+"lvl": 1,
+"t": "Pregestational Diabetes"
+},
+{
+"ch": 60,
+"pg": 1084,
+"lvl": 2,
+"t": "White Classification"
+},
+{
+"ch": 60,
+"pg": 1085,
+"lvl": 2,
+"t": "Harm in Pregnancy"
+},
+{
+"ch": 60,
+"pg": 1085,
+"lvl": 3,
+"t": "Spontaneous Abortion"
+},
+{
+"ch": 60,
+"pg": 1085,
+"lvl": 3,
+"t": "Preterm Delivery"
+},
+{
+"ch": 60,
+"pg": 1086,
+"lvl": 3,
+"t": "Malformations"
+},
+{
+"ch": 60,
+"pg": 1087,
+"lvl": 3,
+"t": "Altered Fetal Growth"
+},
+{
+"ch": 60,
+"pg": 1087,
+"lvl": 3,
+"t": "Unexplained Fetal Demise"
+},
+{
+"ch": 60,
+"pg": 1087,
+"lvl": 3,
+"t": "Hydramnios"
+},
+{
+"ch": 60,
+"pg": 1088,
+"lvl": 3,
+"t": "Respiratory Distress Syndrome"
+},
+{
+"ch": 60,
+"pg": 1088,
+"lvl": 3,
+"t": "Hypoglycemia and Hypocalcemia"
+},
+{
+"ch": 60,
+"pg": 1088,
+"lvl": 3,
+"t": "Hyperbilirubinemia and Polycythemia"
+},
+{
+"ch": 60,
+"pg": 1088,
+"lvl": 3,
+"t": "Cardiomyopathy"
+},
+{
+"ch": 60,
+"pg": 1088,
+"lvl": 3,
+"t": "Long-term Cognitive Development"
+},
+{
+"ch": 60,
+"pg": 1089,
+"lvl": 3,
+"t": "Diabetic Nephropathy"
+},
+{
+"ch": 60,
+"pg": 1089,
+"lvl": 3,
+"t": "Diabetic Retinopathy"
+},
+{
+"ch": 60,
+"pg": 1090,
+"lvl": 3,
+"t": "Diabetic Neuropathy"
+},
+{
+"ch": 60,
+"pg": 1091,
+"lvl": 2,
+"t": "Preconceptional Care"
+},
+{
+"ch": 60,
+"pg": 1091,
+"lvl": 2,
+"t": "Insulin Treatment"
+},
+{
+"ch": 60,
+"pg": 1092,
+"lvl": 3,
+"t": "Diet"
+},
+{
+"ch": 60,
+"pg": 1092,
+"lvl": 3,
+"t": "Hypoglycemia"
+},
+{
+"ch": 60,
+"pg": 1092,
+"lvl": 2,
+"t": "Second-trimester Care"
+},
+{
+"ch": 60,
+"pg": 1093,
+"lvl": 2,
+"t": "Third-trimester Care and Delivery"
+},
+{
+"ch": 60,
+"pg": 1093,
+"lvl": 1,
+"t": "Gestational Diabetes"
+},
+{
+"ch": 60,
+"pg": 1094,
+"lvl": 2,
+"t": "Screening and Diagnosis"
+},
+{
+"ch": 60,
+"pg": 1095,
+"lvl": 3,
+"t": "Controversies of Screening and Diagnosis"
+},
+{
+"ch": 60,
+"pg": 1095,
+"lvl": 3,
+"t": "The International Association of Diabetes and"
+},
+{
+"ch": 60,
+"pg": 1095,
+"lvl": 3,
+"t": "Pregnancy Study Group"
+},
+{
+"ch": 60,
+"pg": 1096,
+"lvl": 3,
+"t": "NIH Consensus Development Conference"
+},
+{
+"ch": 60,
+"pg": 1096,
+"lvl": 2,
+"t": "Maternal and Fetal Effects"
+},
+{
+"ch": 60,
+"pg": 1096,
+"lvl": 3,
+"t": "Fetal Macrosomia"
+},
+{
+"ch": 60,
+"pg": 1097,
+"lvl": 3,
+"t": "Diabetic Diet"
+},
+{
+"ch": 60,
+"pg": 1098,
+"lvl": 3,
+"t": "Exercise"
+},
+{
+"ch": 60,
+"pg": 1098,
+"lvl": 3,
+"t": "Glucose Monitoring"
+},
+{
+"ch": 60,
+"pg": 1098,
+"lvl": 3,
+"t": "Oral Hypoglycemic Agents"
+},
+{
+"ch": 60,
+"pg": 1099,
+"lvl": 2,
+"t": "Obstetrical Management"
+},
+{
+"ch": 60,
+"pg": 1099,
+"lvl": 2,
+"t": "Postpartum Evaluation"
+},
+{
+"ch": 60,
+"pg": 1100,
+"lvl": 2,
+"t": "Recurrent Gestational Diabetes"
+},
+{
+"ch": 61,
+"pg": 1104,
+"lvl": 1,
+"t": "Thyroid Disorders"
+},
+{
+"ch": 61,
+"pg": 1104,
+"lvl": 2,
+"t": "Thyroid Physiology and Pregnancy"
+},
+{
+"ch": 61,
+"pg": 1105,
+"lvl": 2,
+"t": "Fetal Microchimerism"
+},
+{
+"ch": 61,
+"pg": 1105,
+"lvl": 2,
+"t": "Hyperthyroidism"
+},
+{
+"ch": 61,
+"pg": 1105,
+"lvl": 2,
+"t": "Autoimmunity and Thyroid Disease"
+},
+{
+"ch": 61,
+"pg": 1106,
+"lvl": 3,
+"t": "Thyrotoxicosis and Pregnancy"
+},
+{
+"ch": 61,
+"pg": 1107,
+"lvl": 3,
+"t": "Fetal and Neonatal Effects"
+},
+{
+"ch": 61,
+"pg": 1108,
+"lvl": 3,
+"t": "Fetal Diagnosis"
+},
+{
+"ch": 61,
+"pg": 1108,
+"lvl": 3,
+"t": "Thyroid Storm and Thyrotoxic Heart Failure"
+},
+{
+"ch": 61,
+"pg": 1108,
+"lvl": 3,
+"t": "Hyperemesis Gravidarum"
+},
+{
+"ch": 61,
+"pg": 1108,
+"lvl": 3,
+"t": "Gestational Trophoblastic Disease"
+},
+{
+"ch": 61,
+"pg": 1108,
+"lvl": 3,
+"t": "Subclinical Hyperthyroidism"
+},
+{
+"ch": 61,
+"pg": 1109,
+"lvl": 2,
+"t": "Hypothyroidism"
+},
+{
+"ch": 61,
+"pg": 1109,
+"lvl": 3,
+"t": "Overt Hypothyroidism and Pregnancy"
+},
+{
+"ch": 61,
+"pg": 1110,
+"lvl": 3,
+"t": "Pregnancy Outcome with Overt Hypothyroidism"
+},
+{
+"ch": 61,
+"pg": 1110,
+"lvl": 2,
+"t": "Subclinical Hypothyroidism"
+},
+{
+"ch": 61,
+"pg": 1111,
+"lvl": 3,
+"t": "Isolated Maternal Hypothyroxinemia"
+},
+{
+"ch": 61,
+"pg": 1112,
+"lvl": 2,
+"t": "Euthyroid Autoimmune Thyroid Disease"
+},
+{
+"ch": 61,
+"pg": 1112,
+"lvl": 2,
+"t": "Iodine Deficiency"
+},
+{
+"ch": 61,
+"pg": 1113,
+"lvl": 2,
+"t": "Congenital Hypothyroidism"
+},
+{
+"ch": 61,
+"pg": 1113,
+"lvl": 2,
+"t": "Postpartum Thyroiditis"
+},
+{
+"ch": 61,
+"pg": 1113,
+"lvl": 2,
+"t": "Nodular Thyroid Disease"
+},
+{
+"ch": 61,
+"pg": 1114,
+"lvl": 1,
+"t": "Parathyroid Disease"
+},
+{
+"ch": 61,
+"pg": 1114,
+"lvl": 2,
+"t": "Hyperparathyroidism"
+},
+{
+"ch": 61,
+"pg": 1114,
+"lvl": 3,
+"t": "Hyperparathyroidism in Pregnancy"
+},
+{
+"ch": 61,
+"pg": 1115,
+"lvl": 2,
+"t": "Hypoparathyroidism"
+},
+{
+"ch": 61,
+"pg": 1115,
+"lvl": 2,
+"t": "Osteoporosis"
+},
+{
+"ch": 61,
+"pg": 1115,
+"lvl": 1,
+"t": "Adrenal Gland Disorders"
+},
+{
+"ch": 61,
+"pg": 1115,
+"lvl": 2,
+"t": "Pheochromocytoma"
+},
+{
+"ch": 61,
+"pg": 1116,
+"lvl": 2,
+"t": "Cushing Syndrome"
+},
+{
+"ch": 61,
+"pg": 1117,
+"lvl": 2,
+"t": "Adrenal Insufficiency\u2014Addison Disease"
+},
+{
+"ch": 61,
+"pg": 1118,
+"lvl": 1,
+"t": "Pituitary Disorders"
+},
+{
+"ch": 61,
+"pg": 1118,
+"lvl": 2,
+"t": "Prolactinomas"
+},
+{
+"ch": 61,
+"pg": 1118,
+"lvl": 2,
+"t": "Acromegaly"
+},
+{
+"ch": 61,
+"pg": 1119,
+"lvl": 2,
+"t": "Diabetes Insipidus"
+},
+{
+"ch": 61,
+"pg": 1119,
+"lvl": 2,
+"t": "Sheehan Syndrome"
+},
+{
+"ch": 61,
+"pg": 1119,
+"lvl": 2,
+"t": "Lymphocytic Hypophysitis"
+},
+{
+"ch": 62,
+"pg": 1124,
+"lvl": 1,
+"t": "Immune-Mediated Connective"
+},
+{
+"ch": 62,
+"pg": 1124,
+"lvl": 1,
+"t": "Tissue Diseases"
+},
+{
+"ch": 62,
+"pg": 1125,
+"lvl": 1,
+"t": "Systemic Lupus Erythematosus"
+},
+{
+"ch": 62,
+"pg": 1125,
+"lvl": 2,
+"t": "Clinical Manifestations and Diagnosis"
+},
+{
+"ch": 62,
+"pg": 1126,
+"lvl": 2,
+"t": "Lupus and Pregnancy"
+},
+{
+"ch": 62,
+"pg": 1127,
+"lvl": 2,
+"t": "Pharmacological Treatment"
+},
+{
+"ch": 62,
+"pg": 1127,
+"lvl": 2,
+"t": "Lupus Nephritis"
+},
+{
+"ch": 62,
+"pg": 1127,
+"lvl": 2,
+"t": "Lupus Versus Preeclampsia-Eclampsia"
+},
+{
+"ch": 62,
+"pg": 1127,
+"lvl": 2,
+"t": "Management During Pregnancy"
+},
+{
+"ch": 62,
+"pg": 1128,
+"lvl": 2,
+"t": "Perinatal Mortality and Morbidity"
+},
+{
+"ch": 62,
+"pg": 1128,
+"lvl": 2,
+"t": "Neonatal Lupus Syndrome"
+},
+{
+"ch": 62,
+"pg": 1128,
+"lvl": 2,
+"t": "Congenital Heart Block"
+},
+{
+"ch": 62,
+"pg": 1128,
+"lvl": 2,
+"t": "Long-term Prognosis and Contraception"
+},
+{
+"ch": 62,
+"pg": 1129,
+"lvl": 1,
+"t": "Antiphospholipid Syndrome"
+},
+{
+"ch": 62,
+"pg": 1129,
+"lvl": 2,
+"t": "Antibodies Against Natural Anticoagulants"
+},
+{
+"ch": 62,
+"pg": 1130,
+"lvl": 2,
+"t": "Pregnancy and Antiphospholipid Antibodies"
+},
+{
+"ch": 62,
+"pg": 1130,
+"lvl": 2,
+"t": "Pregnancy Pathophysiology"
+},
+{
+"ch": 62,
+"pg": 1130,
+"lvl": 2,
+"t": "Adverse Pregnancy Outcomes"
+},
+{
+"ch": 62,
+"pg": 1131,
+"lvl": 2,
+"t": "Specific Therapy in Pregnancy"
+},
+{
+"ch": 62,
+"pg": 1131,
+"lvl": 2,
+"t": "Treatment Efficacy"
+},
+{
+"ch": 62,
+"pg": 1132,
+"lvl": 1,
+"t": "Rheumatoid Arthritis"
+},
+{
+"ch": 62,
+"pg": 1133,
+"lvl": 2,
+"t": "Pregnancy and Rheumatoid Arthritis"
+},
+{
+"ch": 62,
+"pg": 1133,
+"lvl": 2,
+"t": "Juvenile Rheumatoid Arthritis"
+},
+{
+"ch": 62,
+"pg": 1133,
+"lvl": 1,
+"t": "Systemic Sclerosis\u2014Scleroderma"
+},
+{
+"ch": 62,
+"pg": 1134,
+"lvl": 2,
+"t": "Pregnancy and Systemic Sclerosis"
+},
+{
+"ch": 62,
+"pg": 1134,
+"lvl": 1,
+"t": "Vasculitis Syndromes"
+},
+{
+"ch": 62,
+"pg": 1134,
+"lvl": 2,
+"t": "Polyarteritis Nodosa"
+},
+{
+"ch": 62,
+"pg": 1135,
+"lvl": 2,
+"t": "Granulomatosis with Polyangiitis-Wegener"
+},
+{
+"ch": 62,
+"pg": 1135,
+"lvl": 2,
+"t": "Granulomatosis"
+},
+{
+"ch": 62,
+"pg": 1135,
+"lvl": 2,
+"t": "Takayasu Arteritis"
+},
+{
+"ch": 62,
+"pg": 1135,
+"lvl": 2,
+"t": "Other Vasculitides"
+},
+{
+"ch": 62,
+"pg": 1135,
+"lvl": 1,
+"t": "Inflammatory Myopathies"
+},
+{
+"ch": 62,
+"pg": 1136,
+"lvl": 1,
+"t": "Hereditary Connective Tissue"
+},
+{
+"ch": 62,
+"pg": 1136,
+"lvl": 1,
+"t": "Disorders"
+},
+{
+"ch": 62,
+"pg": 1136,
+"lvl": 2,
+"t": "Marfan Syndrome"
+},
+{
+"ch": 62,
+"pg": 1136,
+"lvl": 2,
+"t": "Ehlers-Danlos Syndrome"
+},
+{
+"ch": 62,
+"pg": 1136,
+"lvl": 2,
+"t": "Osteogenesis Imperfecta"
+},
+{
+"ch": 63,
+"pg": 1141,
+"lvl": 1,
+"t": "Headache"
+},
+{
+"ch": 63,
+"pg": 1141,
+"lvl": 1,
+"t": "Central Nervous System Imaging"
+},
+{
+"ch": 63,
+"pg": 1142,
+"lvl": 3,
+"t": "Migraine in Pregnancy"
+},
+{
+"ch": 63,
+"pg": 1142,
+"lvl": 2,
+"t": "Tension Headache"
+},
+{
+"ch": 63,
+"pg": 1143,
+"lvl": 2,
+"t": "Cluster Headache"
+},
+{
+"ch": 63,
+"pg": 1143,
+"lvl": 1,
+"t": "Seizure Disorders"
+},
+{
+"ch": 63,
+"pg": 1144,
+"lvl": 2,
+"t": "Pregnancy Complications"
+},
+{
+"ch": 63,
+"pg": 1145,
+"lvl": 1,
+"t": "Cerebrovascular Diseases"
+},
+{
+"ch": 63,
+"pg": 1146,
+"lvl": 2,
+"t": "Ischemic Stroke"
+},
+{
+"ch": 63,
+"pg": 1147,
+"lvl": 3,
+"t": "Preeclampsia Syndrome"
+},
+{
+"ch": 63,
+"pg": 1147,
+"lvl": 3,
+"t": "Cerebral Embolism"
+},
+{
+"ch": 63,
+"pg": 1147,
+"lvl": 3,
+"t": "Cerebral Artery Thrombosis"
+},
+{
+"ch": 63,
+"pg": 1147,
+"lvl": 3,
+"t": "Cerebral Venous Thrombosis"
+},
+{
+"ch": 63,
+"pg": 1147,
+"lvl": 3,
+"t": "Ischemic Stroke Recurrence"
+},
+{
+"ch": 63,
+"pg": 1148,
+"lvl": 2,
+"t": "Hemorrhagic Stroke"
+},
+{
+"ch": 63,
+"pg": 1148,
+"lvl": 3,
+"t": "Intracerebral Hemorrhage"
+},
+{
+"ch": 63,
+"pg": 1148,
+"lvl": 3,
+"t": "Subarachnoid Hemorrhage"
+},
+{
+"ch": 63,
+"pg": 1149,
+"lvl": 1,
+"t": "Demyelinating Or Degenerative"
+},
+{
+"ch": 63,
+"pg": 1149,
+"lvl": 1,
+"t": "Diseases"
+},
+{
+"ch": 63,
+"pg": 1149,
+"lvl": 2,
+"t": "Multiple Sclerosis"
+},
+{
+"ch": 63,
+"pg": 1149,
+"lvl": 3,
+"t": "Multiple Sclerosis in Pregnancy"
+},
+{
+"ch": 63,
+"pg": 1150,
+"lvl": 2,
+"t": "Myasthenia Gravis"
+},
+{
+"ch": 63,
+"pg": 1150,
+"lvl": 3,
+"t": "Myasthenia Gravis and Pregnancy"
+},
+{
+"ch": 63,
+"pg": 1151,
+"lvl": 1,
+"t": "Neuropathies"
+},
+{
+"ch": 63,
+"pg": 1151,
+"lvl": 2,
+"t": "Guillain\u2013Barr\u00e9 Syndrome"
+},
+{
+"ch": 63,
+"pg": 1151,
+"lvl": 2,
+"t": "Bell Palsy"
+},
+{
+"ch": 63,
+"pg": 1152,
+"lvl": 2,
+"t": "Carpal Tunnel Syndrome"
+},
+{
+"ch": 63,
+"pg": 1152,
+"lvl": 1,
+"t": "Spinal Cord Injury"
+},
+{
+"ch": 63,
+"pg": 1152,
+"lvl": 1,
+"t": "Idiopathic Intracranial Hypertension"
+},
+{
+"ch": 63,
+"pg": 1153,
+"lvl": 1,
+"t": "Maternal Ventricular Shunts"
+},
+{
+"ch": 63,
+"pg": 1153,
+"lvl": 1,
+"t": "Maternal Brain Death"
+},
+{
+"ch": 64,
+"pg": 1157,
+"lvl": 1,
+"t": "Psychological Adjustments"
+},
+{
+"ch": 64,
+"pg": 1157,
+"lvl": 1,
+"t": "To Pregnancy"
+},
+{
+"ch": 64,
+"pg": 1158,
+"lvl": 3,
+"t": "Maternity Blues"
+},
+{
+"ch": 64,
+"pg": 1158,
+"lvl": 2,
+"t": "Perinatal Evaluation and Screening"
+},
+{
+"ch": 64,
+"pg": 1159,
+"lvl": 2,
+"t": "Treatment Considerations"
+},
+{
+"ch": 64,
+"pg": 1159,
+"lvl": 1,
+"t": "Classification Of Psychiatric"
+},
+{
+"ch": 64,
+"pg": 1159,
+"lvl": 1,
+"t": "Disorders"
+},
+{
+"ch": 64,
+"pg": 1159,
+"lvl": 1,
+"t": "Mood Disorders"
+},
+{
+"ch": 64,
+"pg": 1159,
+"lvl": 2,
+"t": "Major Depression"
+},
+{
+"ch": 64,
+"pg": 1160,
+"lvl": 3,
+"t": "Pregnancy and Depression"
+},
+{
+"ch": 64,
+"pg": 1160,
+"lvl": 3,
+"t": "Postpartum Depression"
+},
+{
+"ch": 64,
+"pg": 1160,
+"lvl": 3,
+"t": "Depression Treatment"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 3,
+"t": "Suicide"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 2,
+"t": "Bipolar and Related Disorders"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 3,
+"t": "Bipolar Disorder in Pregnancy"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 3,
+"t": "Postpartum Psychosis"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 2,
+"t": "Anxiety Disorders"
+},
+{
+"ch": 64,
+"pg": 1163,
+"lvl": 3,
+"t": "Anxiety Disorders in Pregnancy"
+},
+{
+"ch": 64,
+"pg": 1164,
+"lvl": 3,
+"t": "Anxiety Disorder Treatment"
+},
+{
+"ch": 64,
+"pg": 1164,
+"lvl": 1,
+"t": "Schizophrenia Spectrum Disorders"
+},
+{
+"ch": 64,
+"pg": 1164,
+"lvl": 2,
+"t": "Schizophrenia in Pregnancy"
+},
+{
+"ch": 64,
+"pg": 1164,
+"lvl": 1,
+"t": "Eating Disorders"
+},
+{
+"ch": 64,
+"pg": 1164,
+"lvl": 2,
+"t": "Eating Disorders in Pregnancy"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 1,
+"t": "Substance Use Disorders"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 2,
+"t": "Opioid Use Disorder"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 3,
+"t": "Medication-Assisted Treatment"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 3,
+"t": "Medically Supervised Withdrawal"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 3,
+"t": "Neonatal Opioid Withdrawal Syndrome"
+},
+{
+"ch": 64,
+"pg": 1165,
+"lvl": 1,
+"t": "Posttraumatic Stress Disorder"
+},
+{
+"ch": 64,
+"pg": 1166,
+"lvl": 1,
+"t": "Personality Disorders"
+},
+{
+"ch": 65,
+"pg": 1169,
+"lvl": 3,
+"t": "Diagnosis and Treatment"
+},
+{
+"ch": 65,
+"pg": 1169,
+"lvl": 1,
+"t": "Pregnancy-Specific Dermatoses"
+},
+{
+"ch": 65,
+"pg": 1169,
+"lvl": 2,
+"t": "Pempbigoid Gestationis"
+},
+{
+"ch": 65,
+"pg": 1171,
+"lvl": 2,
+"t": "Pruritic Urticarial Papules"
+},
+{
+"ch": 65,
+"pg": 1171,
+"lvl": 2,
+"t": "and Plaques of Pregnancy"
+},
+{
+"ch": 65,
+"pg": 1171,
+"lvl": 2,
+"t": "OThER DERMATOLOGICAL CONDITIONS"
+},
+{
+"ch": 65,
+"pg": 1171,
+"lvl": 2,
+"t": "Acne Vulgaris"
+},
+{
+"ch": 65,
+"pg": 1172,
+"lvl": 2,
+"t": "Psoriasis and Pustular Psoriasis of Pregnancy"
+},
+{
+"ch": 65,
+"pg": 1172,
+"lvl": 2,
+"t": "Erytbema Nodosum"
+},
+{
+"ch": 65,
+"pg": 1172,
+"lvl": 2,
+"t": "Pyogenic Granuloma"
+},
+{
+"ch": 65,
+"pg": 1173,
+"lvl": 2,
+"t": "Miscellaneous Conditions"
+},
+{
+"ch": 65,
+"pg": 1173,
+"lvl": 1,
+"t": "Dermatological Treatment"
+},
+{
+"ch": 66,
+"pg": 1177,
+"lvl": 1,
+"t": "Cancer Therapy In Pregnancy"
+},
+{
+"ch": 66,
+"pg": 1177,
+"lvl": 2,
+"t": "Surgery"
+},
+{
+"ch": 66,
+"pg": 1178,
+"lvl": 2,
+"t": "Diagnostic Imaging"
+},
+{
+"ch": 66,
+"pg": 1178,
+"lvl": 2,
+"t": "Radiation Therapy"
+},
+{
+"ch": 66,
+"pg": 1178,
+"lvl": 2,
+"t": "Chemotherapy"
+},
+{
+"ch": 66,
+"pg": 1178,
+"lvl": 2,
+"t": "Molecular Therapy"
+},
+{
+"ch": 66,
+"pg": 1178,
+"lvl": 2,
+"t": "Targeted Therapy"
+},
+{
+"ch": 66,
+"pg": 1179,
+"lvl": 2,
+"t": "Fertility and Pregnancy after Cancer Therapy"
+},
+{
+"ch": 66,
+"pg": 1179,
+"lvl": 2,
+"t": "Placental Metastases"
+},
+{
+"ch": 66,
+"pg": 1179,
+"lvl": 2,
+"t": "Cervix"
+},
+{
+"ch": 66,
+"pg": 1179,
+"lvl": 3,
+"t": "Endocervical Polyp"
+},
+{
+"ch": 66,
+"pg": 1179,
+"lvl": 3,
+"t": "Cervical Neoplasia"
+},
+{
+"ch": 66,
+"pg": 1180,
+"lvl": 3,
+"t": "Invasive Cervical Cancer"
+},
+{
+"ch": 66,
+"pg": 1181,
+"lvl": 3,
+"t": "Pregnancy after Radical Trachelectomy"
+},
+{
+"ch": 66,
+"pg": 1182,
+"lvl": 2,
+"t": "Uterus"
+},
+{
+"ch": 66,
+"pg": 1182,
+"lvl": 3,
+"t": "Leiomyomas"
+},
+{
+"ch": 66,
+"pg": 1183,
+"lvl": 3,
+"t": "Endometrial Lesions"
+},
+{
+"ch": 66,
+"pg": 1184,
+"lvl": 2,
+"t": "Ovary"
+},
+{
+"ch": 66,
+"pg": 1185,
+"lvl": 3,
+"t": "Asymptomatic Adnexal Mass During Pregnancy"
+},
+{
+"ch": 66,
+"pg": 1185,
+"lvl": 3,
+"t": "Pregnancy-Related Ovarian Tumors"
+},
+{
+"ch": 66,
+"pg": 1186,
+"lvl": 3,
+"t": "Ovarian Cancer"
+},
+{
+"ch": 66,
+"pg": 1186,
+"lvl": 2,
+"t": "Adnexal Cysts"
+},
+{
+"ch": 66,
+"pg": 1187,
+"lvl": 2,
+"t": "Vulva and Vagina"
+},
+{
+"ch": 66,
+"pg": 1187,
+"lvl": 1,
+"t": "Breast Carcinoma"
+},
+{
+"ch": 66,
+"pg": 1188,
+"lvl": 2,
+"t": "Pregnancy Following Breast Cancer"
+},
+{
+"ch": 66,
+"pg": 1188,
+"lvl": 1,
+"t": "Brca1/2 Mutations"
+},
+{
+"ch": 66,
+"pg": 1189,
+"lvl": 1,
+"t": "Thyroid Cancer"
+},
+{
+"ch": 66,
+"pg": 1189,
+"lvl": 1,
+"t": "Lymphomas"
+},
+{
+"ch": 66,
+"pg": 1189,
+"lvl": 2,
+"t": "Hodgkin Disease"
+},
+{
+"ch": 66,
+"pg": 1190,
+"lvl": 2,
+"t": "Non-Hodgkin Lymphomas"
+},
+{
+"ch": 66,
+"pg": 1190,
+"lvl": 2,
+"t": "Leukemias"
+},
+{
+"ch": 66,
+"pg": 1191,
+"lvl": 1,
+"t": "Malignant Melanoma"
+},
+{
+"ch": 66,
+"pg": 1191,
+"lvl": 1,
+"t": "Gastrointestinal Tract Cancer"
+},
+{
+"ch": 67,
+"pg": 1197,
+"lvl": 2,
+"t": "Fetal and Newborn Immunology"
+},
+{
+"ch": 67,
+"pg": 1197,
+"lvl": 1,
+"t": "Maternal And Fetal Immunology"
+},
+{
+"ch": 67,
+"pg": 1197,
+"lvl": 2,
+"t": "Maternal Immunological Changes"
+},
+{
+"ch": 67,
+"pg": 1198,
+"lvl": 1,
+"t": "Viral Infections"
+},
+{
+"ch": 67,
+"pg": 1198,
+"lvl": 2,
+"t": "Cytomegalovirus"
+},
+{
+"ch": 67,
+"pg": 1198,
+"lvl": 3,
+"t": "Maternal Infection"
+},
+{
+"ch": 67,
+"pg": 1198,
+"lvl": 3,
+"t": "Congenital Infection"
+},
+{
+"ch": 67,
+"pg": 1200,
+"lvl": 3,
+"t": "Management and Prevention"
+},
+{
+"ch": 67,
+"pg": 1200,
+"lvl": 2,
+"t": "Varicella-Zoster Virus"
+},
+{
+"ch": 67,
+"pg": 1201,
+"lvl": 3,
+"t": "Fetal and Neonatal Infection"
+},
+{
+"ch": 67,
+"pg": 1201,
+"lvl": 2,
+"t": "Influenza Virus"
+},
+{
+"ch": 67,
+"pg": 1202,
+"lvl": 3,
+"t": "Vaccination"
+},
+{
+"ch": 67,
+"pg": 1202,
+"lvl": 2,
+"t": "Coronavirus"
+},
+{
+"ch": 67,
+"pg": 1202,
+"lvl": 2,
+"t": "SARS-CoV-2"
+},
+{
+"ch": 67,
+"pg": 1203,
+"lvl": 3,
+"t": "Fetal Infection"
+},
+{
+"ch": 67,
+"pg": 1204,
+"lvl": 2,
+"t": "Mumps Virus"
+},
+{
+"ch": 67,
+"pg": 1204,
+"lvl": 2,
+"t": "Measles Virus (Rubeola)"
+},
+{
+"ch": 67,
+"pg": 1205,
+"lvl": 2,
+"t": "Rubella Virus"
+},
+{
+"ch": 67,
+"pg": 1206,
+"lvl": 2,
+"t": "Parvovirus B19"
+},
+{
+"ch": 67,
+"pg": 1206,
+"lvl": 3,
+"t": "Diagnosis and Management"
+},
+{
+"ch": 67,
+"pg": 1207,
+"lvl": 2,
+"t": "Other Respiratory Viruses"
+},
+{
+"ch": 67,
+"pg": 1207,
+"lvl": 2,
+"t": "Other Enteroviruses"
+},
+{
+"ch": 67,
+"pg": 1208,
+"lvl": 2,
+"t": "Mosquito-borne Viruses"
+},
+{
+"ch": 67,
+"pg": 1208,
+"lvl": 3,
+"t": "West Nile Virus"
+},
+{
+"ch": 67,
+"pg": 1208,
+"lvl": 3,
+"t": "Zika Virus"
+},
+{
+"ch": 67,
+"pg": 1208,
+"lvl": 2,
+"t": "Ebola Virus"
+},
+{
+"ch": 67,
+"pg": 1209,
+"lvl": 1,
+"t": "Bacterial Infections"
+},
+{
+"ch": 67,
+"pg": 1209,
+"lvl": 2,
+"t": "Group A Streptococcus"
+},
+{
+"ch": 67,
+"pg": 1209,
+"lvl": 2,
+"t": "Group B Streptococcus"
+},
+{
+"ch": 67,
+"pg": 1209,
+"lvl": 3,
+"t": "Maternal and Perinatal Infection"
+},
+{
+"ch": 67,
+"pg": 1209,
+"lvl": 3,
+"t": "Prophylaxis for Perinatal Infections"
+},
+{
+"ch": 67,
+"pg": 1210,
+"lvl": 3,
+"t": "GBS Vaccine"
+},
+{
+"ch": 67,
+"pg": 1210,
+"lvl": 3,
+"t": "Intrapartum Antimicrobial Prophylaxis"
+},
+{
+"ch": 67,
+"pg": 1211,
+"lvl": 2,
+"t": "Aureus (MRSA)"
+},
+{
+"ch": 67,
+"pg": 1211,
+"lvl": 3,
+"t": "MRSA and Pregnancy"
+},
+{
+"ch": 67,
+"pg": 1211,
+"lvl": 2,
+"t": "Listeriosis"
+},
+{
+"ch": 67,
+"pg": 1211,
+"lvl": 3,
+"t": "Maternal and Fetal Infection"
+},
+{
+"ch": 67,
+"pg": 1211,
+"lvl": 2,
+"t": "Salmonellosis"
+},
+{
+"ch": 67,
+"pg": 1212,
+"lvl": 2,
+"t": "Shigellosis"
+},
+{
+"ch": 67,
+"pg": 1212,
+"lvl": 2,
+"t": "Lyme Disease"
+},
+{
+"ch": 67,
+"pg": 1212,
+"lvl": 2,
+"t": "Tuberculosis"
+},
+{
+"ch": 67,
+"pg": 1212,
+"lvl": 1,
+"t": "Protozoal Infections"
+},
+{
+"ch": 67,
+"pg": 1212,
+"lvl": 2,
+"t": "Toxoplasmosis"
+},
+{
+"ch": 67,
+"pg": 1213,
+"lvl": 3,
+"t": "Screening and Diagnosis"
+},
+{
+"ch": 67,
+"pg": 1213,
+"lvl": 2,
+"t": "Malaria"
+},
+{
+"ch": 67,
+"pg": 1214,
+"lvl": 3,
+"t": "Prevention and Chemoprophylaxis"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 2,
+"t": "Amebiasis"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 1,
+"t": "Mycotic Infections"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 1,
+"t": "Travel Precautions During Pregnancy"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 1,
+"t": "Bioterrorism"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 2,
+"t": "Smallpox"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 2,
+"t": "Anthrax"
+},
+{
+"ch": 67,
+"pg": 1215,
+"lvl": 2,
+"t": "Other Bioterrorism Agents"
+},
+{
+"ch": 68,
+"pg": 1221,
+"lvl": 1,
+"t": "Syphilis"
+},
+{
+"ch": 68,
+"pg": 1222,
+"lvl": 2,
+"t": "Clinical Manifestations"
+},
+{
+"ch": 68,
+"pg": 1222,
+"lvl": 3,
+"t": "Maternal Syphilis and Definitions"
+},
+{
+"ch": 68,
+"pg": 1222,
+"lvl": 2,
+"t": "Congenital Syphilis"
+},
+{
+"ch": 68,
+"pg": 1225,
+"lvl": 3,
+"t": "Penicillin Reactions"
+},
+{
+"ch": 68,
+"pg": 1226,
+"lvl": 1,
+"t": "Gonorrhea"
+},
+{
+"ch": 68,
+"pg": 1226,
+"lvl": 2,
+"t": "Infection Rates and Effects"
+},
+{
+"ch": 68,
+"pg": 1226,
+"lvl": 2,
+"t": "Screening and Treatment"
+},
+{
+"ch": 68,
+"pg": 1227,
+"lvl": 2,
+"t": "Disseminated Gonococcal Infections"
+},
+{
+"ch": 68,
+"pg": 1227,
+"lvl": 1,
+"t": "Chlamydial Infection"
+},
+{
+"ch": 68,
+"pg": 1227,
+"lvl": 2,
+"t": "Expedited Partner Therapy"
+},
+{
+"ch": 68,
+"pg": 1228,
+"lvl": 1,
+"t": "Herpes Simplex Virus"
+},
+{
+"ch": 68,
+"pg": 1228,
+"lvl": 2,
+"t": "Adult Disease"
+},
+{
+"ch": 68,
+"pg": 1229,
+"lvl": 2,
+"t": "Vertical Transmission"
+},
+{
+"ch": 68,
+"pg": 1230,
+"lvl": 2,
+"t": "Peripartum Shedding Prophylaxis"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 1,
+"t": "Human Papillomavirus"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 2,
+"t": "Maternal Infection and Prevention"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 2,
+"t": "Condyloma Acuminata Treatment"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 2,
+"t": "Neonatal Infection"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 1,
+"t": "Vaginitis"
+},
+{
+"ch": 68,
+"pg": 1231,
+"lvl": 2,
+"t": "Bacterial Vaginosis"
+},
+{
+"ch": 68,
+"pg": 1232,
+"lvl": 2,
+"t": "Trichomoniasis"
+},
+{
+"ch": 68,
+"pg": 1233,
+"lvl": 2,
+"t": "Candidiasis"
+},
+{
+"ch": 68,
+"pg": 1234,
+"lvl": 1,
+"t": "Human Immunodeficiency Virus"
+},
+{
+"ch": 68,
+"pg": 1235,
+"lvl": 2,
+"t": "Antepartum Care"
+},
+{
+"ch": 68,
+"pg": 1235,
+"lvl": 3,
+"t": "Antiretroviral Therapy"
+},
+{
+"ch": 68,
+"pg": 1237,
+"lvl": 2,
+"t": "Delivery Planning"
+},
+{
+"ch": 68,
+"pg": 1243,
+"lvl": 2,
+"t": "Appendix"
+},
+{
+"ch": 68,
+"pg": 1244,
+"lvl": 1,
+"t": "Appendix I"
+},
+{
+"ch": 68,
+"pg": 1248,
+"lvl": 1,
+"t": "Appendix Ii"
+},
+{
+"ch": 68,
+"pg": 1250,
+"lvl": 1,
+"t": "Appendix Iii"
+},
+{
+"ch": 68,
+"pg": 1257,
+"lvl": 1,
+"t": "References: Appendix I"
+},
+{
+"ch": 68,
+"pg": 1259,
+"lvl": 1,
+"t": "References: Appendix Ii"
+},
+{
+"ch": 68,
+"pg": 1259,
+"lvl": 1,
+"t": "References: Appendix Iii"
+}
+]

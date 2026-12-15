@@ -1,0 +1,199 @@
+# ch | Term | Definition (original wording)
+21 | Phases of parturition | Phase 1 quiescence, phase 2 activation (preparation for labour), phase 3 stimulation (labour), phase 4 involution (puerperium).
+21 | Uterine quiescence | Myometrial relaxation in pregnancy maintained by progesterone, relaxin, nitric oxide and other factors.
+21 | Progesterone withdrawal | A functional fall in progesterone action, through receptor changes, that removes the block to labour.
+21 | Cervical ripening | Softening and remodelling of the cervix by collagen breakdown and glycosaminoglycan changes before labour.
+21 | Gap junctions | Connections between myometrial cells (connexin-43) that allow coordinated contractions.
+21 | Oxytocin receptors | Increase sharply in the myometrium before labour, raising sensitivity to oxytocin.
+21 | Ferguson reflex | Stretching of the cervix and vagina increases oxytocin release.
+21 | Prostaglandins in labour | Products of decidua and membranes that ripen the cervix and stimulate contractions.
+21 | Contraction-associated proteins | Gap junction proteins, oxytocin and prostaglandin receptors that make the uterus ready to contract.
+21 | Retraction | Myometrial fibres in the upper segment shorten permanently with each contraction, thinning the lower segment.
+21 | Physiological retraction ring | The normal boundary between the thick upper segment and thin lower segment.
+21 | Pathological retraction ring (Bandl ring) | A raised abnormal ring seen in obstructed labour, warning of impending uterine rupture.
+21 | Fetal membranes signalling | The amnion and chorion produce prostaglandins and cytokines that help initiate labour.
+22 | Labour | Regular uterine contractions causing progressive cervical effacement and dilatation.
+22 | First stage of labour | From the onset of labour to full cervical dilatation; divided into latent and active phases.
+22 | Latent phase | Slow cervical change before about 6 cm (current definition), with variable duration.
+22 | Active phase | Faster cervical dilatation from about 6 cm until full dilatation.
+22 | Second stage of labour | From full dilatation to delivery of the baby.
+22 | Third stage of labour | From delivery of the baby to delivery of the placenta.
+22 | Fourth stage of labour | The first hour after delivery of the placenta when PPH is most likely.
+22 | Effacement | Shortening and thinning of the cervix during labour.
+22 | Station | Level of the presenting part relative to the ischial spines, in centimetres above or below.
+22 | Engagement | Descent of the biparietal diameter through the pelvic inlet.
+22 | Fetal lie | Relationship of the fetal long axis to the maternal long axis: longitudinal, transverse or oblique.
+22 | Presentation | The fetal part lying over the pelvic inlet: cephalic, breech or shoulder.
+22 | Position | Relationship of the denominator (e.g. occiput) to the maternal pelvis.
+22 | Attitude | The degree of flexion of the fetal head and limbs.
+22 | Leopold manoeuvres | Four steps of abdominal palpation to determine lie, presentation, position and engagement.
+22 | Cardinal movements of labour | Engagement, descent, flexion, internal rotation, extension, external rotation (restitution) and expulsion.
+22 | Asynclitism | Lateral tilting of the fetal head so the sagittal suture is not midway between symphysis and sacrum.
+22 | Moulding | Overlapping of skull bones as the head passes through the pelvis.
+22 | Caput succedaneum | Oedema of the fetal scalp over the presenting part, crossing suture lines.
+22 | Partograph | A graphic record of labour progress and maternal and fetal condition.
+22 | WHO Labour Care Guide | A newer labour record with evidence-based time limits and supportive care prompts.
+22 | Bishop score | A cervical score based on dilatation, effacement, station, consistency and position used to predict induction success.
+22 | Show | Blood-stained mucus passed at the start of labour as the cervix changes.
+22 | Active management of third stage | Uterotonic after birth, controlled cord traction and uterine assessment to reduce PPH.
+23 | Dystocia | Abnormally slow or difficult labour from problems with powers, passenger or passage.
+23 | Protraction disorder | Slower than normal dilatation or descent.
+23 | Arrest disorder | Cessation of cervical change or descent; active-phase arrest is no change for 4 hours with adequate contractions or 6 hours with inadequate contractions at 6 cm or more.
+23 | Cephalopelvic disproportion | Mismatch between fetal head size and the maternal pelvis preventing vaginal birth.
+23 | Hypotonic uterine dysfunction | Weak contractions that are coordinated but ineffective.
+23 | Hypertonic uterine dysfunction | Uncoordinated or excessive contractions with raised basal tone.
+23 | Montevideo units | Sum of contraction peak pressures above baseline in 10 minutes; 200 or more is considered adequate.
+23 | Precipitate labour | Very rapid labour and delivery, usually under 3 hours.
+23 | Occiput posterior position | The occiput lies towards the sacrum; associated with prolonged labour and backache.
+23 | Deep transverse arrest | The head is arrested with the sagittal suture transverse at the level of the spines.
+23 | Face presentation | Complete extension of the head with the chin (mentum) as denominator.
+23 | Brow presentation | Partial extension with the brow presenting; the largest diameter (mentovertical) makes vaginal birth unlikely at term.
+23 | Compound presentation | A limb presents alongside the presenting part.
+23 | Shoulder presentation | Transverse lie with the shoulder over the inlet; vaginal delivery is impossible at term.
+23 | Obstructed labour | Failure of descent despite strong contractions due to mechanical obstruction.
+23 | Chorioamnionitis (intra-amniotic infection) | Infection of the membranes and fluid causing maternal fever, fetal tachycardia and uterine tenderness.
+23 | Prolonged second stage | Second stage longer than about 3 hours in nulliparas and 2 hours in multiparas (plus an hour with epidural in some definitions).
+24 | Electronic fetal monitoring | Continuous recording of the fetal heart rate and uterine contractions.
+24 | Baseline fetal heart rate | Mean heart rate over 10 minutes excluding changes; normal 110–160 beats/min.
+24 | Baseline variability | Fluctuations in baseline; moderate (6–25 beats/min) indicates absence of acidaemia.
+24 | Early deceleration | A gradual fall that mirrors the contraction, caused by head compression; benign.
+24 | Variable deceleration | An abrupt fall in heart rate due to cord compression; variable in shape and timing.
+24 | Late deceleration | A gradual fall beginning after the peak of a contraction, indicating uteroplacental insufficiency.
+24 | Prolonged deceleration | A fall of 15 beats/min or more lasting 2–10 minutes.
+24 | Sinusoidal pattern | A smooth regular sine-wave pattern associated with severe fetal anaemia.
+24 | Three-tier FHR classification | Category I normal, Category II indeterminate, Category III abnormal (NICHD).
+24 | Fetal scalp stimulation | Stimulation that provokes an acceleration, suggesting a pH above 7.2.
+24 | Fetal scalp blood sampling | Measurement of fetal pH or lactate during labour.
+24 | Umbilical cord blood gas | Arterial cord pH and base deficit at birth used to assess fetal acidaemia.
+24 | Metabolic acidaemia | Umbilical artery pH below 7.0 and base deficit of 12 mmol/L or more.
+24 | Amnioinfusion | Infusion of saline into the amniotic cavity to relieve variable decelerations from cord compression.
+24 | Intrauterine resuscitation | Lateral position, stopping oxytocin, fluids, and treating hypotension to improve fetal oxygenation.
+24 | Tachysystole | More than five contractions in 10 minutes averaged over 30 minutes.
+24 | Meconium-stained liquor | Amniotic fluid coloured by meconium, which can lead to meconium aspiration syndrome.
+24 | Intermittent auscultation | Listening to the fetal heart at set intervals in low-risk labour.
+25 | Labour analgesia | Pain relief in labour using non-drug methods, systemic opioids or regional techniques.
+25 | Epidural analgesia | Local anaesthetic (± opioid) through a catheter in the epidural space; the most effective labour analgesia.
+25 | Combined spinal-epidural | Intrathecal injection for rapid onset with an epidural catheter for continued analgesia.
+25 | Spinal anaesthesia | Single intrathecal injection, used for caesarean delivery.
+25 | Pudendal block | Local anaesthetic around the pudendal nerve near the ischial spine for perineal analgesia.
+25 | Paracervical block | Local anaesthetic at the lateral fornices; rarely used due to fetal bradycardia.
+25 | Post-dural puncture headache | Positional headache after dural puncture, treated with fluids, analgesia or an epidural blood patch.
+25 | High spinal block | Excessive spread of local anaesthetic causing respiratory paralysis and hypotension.
+25 | Local anaesthetic systemic toxicity | Circumoral numbness, seizures and cardiac arrest from intravascular injection; treated with lipid emulsion.
+25 | Aspiration pneumonitis (Mendelson syndrome) | Lung injury from aspirated gastric acid during general anaesthesia.
+25 | Difficult airway in pregnancy | Airway oedema, weight gain and full stomach increase the risk of failed intubation.
+25 | Nitrous oxide analgesia | Inhaled 50% nitrous oxide in oxygen used for labour pain.
+25 | Remifentanil PCA | An ultra-short-acting opioid given by patient-controlled analgesia in labour.
+26 | Induction of labour | Artificial start of labour before its spontaneous onset.
+26 | Augmentation of labour | Stimulation of contractions in labour that has already begun but is slow.
+26 | Elective induction at 39 weeks | Induction without a medical indication, which (ARRIVE trial) does not increase caesarean rates.
+26 | Prostaglandin E2 (dinoprostone) | Vaginal gel or insert used for cervical ripening.
+26 | Foley catheter ripening | Mechanical cervical ripening by a balloon placed above the internal os.
+26 | Laminaria | Hygroscopic dilators that absorb water and dilate the cervix.
+26 | Amniotomy | Artificial rupture of membranes to induce or augment labour.
+26 | Oxytocin regimen | Low-dose or high-dose infusion schedules titrated to contractions.
+26 | Water intoxication | Hyponatraemia from the antidiuretic effect of high-dose oxytocin in dilute fluid.
+26 | Membrane sweeping | Separating membranes from the lower segment to release prostaglandins and promote labour.
+26 | Failed induction | Inability to reach the active phase after adequate ripening and oxytocin with ruptured membranes.
+27 | Spontaneous vaginal delivery | Birth without instruments, assisted by controlled delivery of the head and shoulders.
+27 | Ritgen manoeuvre | Pressure on the perineum and the fetal chin to control extension of the head.
+27 | Episiotomy | A surgical incision of the perineum to enlarge the outlet; mediolateral is preferred over median.
+27 | Perineal tears | First degree (skin), second (perineal muscles), third (anal sphincter) and fourth (anal mucosa).
+27 | Obstetric anal sphincter injury | Third- or fourth-degree tear involving the anal sphincter complex.
+27 | Third-degree tear subtypes | 3a (<50% external sphincter), 3b (>50% external sphincter), 3c (internal sphincter also torn).
+27 | Shoulder dystocia | Delivery requiring additional manoeuvres after gentle traction fails to deliver the shoulders.
+27 | McRoberts manoeuvre | Hyperflexion of the maternal thighs to straighten the sacrum and free the anterior shoulder.
+27 | Suprapubic pressure | Pressure behind the anterior shoulder to rotate and dislodge it.
+27 | Woods corkscrew manoeuvre | Rotation of the posterior shoulder 180 degrees to free the impacted anterior shoulder.
+27 | Rubin manoeuvre | Pressure on the back of the most accessible shoulder to adduct and rotate it.
+27 | Delivery of the posterior arm | Sweeping the posterior arm across the chest to reduce the shoulder diameter.
+27 | Zavanelli manoeuvre | Replacing the head into the pelvis followed by caesarean delivery.
+27 | Brachial plexus injury | Erb palsy (C5–C6) or Klumpke palsy (C8–T1) from stretching of the nerve roots.
+27 | Delayed cord clamping | Waiting at least 30–60 seconds before cord clamping to improve neonatal blood volume.
+27 | Placental separation signs | Lengthening of the cord, a gush of blood and a firm globular uterus that rises.
+27 | Manual removal of placenta | Removal of a retained placenta by hand inside the uterus under anaesthesia.
+27 | Retained placenta | Placenta not delivered within 30 minutes of birth with active management.
+28 | Breech presentation | The fetal buttocks or feet present; about 3–4% at term.
+28 | Frank breech | Hips flexed and knees extended.
+28 | Complete breech | Hips and knees both flexed.
+28 | Footling (incomplete) breech | One or both feet presenting below the buttocks.
+28 | Term Breech Trial | A 2000 trial showing lower perinatal morbidity with planned caesarean for breech at term.
+28 | External cephalic version | Turning the fetus to cephalic presentation through the abdomen, usually at 36–37 weeks.
+28 | Assisted breech delivery | Vaginal breech birth with spontaneous delivery to the umbilicus and assistance thereafter.
+28 | Mauriceau–Smellie–Veit manoeuvre | Delivery of the aftercoming head by flexion with fingers on the maxilla and occiput pressure.
+28 | Piper forceps | Forceps applied to the aftercoming head in breech delivery.
+28 | Løvset manoeuvre | Rotation of the trunk to deliver extended arms in breech delivery.
+28 | Pinard manoeuvre | Flexion of the knee to bring down a leg in frank breech.
+28 | Head entrapment | Entrapment of the aftercoming head by an incompletely dilated cervix; may need Dührssen incisions.
+29 | Operative vaginal delivery | Delivery using forceps or vacuum extractor.
+29 | Prerequisites for operative delivery | Full dilatation, ruptured membranes, engaged head, known position, adequate analgesia, empty bladder and consent.
+29 | Outlet forceps | Scalp visible at the introitus without separating the labia; rotation no more than 45 degrees.
+29 | Low forceps | Leading point at station +2 or below.
+29 | Mid forceps | Head engaged but above +2 station.
+29 | Rotational forceps | Kielland forceps used to rotate the head from transverse or posterior positions.
+29 | Vacuum extraction | Delivery using a suction cup on the fetal scalp; less maternal trauma but more cephalhaematoma.
+29 | Flexion point | The point on the sagittal suture 3 cm in front of the posterior fontanelle where the vacuum cup should be applied.
+29 | Subgaleal haemorrhage | Bleeding beneath the scalp aponeurosis; a serious complication of vacuum delivery.
+29 | Cephalhaematoma | Subperiosteal bleeding limited by suture lines.
+29 | Failed instrumental delivery | Inability to deliver after reasonable attempts, requiring caesarean.
+30 | Caesarean delivery | Birth of the fetus through incisions in the abdominal wall and uterus.
+30 | Pfannenstiel incision | A transverse lower abdominal skin incision.
+30 | Joel-Cohen incision | A straight transverse incision higher than Pfannenstiel, with blunt dissection.
+30 | Low transverse uterine incision | An incision in the lower uterine segment; lowest risk of later rupture.
+30 | Classical caesarean | A vertical incision in the upper uterine segment, with a higher rupture risk in later pregnancy.
+30 | Robson ten-group classification | A system for auditing caesarean rates by obstetric characteristics.
+30 | Peripartum hysterectomy | Hysterectomy at or after delivery, usually for haemorrhage or placenta accreta spectrum.
+30 | Caesarean on maternal request | Caesarean without a medical indication at the woman's request.
+30 | Perimortem caesarean | Delivery within 4–5 minutes of maternal cardiac arrest to aid resuscitation.
+30 | Surgical site infection | Infection of the wound or uterus after caesarean; reduced by prophylactic antibiotics.
+30 | Uterine niche (isthmocele) | A defect at the caesarean scar seen on ultrasound, associated with bleeding and scar pregnancy.
+31 | Trial of labour after caesarean | An attempt at vaginal birth after a previous caesarean.
+31 | VBAC | Vaginal birth after caesarean; success about 60–80% in suitable women.
+31 | Uterine rupture | Full-thickness separation of the uterine wall with fetal or maternal compromise.
+31 | Uterine dehiscence | Separation of the scar with intact serosa, often found incidentally.
+31 | VBAC calculator | A tool estimating the chance of successful vaginal birth after caesarean.
+31 | Signs of scar rupture | Fetal heart abnormalities, loss of station, pain, bleeding and maternal shock.
+31 | Repeat caesarean morbidity | Rising risk of accreta, adhesions and bladder injury with each caesarean.
+32 | Apgar score | Score of heart rate, breathing, tone, reflex irritability and colour at 1 and 5 minutes.
+32 | Neonatal resuscitation | Warmth, airway, breathing, ventilation, compressions and drugs as needed at birth.
+32 | Positive-pressure ventilation | Bag-mask ventilation for apnoea or a heart rate below 100 beats/min.
+32 | Golden minute | The first minute after birth within which ventilation should begin if needed.
+32 | Chest compressions in newborn | Given if the heart rate stays below 60 beats/min after effective ventilation, in a 3:1 ratio.
+32 | Vitamin K prophylaxis | A single dose at birth to prevent haemorrhagic disease of the newborn.
+32 | Eye prophylaxis | Antibiotic ointment to prevent gonococcal ophthalmia neonatorum.
+32 | Newborn screening | Blood tests for treatable disorders such as hypothyroidism and phenylketonuria.
+32 | Skin-to-skin contact | Placing the baby on the mother's chest to keep warm and encourage breastfeeding.
+32 | Umbilical cord care | Keeping the stump clean and dry; chlorhexidine is used in high-risk settings.
+32 | Neonatal hypothermia | Body temperature below 36.5 °C; prevented by drying and warmth.
+33 | Respiratory distress in the term newborn | Breathing difficulty from transient tachypnoea, meconium aspiration, pneumonia or other causes.
+33 | Transient tachypnoea of the newborn | Retained lung fluid causing tachypnoea, more common after caesarean without labour.
+33 | Meconium aspiration syndrome | Respiratory distress from meconium inhaled in utero or at birth.
+33 | Neonatal encephalopathy | Disturbed neurological function in a term infant; hypoxic–ischaemic injury is one cause.
+33 | Hypoxic–ischaemic encephalopathy | Brain injury from intrapartum hypoxia and ischaemia, staged by Sarnat.
+33 | Therapeutic hypothermia | Cooling to 33.5 °C for 72 hours, begun within 6 hours, for moderate–severe HIE.
+33 | Cerebral palsy | A non-progressive motor disorder from early brain injury; intrapartum events explain only a minority.
+33 | Neonatal jaundice | Yellow skin from raised bilirubin, physiological or pathological.
+33 | Kernicterus | Bilirubin deposition in the basal ganglia causing permanent neurological damage.
+33 | Neonatal hypoglycaemia | Low blood glucose in the newborn, common in infants of diabetic mothers and growth-restricted babies.
+33 | Cephalhaematoma and skull fracture | Birth injuries of the head, often after instrumental delivery.
+33 | Erb palsy | Upper brachial plexus injury causing the "waiter's tip" posture.
+33 | Clavicle fracture | The commonest birth fracture, usually after shoulder dystocia.
+33 | Neonatal polycythaemia | Haematocrit above 65%, seen with FGR, diabetes and delayed cord clamping.
+34 | Respiratory distress syndrome | Lung disease of preterm infants from surfactant deficiency.
+34 | Surfactant therapy | Instillation of surfactant into the airway of preterm infants with RDS.
+34 | Bronchopulmonary dysplasia | Chronic lung disease of preterm infants needing oxygen at 36 weeks postmenstrual age.
+34 | Intraventricular haemorrhage | Bleeding from the germinal matrix of the preterm brain, graded I–IV.
+34 | Periventricular leukomalacia | Ischaemic injury to white matter near the ventricles causing cerebral palsy.
+34 | Necrotising enterocolitis | Intestinal inflammation and necrosis in preterm infants.
+34 | Retinopathy of prematurity | Abnormal retinal vessel growth in preterm infants, related to oxygen exposure.
+34 | Patent ductus arteriosus | Failure of the ductus to close after birth, common in preterm infants.
+34 | Viability threshold | The gestation (about 22–24 weeks) at which survival outside the uterus becomes possible.
+34 | Kangaroo mother care | Continuous skin-to-skin care of low-birthweight infants, improving survival.
+35 | Stillbirth | Fetal death at or after 20 weeks (US) or 28 weeks (WHO international comparison).
+35 | Fetal autopsy | Post-mortem examination of the stillborn infant, the single most useful test for cause.
+35 | Placental examination after stillbirth | Pathological review of placenta, cord and membranes to identify cause.
+35 | Maceration | Skin and tissue changes after fetal death in utero that help estimate time of death.
+35 | Retained dead fetus and coagulopathy | DIC may develop when a dead fetus is retained for more than about 4 weeks.
+35 | Recurrence of stillbirth | Higher risk in the next pregnancy, depending on cause.
+35 | Spalding sign | Overlapping skull bones on X-ray after fetal death.
+35 | Stillbirth classification systems | Systems such as ReCoDe and INCODE used to assign causes of stillbirth.

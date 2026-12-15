@@ -1,0 +1,478 @@
+[
+ {
+  "n": 1,
+  "title": "Overview of Obstetrics",
+  "section": "Section 1: Overview",
+  "p1": 2,
+  "p2": 11
+ },
+ {
+  "n": 2,
+  "title": "Maternal Anatomy",
+  "section": "Section 2: Maternal Anatomy and Physiology",
+  "p1": 12,
+  "p2": 30
+ },
+ {
+  "n": 3,
+  "title": "Congenital Genitourinary Abnormalities",
+  "section": "Section 2: Maternal Anatomy and Physiology",
+  "p1": 31,
+  "p2": 50
+ },
+ {
+  "n": 4,
+  "title": "Maternal Physiology",
+  "section": "Section 2: Maternal Anatomy and Physiology",
+  "p1": 51,
+  "p2": 81
+ },
+ {
+  "n": 5,
+  "title": "Implantation and Placental Development",
+  "section": "Section 3: Placentation, Embryogenesis, and Fetal Development",
+  "p1": 82,
+  "p2": 106
+ },
+ {
+  "n": 6,
+  "title": "Placental Abnormalities",
+  "section": "Section 3: Placentation, Embryogenesis, and Fetal Development",
+  "p1": 107,
+  "p2": 120
+ },
+ {
+  "n": 7,
+  "title": "Embryogenesis and Fetal Development",
+  "section": "Section 3: Placentation, Embryogenesis, and Fetal Development",
+  "p1": 121,
+  "p2": 143
+ },
+ {
+  "n": 8,
+  "title": "Teratology, Teratogens, and Fetotoxic Agents",
+  "section": "Section 4: Preconceptional and Prenatal Care",
+  "p1": 144,
+  "p2": 163
+ },
+ {
+  "n": 9,
+  "title": "Preconceptional Counseling",
+  "section": "Section 4: Preconceptional and Prenatal Care",
+  "p1": 164,
+  "p2": 174
+ },
+ {
+  "n": 10,
+  "title": "Prenatal Care",
+  "section": "Section 4: Preconceptional and Prenatal Care",
+  "p1": 175,
+  "p2": 197
+ },
+ {
+  "n": 11,
+  "title": "First- and Second-Trimester Pregnancy Loss",
+  "section": "Section 5: First- and Second-Trimester Pregnancy Loss",
+  "p1": 198,
+  "p2": 219
+ },
+ {
+  "n": 12,
+  "title": "Ectopic Pregnancy",
+  "section": "Section 5: First- and Second-Trimester Pregnancy Loss",
+  "p1": 220,
+  "p2": 234
+ },
+ {
+  "n": 13,
+  "title": "Gestational Trophoblastic Disease",
+  "section": "Section 5: First- and Second-Trimester Pregnancy Loss",
+  "p1": 235,
+  "p2": 245
+ },
+ {
+  "n": 14,
+  "title": "Obstetrical Imaging",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 246,
+  "p2": 271
+ },
+ {
+  "n": 15,
+  "title": "Normal and Abnormal Fetal Anatomy",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 272,
+  "p2": 307
+ },
+ {
+  "n": 16,
+  "title": "Genetics",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 308,
+  "p2": 331
+ },
+ {
+  "n": 17,
+  "title": "Prenatal Diagnosis",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 332,
+  "p2": 351
+ },
+ {
+  "n": 18,
+  "title": "Fetal Disorders",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 352,
+  "p2": 366
+ },
+ {
+  "n": 19,
+  "title": "Fetal Therapy",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 367,
+  "p2": 382
+ },
+ {
+  "n": 20,
+  "title": "Antepartum Fetal Assessment",
+  "section": "Section 6: The Fetal Patient",
+  "p1": 383,
+  "p2": 397
+ },
+ {
+  "n": 21,
+  "title": "Physiology of Labor",
+  "section": "Section 7: Labor",
+  "p1": 398,
+  "p2": 416
+ },
+ {
+  "n": 22,
+  "title": "Normal Labor",
+  "section": "Section 7: Labor",
+  "p1": 417,
+  "p2": 432
+ },
+ {
+  "n": 23,
+  "title": "Abnormal Labor",
+  "section": "Section 7: Labor",
+  "p1": 433,
+  "p2": 445
+ },
+ {
+  "n": 24,
+  "title": "Intrapartum Assessment",
+  "section": "Section 7: Labor",
+  "p1": 446,
+  "p2": 466
+ },
+ {
+  "n": 25,
+  "title": "Obstetrical Analgesia and Anesthesia",
+  "section": "Section 7: Labor",
+  "p1": 467,
+  "p2": 485
+ },
+ {
+  "n": 26,
+  "title": "Induction and Augmentation of Labor",
+  "section": "Section 7: Labor",
+  "p1": 486,
+  "p2": 497
+ },
+ {
+  "n": 27,
+  "title": "Vaginal Delivery",
+  "section": "Section 8: Delivery",
+  "p1": 498,
+  "p2": 517
+ },
+ {
+  "n": 28,
+  "title": "Singleton Breech Delivery",
+  "section": "Section 8: Delivery",
+  "p1": 518,
+  "p2": 532
+ },
+ {
+  "n": 29,
+  "title": "Operative Vaginal Delivery",
+  "section": "Section 8: Delivery",
+  "p1": 533,
+  "p2": 546
+ },
+ {
+  "n": 30,
+  "title": "Cesarean Delivery and Peripartum Hysterectomy",
+  "section": "Section 8: Delivery",
+  "p1": 547,
+  "p2": 570
+ },
+ {
+  "n": 31,
+  "title": "Prior Cesarean Delivery",
+  "section": "Section 8: Delivery",
+  "p1": 571,
+  "p2": 585
+ },
+ {
+  "n": 32,
+  "title": "The Newborn",
+  "section": "Section 9: The Newborn",
+  "p1": 586,
+  "p2": 598
+ },
+ {
+  "n": 33,
+  "title": "Complications of the Term Newborn",
+  "section": "Section 9: The Newborn",
+  "p1": 599,
+  "p2": 614
+ },
+ {
+  "n": 34,
+  "title": "The Preterm Newborn",
+  "section": "Section 9: The Newborn",
+  "p1": 615,
+  "p2": 623
+ },
+ {
+  "n": 35,
+  "title": "Stillbirth",
+  "section": "Section 9: The Newborn",
+  "p1": 624,
+  "p2": 633
+ },
+ {
+  "n": 36,
+  "title": "The Puerperium",
+  "section": "Section 10: The Puerperium",
+  "p1": 634,
+  "p2": 648
+ },
+ {
+  "n": 37,
+  "title": "Puerperal Infection",
+  "section": "Section 10: The Puerperium",
+  "p1": 649,
+  "p2": 663
+ },
+ {
+  "n": 38,
+  "title": "Contraception",
+  "section": "Section 10: The Puerperium",
+  "p1": 664,
+  "p2": 680
+ },
+ {
+  "n": 39,
+  "title": "Sterilization",
+  "section": "Section 10: The Puerperium",
+  "p1": 681,
+  "p2": 687
+ },
+ {
+  "n": 40,
+  "title": "Preeclampsia Syndrome",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 688,
+  "p2": 710
+ },
+ {
+  "n": 41,
+  "title": "Clinical Management of the Preeclampsia Syndrome",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 711,
+  "p2": 730
+ },
+ {
+  "n": 42,
+  "title": "Causes of Obstetrical Hemorrhage",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 731,
+  "p2": 748
+ },
+ {
+  "n": 43,
+  "title": "Hemorrhagic Placental Disorders",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 749,
+  "p2": 769
+ },
+ {
+  "n": 44,
+  "title": "Management of Obstetrical Hemorrhage",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 770,
+  "p2": 782
+ },
+ {
+  "n": 45,
+  "title": "Preterm Birth",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 783,
+  "p2": 814
+ },
+ {
+  "n": 46,
+  "title": "Postterm Pregnancy",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 815,
+  "p2": 822
+ },
+ {
+  "n": 47,
+  "title": "Fetal-Growth Disorders",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 823,
+  "p2": 837
+ },
+ {
+  "n": 48,
+  "title": "Multifetal Pregnancy",
+  "section": "Section 11: Obstetrical Complications",
+  "p1": 838,
+  "p2": 865
+ },
+ {
+  "n": 49,
+  "title": "General Considerations and Maternal Evaluation",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 866,
+  "p2": 880
+ },
+ {
+  "n": 50,
+  "title": "Critical Care and Trauma",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 881,
+  "p2": 901
+ },
+ {
+  "n": 51,
+  "title": "Obesity",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 902,
+  "p2": 914
+ },
+ {
+  "n": 52,
+  "title": "Cardiovascular Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 915,
+  "p2": 943
+ },
+ {
+  "n": 53,
+  "title": "Chronic Hypertension",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 944,
+  "p2": 955
+ },
+ {
+  "n": 54,
+  "title": "Pulmonary Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 956,
+  "p2": 974
+ },
+ {
+  "n": 55,
+  "title": "Thromboembolic Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 975,
+  "p2": 993
+ },
+ {
+  "n": 56,
+  "title": "Renal and Urinary Tract Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 994,
+  "p2": 1011
+ },
+ {
+  "n": 57,
+  "title": "Gastrointestinal Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1012,
+  "p2": 1029
+ },
+ {
+  "n": 58,
+  "title": "Hepatic, Biliary, and Pancreatic Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1030,
+  "p2": 1047
+ },
+ {
+  "n": 59,
+  "title": "Hematological Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1048,
+  "p2": 1067
+ },
+ {
+  "n": 60,
+  "title": "Diabetes Mellitus",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1068,
+  "p2": 1088
+ },
+ {
+  "n": 61,
+  "title": "Endocrine Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1089,
+  "p2": 1108
+ },
+ {
+  "n": 62,
+  "title": "Connective Tissue Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1109,
+  "p2": 1125
+ },
+ {
+  "n": 63,
+  "title": "Neurological Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1126,
+  "p2": 1141
+ },
+ {
+  "n": 64,
+  "title": "Psychiatric Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1142,
+  "p2": 1153
+ },
+ {
+  "n": 65,
+  "title": "Dermatological Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1154,
+  "p2": 1161
+ },
+ {
+  "n": 66,
+  "title": "Neoplastic Disorders",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1162,
+  "p2": 1181
+ },
+ {
+  "n": 67,
+  "title": "Infectious Diseases",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1182,
+  "p2": 1205
+ },
+ {
+  "n": 68,
+  "title": "Sexually Transmitted Infections",
+  "section": "Section 12: Medical and Surgical Complications",
+  "p1": 1206,
+  "p2": 1244
+ }
+]

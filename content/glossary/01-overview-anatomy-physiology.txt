@@ -1,0 +1,190 @@
+# ch | Term | Definition (original wording; for study, not a substitute for the text)
+1 | Maternal death | Death while pregnant or within 42 days of the end of pregnancy from any cause related to or aggravated by the pregnancy or its care, excluding accidental or incidental causes.
+1 | Late maternal death | A maternal death from pregnancy-related causes occurring more than 42 days but less than one year after the end of pregnancy.
+1 | Direct maternal death | A death from obstetric complications of pregnancy, labour or the puerperium, or from interventions, omissions or incorrect treatment of these.
+1 | Indirect maternal death | A death from a pre-existing disease or one arising during pregnancy, not from direct obstetric causes, but aggravated by the physiological effects of pregnancy (e.g. heart disease, anaemia).
+1 | Pregnancy-related death | Any death during pregnancy or within one year of its end from a cause related to or aggravated by the pregnancy (US CDC surveillance term).
+1 | Maternal mortality ratio | Maternal deaths per 100,000 live births in the same period; the standard international comparison measure.
+1 | Maternal mortality rate | Maternal deaths per 100,000 women of reproductive age (15–49 years); reflects both obstetric risk and fertility.
+1 | Severe maternal morbidity | Unexpected outcomes of labour and delivery causing significant short- or long-term consequences to a woman's health, such as eclampsia, transfusion of four or more units, hysterectomy or ICU admission.
+1 | Maternal near miss | A woman who nearly died but survived a life-threatening complication in pregnancy, childbirth or within 42 days of termination of pregnancy (WHO criteria based on organ dysfunction).
+1 | Perinatal mortality rate | Stillbirths plus early neonatal deaths per 1000 total births; definitions of the lower gestational limit differ between countries.
+1 | Neonatal mortality rate | Deaths of live-born infants in the first 28 days per 1000 live births; early neonatal deaths occur in the first 7 days.
+1 | Infant mortality rate | Deaths in the first year of life per 1000 live births.
+1 | Birth rate | Live births per 1000 population in a year.
+1 | Fertility rate | Live births per 1000 women aged 15–44 (or 15–49) years.
+1 | Live birth | Complete expulsion of a product of conception that, after separation, breathes or shows any other sign of life such as heartbeat, cord pulsation or definite voluntary muscle movement.
+1 | Stillbirth (fetal death) | Absence of signs of life at or after birth; thresholds vary (US ≥20 weeks; WHO international comparison ≥28 weeks or ≥1000 g).
+1 | Low birthweight | Birthweight below 2500 g; very low below 1500 g; extremely low below 1000 g.
+1 | Term pregnancy categories | Early term 37 0/7–38 6/7 weeks; full term 39 0/7–40 6/7; late term 41 0/7–41 6/7; postterm 42 0/7 weeks onwards.
+1 | Preterm infant | An infant born before 37 completed weeks of gestation.
+1 | Levels of maternal care | A tiered system (birth centres to level IV regional perinatal centres) matching facility capability to maternal risk.
+2 | Mons pubis | The fat pad over the pubic symphysis covered by hair-bearing skin after puberty.
+2 | Labia majora | Two rounded folds of fatty tissue forming the lateral boundaries of the vulva; homologous to the male scrotum.
+2 | Bartholin glands | Paired major vestibular glands at about the 4 and 8 o'clock positions of the vaginal opening, whose ducts can block to form cysts or abscesses.
+2 | Vestibule | The area between the labia minora containing the urethral and vaginal openings and the openings of the Bartholin and Skene glands.
+2 | Perineal body | A fibromuscular mass between the vagina and anus where the bulbospongiosus, superficial transverse perineal and external anal sphincter muscles converge; key to pelvic floor support and torn at delivery.
+2 | Pelvic diaphragm | The levator ani (pubococcygeus, puborectalis, iliococcygeus) and coccygeus muscles with their fasciae, forming the muscular floor of the pelvis.
+2 | Levator ani | The main pelvic floor muscle group; supports pelvic organs and can be avulsed from the pubic bone during vaginal birth.
+2 | Pudendal nerve | Arises from S2–S4, passes around the ischial spine through Alcock's canal and supplies the perineum; the target of a pudendal block.
+2 | Uterine artery | A branch of the internal iliac artery that reaches the uterus at the level of the internal os and crosses over the ureter ("water under the bridge").
+2 | Arcuate and spiral arteries | Branches of the uterine artery within the myometrium (arcuate, radial) and endometrium (spiral); spiral arteries are remodelled by trophoblast in pregnancy.
+2 | Broad ligament | A double fold of peritoneum from the lateral uterus to the pelvic sidewall, containing the tubes, round and ovarian ligaments and vessels.
+2 | Cardinal ligament | Mackenrodt's ligament: dense connective tissue from the cervix and upper vagina to the pelvic sidewall that supports the uterus.
+2 | Uterosacral ligament | Connective tissue band from the posterior cervix to the sacrum that supports the uterus and vaginal apex.
+2 | Round ligament | A fibromuscular band from the uterine cornu through the inguinal canal to the labium majus; stretching causes groin pain in pregnancy.
+2 | Isthmus | The narrow part of the uterus between body and cervix that forms the lower uterine segment in late pregnancy.
+2 | Lower uterine segment | The thinned, passive part of the uterus formed from the isthmus in late pregnancy and labour; the usual site for caesarean incision.
+2 | Diagonal conjugate | Distance from the lower border of the symphysis to the sacral promontory measured clinically; about 1.5–2 cm longer than the obstetric conjugate.
+2 | Obstetric conjugate | Shortest anteroposterior diameter of the pelvic inlet, from the promontory to the nearest point on the back of the symphysis; normally 10 cm or more.
+2 | Interspinous diameter | Distance between the ischial spines, about 10 cm; the smallest pelvic diameter.
+2 | Pelvic types (Caldwell–Moloy) | Gynaecoid, android, anthropoid and platypelloid pelvic shapes, classified by the posterior and anterior segments of the inlet.
+2 | Ureter in the pelvis | Runs beneath the uterine artery about 2 cm lateral to the cervix; at risk during hysterectomy and caesarean.
+3 | Müllerian ducts | Paired paramesonephric ducts that fuse to form the uterus, cervix and upper vagina and remain separate as the fallopian tubes.
+3 | Wolffian ducts | Mesonephric ducts that regress in the female; remnants include Gartner duct cysts.
+3 | Septate uterus | The commonest uterine anomaly, from failed resorption of the midline septum; linked with miscarriage and treatable by hysteroscopic resection.
+3 | Bicornuate uterus | Partial failure of Müllerian duct fusion giving two uterine horns with a single cervix; associated with malpresentation and preterm birth.
+3 | Didelphic uterus | Complete failure of fusion giving two uteri and two cervices, often with a longitudinal vaginal septum.
+3 | Unicornuate uterus | One Müllerian duct develops; often with a rudimentary horn in which pregnancy can rupture; associated renal anomalies.
+3 | Arcuate uterus | A mild indentation of the fundal cavity, usually of no clinical importance.
+3 | Mayer–Rokitansky–Küster–Hauser syndrome | Müllerian agenesis with absent uterus and upper vagina, normal ovaries and 46,XX karyotype.
+3 | Diethylstilbestrol exposure | In-utero DES exposure caused T-shaped uterus, cervical anomalies and clear-cell adenocarcinoma of the vagina.
+3 | Disorders of sex development | Conditions in which chromosomal, gonadal or anatomical sex is atypical, e.g. congenital adrenal hyperplasia, androgen insensitivity.
+3 | Congenital adrenal hyperplasia | Most often 21-hydroxylase deficiency; causes virilisation of the female fetus due to excess adrenal androgens.
+3 | Transverse vaginal septum | Failure of canalisation where the Müllerian ducts meet the urogenital sinus; can obstruct menstrual flow.
+3 | Imperforate hymen | Failure of the hymen to perforate, causing haematocolpos at menarche.
+3 | Uterine incarceration | A retroverted gravid uterus trapped in the pelvis beyond the first trimester, causing urinary retention.
+3 | Uterine torsion | Rotation of the gravid uterus by more than 45 degrees, usually with fibroids or anomalies.
+4 | Physiological anaemia of pregnancy | Fall in haemoglobin concentration because plasma volume expands more than red-cell mass.
+4 | Plasma volume expansion | An increase of about 40–50% by the third trimester, starting in the first trimester.
+4 | Cardiac output in pregnancy | Rises 30–50% by mid-pregnancy from higher stroke volume and heart rate.
+4 | Systemic vascular resistance | Falls in pregnancy due to vasodilators such as nitric oxide, progesterone and relaxin.
+4 | Supine hypotension syndrome | Fall in blood pressure in the supine position because the uterus compresses the inferior vena cava.
+4 | Respiratory alkalosis of pregnancy | Progesterone-driven increase in tidal volume lowers PaCO2 to about 30 mmHg with renal bicarbonate compensation.
+4 | Tidal volume and minute ventilation | Both rise about 30–40% in pregnancy while respiratory rate is unchanged.
+4 | Functional residual capacity | Falls about 20% in late pregnancy as the diaphragm rises, reducing oxygen reserve during apnoea.
+4 | Glomerular filtration rate | Increases about 50% by early pregnancy, lowering serum creatinine and urea.
+4 | Physiological hydronephrosis | Dilatation of renal pelvis and ureters, more marked on the right, from progesterone and mechanical compression.
+4 | Glycosuria of pregnancy | Glucose in urine due to increased filtered load exceeding tubular reabsorption; not diagnostic of diabetes.
+4 | Insulin resistance of pregnancy | Progressive reduction in insulin sensitivity from placental hormones, sparing glucose for the fetus.
+4 | Accelerated starvation | Rapid switch to fat metabolism and ketosis during fasting in pregnancy.
+4 | Hypercoagulable state | Rise in clotting factors and fibrinogen with lower protein S and reduced fibrinolysis; protects against haemorrhage at delivery but increases thrombosis risk.
+4 | Leukocytosis of pregnancy | White cell count normally rises to 5000–15,000/µL and higher in labour.
+4 | Gestational thrombocytopenia | A mild fall in platelets (usually above 70,000/µL) in late pregnancy without risk to mother or fetus.
+4 | Thyroxine-binding globulin | Rises with estrogen, raising total T4 and T3 while free hormone levels are maintained.
+4 | Relaxin | A peptide hormone from the corpus luteum and placenta that contributes to vasodilatation and connective tissue remodelling.
+4 | Linea nigra | Pigmented midline line of the abdominal skin in pregnancy.
+4 | Chloasma (melasma) | Brownish facial pigmentation in pregnancy caused by melanocyte stimulation.
+4 | Striae gravidarum | Reddish stretch marks of the abdominal and breast skin that later become silvery.
+4 | Hegar sign | Softening of the uterine isthmus felt bimanually in early pregnancy.
+4 | Chadwick sign | Bluish discoloration of the vagina and cervix from increased vascularity in early pregnancy.
+4 | Pica | Craving for non-food substances such as clay or ice; may be associated with iron deficiency.
+4 | Ptyalism | Excessive salivation in pregnancy.
+4 | Pregnancy weight gain | Recommended total gain depends on pre-pregnancy BMI (e.g. 11.5–16 kg for normal BMI; less for overweight and obese women).
+5 | Decidua | The modified endometrium of pregnancy: decidua basalis (under the implantation site), capsularis (over the sac) and parietalis (lining the rest of the cavity).
+5 | Decidualisation | Progesterone-driven transformation of endometrial stromal cells into secretory decidual cells.
+5 | Window of implantation | The limited period (about days 20–24 of a 28-day cycle) when the endometrium is receptive to the blastocyst.
+5 | Blastocyst | The early embryo with an inner cell mass and outer trophectoderm, which implants about 6–7 days after fertilisation.
+5 | Trophoblast | Cells forming the outer layer of the blastocyst that become the placenta; they differentiate into cytotrophoblast, syncytiotrophoblast and extravillous trophoblast.
+5 | Syncytiotrophoblast | The multinucleated outer layer of the chorionic villi; the main site of hormone synthesis and maternal–fetal exchange.
+5 | Cytotrophoblast | The mononuclear stem-cell layer of trophoblast beneath the syncytium.
+5 | Extravillous trophoblast | Trophoblast that invades the decidua and spiral arteries, anchoring the placenta.
+5 | Spiral artery remodelling | Replacement of the muscular wall of spiral arteries by trophoblast, creating dilated, low-resistance vessels; failure underlies preeclampsia and FGR.
+5 | Chorionic villi | Finger-like projections of the chorion bathed in maternal blood in the intervillous space.
+5 | Intervillous space | The space within the placenta filled with maternal blood that bathes the villi.
+5 | Chorion frondosum and laeve | The villous chorion at the implantation site that forms the placenta, and the smooth chorion over the rest of the sac.
+5 | Amnion | The inner fetal membrane, avascular and strong, lining the amniotic cavity.
+5 | Cotyledons | Lobes of the maternal surface of the placenta separated by septa.
+5 | Human chorionic gonadotropin | A placental glycoprotein that maintains the corpus luteum, detected from about 8 days after ovulation and peaking at 8–10 weeks.
+5 | Human placental lactogen | A placental hormone that causes maternal lipolysis and insulin resistance to supply nutrients to the fetus.
+5 | Fetoplacental unit | Cooperation between fetus (adrenal, liver) and placenta to synthesise estrogens, especially estriol, from fetal DHEA-S.
+5 | Placental sulfatase deficiency | X-linked deficiency causing very low estrogen in pregnancy and ichthyosis in affected male infants.
+5 | Corpus luteum | The progesterone-producing structure formed from the ruptured follicle, maintained by hCG until the placenta takes over at 7–9 weeks.
+5 | Luteal-placental shift | The transfer of progesterone production from the corpus luteum to the placenta at about 7–9 weeks.
+5 | Two-cell two-gonadotropin theory | LH stimulates theca cells to make androgens, and FSH stimulates granulosa cells to aromatise them to estrogens.
+5 | LH surge | Mid-cycle surge of luteinising hormone, triggered by sustained high estradiol, that causes ovulation about 34–36 hours later.
+5 | Fertilisation | Union of oocyte and sperm, usually in the ampulla of the fallopian tube, within about 24 hours of ovulation.
+5 | Zona reaction | Changes in the zona pellucida after sperm entry that prevent polyspermy.
+5 | Umbilical cord | Normally two arteries and one vein in Wharton's jelly, about 50–60 cm long at term.
+5 | Allantois | An outpouching of the yolk sac whose vessels form the umbilical vessels.
+5 | Placental clock | The concept that rising placental CRH helps set the timing of labour.
+5 | Maternal–fetal immune tolerance | Mechanisms (HLA-G on trophoblast, decidual NK cells, regulatory T cells) that prevent rejection of the semi-allogeneic fetus.
+6 | Placenta succenturiata | An accessory lobe of placenta connected to the main placenta by vessels; can be retained after delivery.
+6 | Circumvallate placenta | The membranes insert inward from the placental edge with a folded ring; associated with bleeding and preterm birth.
+6 | Velamentous cord insertion | The cord inserts into the membranes, so vessels run unprotected to the placenta; risk of vasa previa.
+6 | Marginal cord insertion | The cord inserts at the edge of the placenta (battledore placenta).
+6 | Vasa previa | Fetal vessels run through the membranes over or near the internal os; rupture causes rapid fetal exsanguination.
+6 | Single umbilical artery | A two-vessel cord, associated with fetal anomalies and growth restriction.
+6 | True knot of the cord | A tight knot in the cord that may obstruct blood flow; more frequent in monoamnionic twins.
+6 | Nuchal cord | Cord wrapped around the fetal neck; common and usually harmless.
+6 | Placental infarction | Areas of ischaemic necrosis in the placenta; extensive infarction is seen in preeclampsia.
+6 | Chorioangioma | A benign vascular tumour of the placenta; large tumours can cause hydramnios, fetal heart failure and hydrops.
+6 | Placentomegaly | An abnormally thick or large placenta, seen in diabetes, hydrops, anaemia and infection.
+6 | Chorioamnionitis (placental) | Inflammation of the membranes and chorion seen on histology, usually from ascending infection.
+6 | Villitis of unknown etiology | Chronic inflammation of the villi without an identified cause; associated with fetal growth restriction and recurrence.
+6 | Subchorionic haematoma | A collection of blood between the chorion and the uterine wall.
+6 | Placental mesenchymal dysplasia | Enlarged placenta with cystic villi that can be mistaken for a partial mole; the fetus is usually normal.
+6 | Amniotic band sequence | Fibrous bands from ruptured amnion that entangle fetal parts, causing amputations and clefts.
+6 | Amnion nodosum | Small nodules on the amnion associated with prolonged severe oligohydramnios.
+6 | Fetal thrombotic vasculopathy | Thrombosis in fetal placental vessels, associated with stillbirth and neonatal neurological injury.
+7 | Gestational age | Age of the pregnancy counted from the first day of the last menstrual period; about two weeks more than the fertilisation age.
+7 | Naegele's rule | Estimated date of delivery = first day of the last menstrual period + 7 days − 3 months (+ 1 year).
+7 | Embryonic period | From the third to eighth week after fertilisation, when organogenesis occurs; most vulnerable to teratogens.
+7 | Fetal period | From the ninth week after fertilisation to birth, a time of growth and maturation.
+7 | Fetal circulation | Oxygenated blood from the umbilical vein bypasses the liver via the ductus venosus and the lungs via the foramen ovale and ductus arteriosus.
+7 | Ductus venosus | A shunt carrying umbilical venous blood directly to the inferior vena cava; Doppler of it reflects fetal cardiac function.
+7 | Foramen ovale | An opening in the atrial septum that directs oxygenated blood from the right to the left atrium in the fetus.
+7 | Ductus arteriosus | A vessel connecting the pulmonary artery to the aorta in the fetus; constricted by NSAIDs.
+7 | Fetal haemoglobin | Haemoglobin F (α2γ2) with a higher oxygen affinity than adult haemoglobin, aiding oxygen transfer from mother.
+7 | Fetal lung development stages | Pseudoglandular, canalicular, saccular and alveolar stages; gas exchange becomes possible in the canalicular stage around 22–24 weeks.
+7 | Surfactant | A phospholipid–protein mixture made by type II pneumocytes that lowers alveolar surface tension; deficiency causes respiratory distress syndrome.
+7 | Lecithin–sphingomyelin ratio | An amniotic fluid test of lung maturity; a ratio of 2 or more indicated mature lungs.
+7 | Amniotic fluid volume | Rises to about 1 litre at 34–36 weeks then falls gradually to term.
+7 | Fetal urine | The main source of amniotic fluid in the second half of pregnancy.
+7 | Fetal swallowing | The main route of amniotic fluid removal; impaired swallowing causes hydramnios.
+7 | Intramembranous pathway | Movement of water and solutes from amniotic fluid into fetal blood vessels on the fetal surface of the placenta.
+7 | Fetal sex differentiation | SRY on the Y chromosome directs testis formation; testosterone and anti-Müllerian hormone drive male development.
+7 | Anti-Müllerian hormone (fetal) | Hormone from fetal Sertoli cells that causes regression of the Müllerian ducts in males.
+7 | Meconium | Fetal intestinal contents of bile, cells and swallowed debris; passage before birth increases with gestational age and fetal stress.
+7 | Crown–rump length | Ultrasound length of the embryo or fetus used for the most accurate dating in the first trimester.
+8 | Teratogen | An agent that acts during embryonic or fetal development to cause permanent structural or functional abnormality.
+8 | All-or-none period | The first two weeks after fertilisation, during which an insult either kills the embryo or allows normal recovery.
+8 | Critical period of organogenesis | The embryonic period from about 3 to 8 weeks after conception when most structural anomalies arise.
+8 | Isotretinoin embryopathy | Craniofacial, cardiac, thymic and CNS defects caused by isotretinoin exposure.
+8 | Fetal alcohol syndrome | Growth restriction, characteristic facial features (smooth philtrum, thin upper lip, short palpebral fissures) and CNS abnormality from alcohol exposure.
+8 | Warfarin embryopathy | Nasal hypoplasia and stippled epiphyses from first-trimester warfarin exposure.
+8 | Valproate embryopathy | Neural tube defects and neurodevelopmental impairment linked with valproic acid.
+8 | ACE inhibitor fetopathy | Fetal renal failure, oligohydramnios and skull hypoplasia from second- and third-trimester exposure.
+8 | Thalidomide | A drug that caused phocomelia (limb reduction defects) and is the classic example of a teratogen.
+8 | Methotrexate embryopathy | Craniofacial and skeletal abnormalities from exposure to this folic acid antagonist.
+8 | Diethylstilbestrol | A synthetic estrogen whose in-utero exposure caused genital tract anomalies and clear-cell carcinoma.
+8 | Mycophenolate | An immunosuppressant causing ear, facial and cardiac anomalies; contraindicated in pregnancy.
+8 | Ionising radiation threshold | Fetal doses below 50 mGy are not associated with anomalies; most diagnostic studies fall well below this.
+8 | Pregnancy and Lactation Labeling Rule | The 2015 US labelling format that replaced letter categories with narrative risk summaries.
+8 | Paternal exposures | Drugs taken by the father that may affect sperm, such as some chemotherapy agents.
+9 | Preconceptional counselling | Assessment and modification of medical, genetic and social risks before conception.
+9 | Folic acid supplementation | 400 µg daily before conception and in early pregnancy to prevent neural tube defects; 4 mg for women at high risk.
+9 | Neural tube defects | Failure of neural tube closure (anencephaly, spina bifida) by about 26–28 days after conception.
+9 | Phenylketonuria | An inherited metabolic disorder; poorly controlled maternal levels cause fetal microcephaly and heart defects, so diet control must begin before conception.
+9 | Carrier screening | Testing of prospective parents for recessive conditions such as thalassaemia, sickle cell disease and cystic fibrosis.
+9 | Consanguinity | Relationship between partners by descent from a common ancestor, increasing the risk of autosomal recessive disorders.
+9 | Interpregnancy interval | The time from a birth to the next conception; intervals under 18 months are associated with adverse outcomes.
+9 | Rubella immunity | Women should be vaccinated before pregnancy if non-immune and avoid conception for one month after the live vaccine.
+9 | Preconceptional diabetes control | Lowering HbA1c before conception reduces the risk of congenital anomalies.
+10 | Prenatal care | Planned health care for a pregnant woman to promote health, detect complications early and prepare for birth.
+10 | Gravidity and parity | Gravida is the number of pregnancies; para is the number of pregnancies reaching 20 weeks or more.
+10 | Nulliparous | A woman who has never completed a pregnancy beyond 20 weeks.
+10 | Primigravida | A woman pregnant for the first time.
+10 | Multipara | A woman who has completed two or more pregnancies to viability.
+10 | Quickening | First fetal movements felt by the mother, usually at 16–20 weeks.
+10 | Fundal height | Distance from the symphysis to the uterine fundus in centimetres, which roughly equals gestational weeks from 20 to 34 weeks.
+10 | Urine pregnancy test | Detection of hCG in urine; modern tests detect levels as low as 20–25 mIU/mL.
+10 | Gestational sac | The first ultrasound sign of intrauterine pregnancy, seen from about 4.5–5 weeks transvaginally.
+10 | Asymptomatic bacteriuria | Bacteria in urine without symptoms; screening and treatment in pregnancy prevent pyelonephritis.
+10 | Iron supplementation | Routine iron in pregnancy to meet the increased need of about 1000 mg over the pregnancy.
+10 | Tetanus toxoid / Td | Immunisation in pregnancy to prevent maternal and neonatal tetanus.
+10 | Tdap vaccination | Vaccination at 27–36 weeks to provide passive antibody against pertussis to the newborn.
+10 | Fetal movement counting | Maternal counting of fetal movements as a simple screen for fetal well-being.
+10 | Nuchal translucency | Fluid under the skin of the fetal neck measured at 11–14 weeks; increased values suggest aneuploidy and heart defects.
+10 | Morning sickness | Nausea and vomiting of early pregnancy, usually resolving by 16 weeks.
+10 | Ptyalism and heartburn | Common minor complaints of pregnancy due to hormonal relaxation of smooth muscle and pressure from the uterus.

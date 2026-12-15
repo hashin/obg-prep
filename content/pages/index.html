@@ -1,0 +1,44 @@
+<!-- title: DGO & DNB OBG exam preparation | desc: Free, fast, searchable revision for the NBEMS DGO and DNB Obstetrics & Gynaecology theory papers: past-question bank with model answers, study plan, mock papers and a Williams Obstetrics glossary. | js: home.js -->
+<div class="page">
+  <aside class="page-id">
+    <h1 class="wordmark">obg.prep</h1>
+    <p>Answer-writing practice for the NBEMS <strong>DGO</strong> and <strong>DNB OBG</strong> theory papers, built on <em>Williams Obstetrics</em> 26e.</p>
+    <span class="label">Works offline · no sign-up · progress stays on your device</span>
+  </aside>
+  <div class="page-body">
+    <nav class="tabs" aria-label="Sections">
+      <a class="on" href="index.html">Start here</a><a href="practice.html">Questions</a><a href="plan.html">Plan</a><a href="glossary.html">Glossary</a><a href="chapters.html">Chapters</a>
+      <button class="end" type="button" onclick="OBG.openSearch()"><span class="muted">[S]</span> Search</button>
+    </nav>
+
+    <a class="feature" href="plan.html#w0">
+      <div class="art">{{pix:search}}</div>
+      <div>
+        <div class="tags"><span class="tag solid">Start here</span><span class="tag">Week 0</span></div>
+        <h2>Read the questions before you read the book.</h2>
+        <p>Spend the first three days only reading past NBEMS questions. Once you know what the examiners keep asking, every chapter you read afterwards has a purpose.</p>
+      </div>
+      <div class="end label">3 days</div>
+    </a>
+
+    <ol class="rows" id="homeRows">
+      <li><a class="row" href="exam.html">{{pix:chart}}<span class="meta">Step 1</span><span class="title">Exam guide: paper pattern, recurring themes and how a 10-mark answer is marked</span><span class="end">10 min</span></a></li>
+      <li><a class="row" href="plan.html">{{pix:calendar}}<span class="meta">Step 2</span><span class="title">The 18-week study plan, chapter by chapter, with a parallel gynaecology track</span><span class="end">18 wk</span></a></li>
+      <li><a class="row" href="practice.html?src=nbems">{{pix:list}}<span class="meta">Step 3</span><span class="title">Question bank: write your answer, then reveal the model answer and rate yourself</span><span class="end" id="qCount">—</span></a></li>
+      <li><a class="row" href="practice.html#mock">{{pix:clock}}<span class="meta">Step 4</span><span class="title">Timed mock paper: 10 questions in 3 hours, as in the exam hall</span><span class="end">3 h</span></a></li>
+      <li><a class="row" href="glossary.html">{{pix:book}}<span class="meta">Reference</span><span class="title">Glossary of concepts from all 68 chapters of Williams Obstetrics 26e</span><span class="end" id="gCount">—</span></a></li>
+      <li><a class="row" href="chapters.html">{{pix:uterus}}<span class="meta">Reference</span><span class="title">Chapter map: every section heading with page numbers, and the questions linked to each chapter</span><span class="end">68 ch</span></a></li>
+    </ol>
+
+    <h2 class="section-label" style="margin-top:56px">Continue where you left off</h2>
+    <div id="resume" class="rows"></div>
+
+    <h2 class="section-label" style="margin-top:56px">How this site is meant to be used</h2>
+    <div class="grid">
+      <div>{{pix:search}}<h3>1 · Orient</h3><p>Read every NBEMS question once. Mark the themes that recur across sessions.</p></div>
+      <div>{{pix:book}}<h3>2 · Read</h3><p>Read the mapped Williams chapters for the week. Use the glossary for terms you cannot define in one line.</p></div>
+      <div>{{pix:list}}<h3>3 · Write</h3><p>Write answers against the timer before you look at the model answer. This is the skill the exam tests.</p></div>
+      <div>{{pix:check}}<h3>4 · Rate &amp; repeat</h3><p>Rate each answer honestly. Weak answers come back tomorrow and strong ones in a week, so revision stays spaced.</p></div>
+    </div>
+  </div>
+</div>

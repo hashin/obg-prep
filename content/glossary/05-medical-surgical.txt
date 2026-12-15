@@ -1,0 +1,188 @@
+# ch | Term | Definition (original wording)
+49 | Maternal-fetal medicine | The subspecialty caring for pregnancies complicated by maternal or fetal disease.
+49 | Imaging in pregnancy | Ultrasound and MRI are preferred; necessary CT or X-ray should not be withheld for fear of radiation.
+49 | Gadolinium | An MRI contrast agent generally avoided in pregnancy unless essential.
+49 | Iodinated contrast | Contrast medium that can be used in pregnancy when needed; neonatal thyroid testing is routine.
+49 | Surgery in pregnancy | Non-obstetric surgery is preferably done in the second trimester; urgent surgery should never be delayed.
+49 | Laparoscopy in pregnancy | Considered safe in any trimester with adjusted port placement and lower pressure.
+49 | Fetal radiation dose | Estimated dose to the fetus from imaging; nearly all diagnostic studies give well below 50 mGy.
+50 | Obstetric intensive care | Care of critically ill pregnant women requiring organ support.
+50 | Acute respiratory distress syndrome | Acute hypoxaemic lung injury with bilateral infiltrates not from heart failure.
+50 | Sepsis and septic shock | Organ dysfunction from infection; shock needs vasopressors despite fluids.
+50 | Maternal cardiac arrest | Arrest in pregnancy managed with high-quality CPR, left uterine displacement and perimortem caesarean.
+50 | Left uterine displacement | Manual displacement of the uterus to the left to relieve aortocaval compression during resuscitation.
+50 | Resuscitative hysterotomy | Delivery within 4–5 minutes of arrest after 20 weeks to improve maternal resuscitation.
+50 | Trauma in pregnancy | Injury, most often from motor vehicle crashes and intimate partner violence.
+50 | Intimate partner violence | Abuse by a partner, which often begins or worsens in pregnancy.
+50 | Placental abruption after trauma | Abruption may follow even minor trauma; monitoring for at least 4 hours is advised.
+50 | Burns in pregnancy | Fetal survival falls with larger burned body surface area.
+50 | Pulmonary artery catheter | Invasive monitoring rarely needed in obstetrics.
+51 | Obesity in pregnancy | BMI of 30 or more; increases risks of GDM, preeclampsia, stillbirth, caesarean and anomalies.
+51 | Class III obesity | BMI of 40 or more.
+51 | Gestational weight gain for obesity | Recommended total gain for obese women is about 5–9 kg.
+51 | Bariatric surgery and pregnancy | Pregnancy should be delayed 12–18 months after surgery; nutritional deficiencies need monitoring.
+51 | Metabolic syndrome | Central obesity, dyslipidaemia, hypertension and insulin resistance.
+51 | Anaesthesia in obesity | Higher risk of difficult airway and failed neuraxial block; early epidural placement is advised.
+51 | Thromboprophylaxis in obesity | Weight-adjusted LMWH doses are needed for obese women.
+52 | Modified WHO classification | Risk classes I–IV for women with heart disease in pregnancy; class IV means pregnancy is contraindicated.
+52 | NYHA functional class | Classification of heart failure symptoms from I (no limitation) to IV (symptoms at rest).
+52 | Mitral stenosis | Narrowing of the mitral valve, usually rheumatic; poorly tolerated due to tachycardia and volume load.
+52 | Balloon mitral valvotomy | Percutaneous dilatation of a stenosed mitral valve, possible during pregnancy.
+52 | Aortic stenosis | Fixed outflow obstruction; severe disease is poorly tolerated in pregnancy.
+52 | Mechanical heart valves | Require anticoagulation; carry high risk of thrombosis and bleeding in pregnancy.
+52 | Eisenmenger syndrome | Pulmonary hypertension with reversal of a shunt; pregnancy carries very high maternal mortality.
+52 | Pulmonary hypertension | Raised pulmonary artery pressure; pregnancy is contraindicated in severe disease.
+52 | Peripartum cardiomyopathy | Heart failure with reduced ejection fraction near the end of pregnancy or after delivery.
+52 | Marfan syndrome | A connective tissue disorder with risk of aortic dissection, especially with aortic root dilatation.
+52 | Infective endocarditis prophylaxis | Not routinely recommended for vaginal delivery except in highest-risk lesions per some guidelines.
+52 | Rheumatic heart disease | Valvular damage from rheumatic fever; the commonest maternal heart disease in India.
+52 | Congenital heart disease in pregnancy | Corrected and uncorrected congenital lesions with varying risks; fetal echo is advised.
+53 | Chronic hypertension | Hypertension before pregnancy or before 20 weeks, or persisting beyond 12 weeks postpartum.
+53 | Treatment threshold in pregnancy | Treatment of mild chronic hypertension to below 140/90 mmHg improves outcomes (CHAP trial).
+53 | White coat hypertension | Raised clinic blood pressure with normal readings at home.
+53 | Masked hypertension | Normal clinic blood pressure with raised readings at home.
+53 | Methyldopa | A centrally acting antihypertensive with long safety data in pregnancy.
+53 | Secondary hypertension | Hypertension from an identifiable cause such as renal disease or phaeochromocytoma.
+53 | Phaeochromocytoma | A catecholamine-secreting tumour causing paroxysmal hypertension; dangerous in pregnancy.
+54 | Asthma in pregnancy | Usually stable; inhaled corticosteroids and bronchodilators are safe and should be continued.
+54 | Pneumonia in pregnancy | Lower respiratory infection; influenza and COVID-19 can be severe in pregnancy.
+54 | Influenza vaccination | Recommended in pregnancy to protect mother and infant.
+54 | Tuberculosis in pregnancy | Treated with standard first-line drugs; streptomycin is avoided.
+54 | Cystic fibrosis | An autosomal recessive disease; pregnancy outcome depends on lung function.
+54 | Sarcoidosis | A granulomatous disease that often improves in pregnancy.
+54 | COVID-19 in pregnancy | SARS-CoV-2 infection with higher risks of severe illness and preterm birth; vaccination is recommended.
+55 | Venous thromboembolism | Deep vein thrombosis and pulmonary embolism; risk is highest postpartum.
+55 | Deep vein thrombosis | Thrombosis in deep leg veins, mostly left-sided in pregnancy.
+55 | Pulmonary embolism | Obstruction of pulmonary arteries by thrombus, a leading cause of maternal death.
+55 | Compression ultrasound | The first test for suspected DVT.
+55 | CT pulmonary angiography | Imaging to diagnose pulmonary embolism.
+55 | Ventilation–perfusion scan | Nuclear imaging for PE, often used when the chest X-ray is normal.
+55 | Inherited thrombophilia | Genetic tendency to thrombosis, such as factor V Leiden, prothrombin mutation and antithrombin deficiency.
+55 | Antithrombin deficiency | The most thrombogenic inherited thrombophilia.
+55 | Factor V Leiden | A mutation causing resistance to activated protein C.
+55 | Low-molecular-weight heparin | The anticoagulant of choice in pregnancy; does not cross the placenta.
+55 | Unfractionated heparin | Short-acting heparin, used near delivery or when rapid reversal may be needed.
+55 | Heparin-induced thrombocytopenia | An immune fall in platelets with thrombosis after heparin exposure.
+55 | Postpartum thromboprophylaxis | LMWH for 10 days to 6 weeks after delivery in women at increased risk.
+56 | Urinary tract infection in pregnancy | Infection made more likely by ureteric dilatation and urinary stasis.
+56 | Acute pyelonephritis | Kidney infection, more often right-sided in pregnancy; can lead to sepsis and ARDS.
+56 | Nephrolithiasis | Kidney stones presenting with pain and haematuria; ultrasound is the first imaging test.
+56 | Chronic kidney disease | Reduced kidney function that increases the risk of preeclampsia, FGR and decline in renal function.
+56 | Acute kidney injury | Sudden fall in renal function from haemorrhage, preeclampsia, sepsis or other causes.
+56 | Pregnancy after renal transplantation | Usually possible 1–2 years after transplant with stable graft function.
+56 | Dialysis in pregnancy | Intensive dialysis schedules improve outcomes in women with end-stage kidney disease.
+56 | Lupus nephritis | Kidney involvement in SLE that may flare in pregnancy and mimic preeclampsia.
+57 | Hyperemesis gravidarum | Severe vomiting with weight loss, dehydration and ketosis in pregnancy.
+57 | Wernicke encephalopathy | Thiamine deficiency causing confusion, ataxia and ophthalmoplegia, a risk in prolonged vomiting.
+57 | Gastro-oesophageal reflux | Heartburn from relaxed lower oesophageal sphincter and raised abdominal pressure.
+57 | Appendicitis in pregnancy | The commonest non-obstetric surgical emergency; the appendix may be displaced upward.
+57 | Inflammatory bowel disease | Ulcerative colitis and Crohn's disease; outcome is better if in remission at conception.
+57 | Intestinal obstruction | Usually from adhesions or volvulus in pregnancy.
+57 | Acute pancreatitis | Inflammation of the pancreas, often from gallstones or hypertriglyceridaemia in pregnancy.
+57 | Constipation | Common in pregnancy because of slower gut transit.
+58 | Intrahepatic cholestasis of pregnancy | Pruritus with raised bile acids in late pregnancy, associated with stillbirth at high levels.
+58 | Acute fatty liver of pregnancy | Microvesicular fatty infiltration of the liver causing liver failure, hypoglycaemia and coagulopathy.
+58 | Swansea criteria | Clinical and laboratory criteria used to diagnose acute fatty liver of pregnancy.
+58 | LCHAD deficiency | A fetal fatty-acid oxidation defect associated with maternal AFLP.
+58 | Viral hepatitis B | Chronic infection with vertical transmission prevented by vaccine and immunoglobulin at birth, plus tenofovir for high viral load.
+58 | Hepatitis E | Viral hepatitis with high maternal mortality in pregnancy in endemic areas.
+58 | Cholelithiasis | Gallstones, more common in pregnancy due to biliary stasis.
+58 | Liver function tests in pregnancy | Alkaline phosphatase rises from the placenta; albumin falls; transaminases stay normal.
+59 | Iron-deficiency anaemia | The commonest anaemia in pregnancy; low ferritin and microcytic red cells.
+59 | Megaloblastic anaemia | Anaemia from folate or B12 deficiency with large red cells.
+59 | Sickle cell disease | An inherited haemoglobinopathy with crises, infections and adverse pregnancy outcomes.
+59 | Thalassaemia | Inherited reduction of globin chain synthesis; partner screening is important.
+59 | Haemoglobin electrophoresis | Test to identify haemoglobin variants such as HbS and raised HbA2 in β-thalassaemia trait.
+59 | Immune thrombocytopenia | Autoimmune platelet destruction; usually managed with steroids or IVIG if platelets are very low.
+59 | Thrombotic microangiopathy | Microvascular thrombosis with haemolysis and low platelets, as in TTP and HUS.
+59 | Von Willebrand disease | The commonest inherited bleeding disorder, with a risk of PPH.
+59 | Haemophilia carriers | Women who may have low factor levels and whose sons may be affected.
+59 | Parenteral iron | Intravenous iron such as ferric carboxymaltose for anaemia not responding to or tolerant of oral iron.
+60 | Gestational diabetes | Glucose intolerance first recognised in pregnancy.
+60 | Pregestational diabetes | Type 1 or type 2 diabetes present before pregnancy.
+60 | Diabetic embryopathy | Congenital anomalies, especially cardiac and neural tube defects, linked with high HbA1c at conception.
+60 | Caudal regression syndrome | A rare anomaly strongly associated with maternal diabetes.
+60 | Diabetic ketoacidosis | A life-threatening metabolic emergency that can occur at lower glucose levels in pregnancy.
+60 | Two-step GDM testing | A 50 g glucose challenge test followed by a 100 g 3-hour OGTT if abnormal.
+60 | One-step GDM testing | A 75 g 2-hour OGTT using IADPSG thresholds.
+60 | DIPSI test | Non-fasting 75 g glucose with a 2-hour value of 140 mg/dL or more diagnostic of GDM (India).
+60 | White classification | An older classification of diabetes in pregnancy based on age at onset, duration and complications.
+60 | Insulin therapy in pregnancy | The preferred treatment when diet does not control glucose.
+60 | Metformin in pregnancy | An oral agent that crosses the placenta; used as an alternative to insulin.
+60 | Neonatal hypoglycaemia (diabetes) | Low blood glucose in infants of diabetic mothers from fetal hyperinsulinaemia.
+60 | Pedersen hypothesis | Maternal hyperglycaemia leads to fetal hyperglycaemia and hyperinsulinaemia, causing macrosomia.
+61 | Subclinical hypothyroidism | Raised TSH with normal free T4.
+61 | Overt hypothyroidism | Raised TSH with low free T4.
+61 | Levothyroxine dose increase | Requirements rise by about 25–30% early in pregnancy.
+61 | Graves' disease | Autoimmune hyperthyroidism with TSH receptor antibodies.
+61 | Gestational transient thyrotoxicosis | Mild hyperthyroidism from high hCG in early pregnancy.
+61 | Thyroid storm | A life-threatening hyperthyroid crisis.
+61 | Propylthiouracil | An antithyroid drug preferred in the first trimester; risk of liver toxicity.
+61 | Methimazole | An antithyroid drug avoided in the first trimester because of embryopathy.
+61 | Postpartum thyroiditis | Transient thyroid dysfunction within a year after delivery.
+61 | Prolactinoma | A pituitary tumour that may enlarge in pregnancy; macroadenomas need monitoring.
+61 | Sheehan syndrome | Pituitary necrosis after severe postpartum haemorrhage causing hypopituitarism.
+61 | Diabetes insipidus | Excess dilute urine from lack of vasopressin action; transient form from placental vasopressinase.
+61 | Adrenal insufficiency | Deficient cortisol; stress-dose steroids are needed in labour.
+62 | Systemic lupus erythematosus | An autoimmune disease with risk of flares, preeclampsia, FGR and neonatal lupus.
+62 | Neonatal lupus | Rash, cytopenias and congenital heart block from maternal anti-Ro/La antibodies.
+62 | Lupus anticoagulant | An antiphospholipid antibody that prolongs clotting tests but increases thrombosis.
+62 | Rheumatoid arthritis | Usually improves in pregnancy and may flare postpartum.
+62 | Systemic sclerosis | Scleroderma; renal crisis is a serious risk in pregnancy.
+62 | Hydroxychloroquine | Antimalarial continued in SLE in pregnancy to reduce flares.
+62 | Ehlers–Danlos syndrome | Connective tissue disorder; the vascular type carries risk of arterial and uterine rupture.
+63 | Epilepsy in pregnancy | Seizure disorder requiring continued therapy; valproate should be avoided.
+63 | Antiepileptic drugs in pregnancy | Lamotrigine and levetiracetam carry lower risk of malformation than valproate.
+63 | Migraine | Often improves in pregnancy; new severe headache needs evaluation.
+63 | Stroke in pregnancy | Ischaemic or haemorrhagic stroke, more likely peripartum and with preeclampsia.
+63 | Cerebral venous thrombosis | Thrombosis of cerebral veins, most often postpartum.
+63 | Multiple sclerosis | Relapses fall in pregnancy and rise postpartum.
+63 | Myasthenia gravis | Autoimmune neuromuscular disease; magnesium sulphate can precipitate crisis.
+63 | Bell palsy | Acute facial nerve palsy, more common in pregnancy.
+63 | Idiopathic intracranial hypertension | Raised intracranial pressure with headache and papilloedema in obese women.
+64 | Perinatal depression | Depression during pregnancy or within a year after birth.
+64 | Edinburgh Postnatal Depression Scale | A 10-item screening questionnaire for perinatal depression.
+64 | Bipolar disorder in pregnancy | High risk of postpartum relapse and psychosis.
+64 | Lithium in pregnancy | Associated with Ebstein anomaly; levels need close monitoring.
+64 | SSRIs in pregnancy | Antidepressants generally considered acceptable; neonatal adaptation syndrome may occur.
+64 | Anxiety disorders | Common in pregnancy; treated with psychotherapy and medication when needed.
+64 | Tokophobia | Severe fear of childbirth.
+64 | Substance use disorder | Problematic use of alcohol, opioids or other drugs in pregnancy.
+64 | Neonatal opioid withdrawal syndrome | Withdrawal signs in infants exposed to opioids in utero.
+65 | Polymorphic eruption of pregnancy | Itchy papules starting in abdominal striae and sparing the umbilicus, in the third trimester.
+65 | Pemphigoid gestationis | Autoimmune blistering disorder starting around the umbilicus, with risk of FGR and preterm birth.
+65 | Atopic eruption of pregnancy | The commonest pregnancy dermatosis, with eczematous or papular lesions.
+65 | Impetigo herpetiformis | Pustular psoriasis of pregnancy, a serious condition with hypocalcaemia.
+65 | Pruritus gravidarum | Itching in pregnancy without a rash; ICP must be excluded.
+65 | Melasma | Facial pigmentation in pregnancy.
+66 | Cancer in pregnancy | Malignancy diagnosed during pregnancy or within a year after; breast, cervical and thyroid cancers are commonest.
+66 | Chemotherapy in pregnancy | Most agents can be given in the second and third trimesters with acceptable fetal risk.
+66 | Breast cancer in pregnancy | Often diagnosed at a later stage; a breast lump in pregnancy needs prompt evaluation.
+66 | Cervical cancer in pregnancy | Managed according to stage and gestation; conisation is reserved for suspected invasion.
+66 | Ovarian tumours in pregnancy | Mostly benign; persistent complex masses may need surgery in the second trimester.
+66 | Hodgkin lymphoma | A lymphoma that can be treated in pregnancy with favourable outcomes.
+66 | Melanoma | A cancer that can metastasise to the placenta and fetus.
+66 | Fertility preservation | Measures to protect future fertility before cancer treatment.
+67 | TORCH infections | Toxoplasma, other (syphilis, varicella, parvovirus), rubella, CMV and herpes, causing congenital infection.
+67 | Congenital rubella syndrome | Cataracts, deafness and heart defects after maternal rubella in early pregnancy.
+67 | Cytomegalovirus | The commonest congenital viral infection, causing hearing loss and neurodevelopmental problems.
+67 | Toxoplasmosis | Parasitic infection that can cause chorioretinitis and hydrocephalus in the fetus.
+67 | Varicella in pregnancy | Chickenpox that can cause severe maternal pneumonia and congenital varicella syndrome.
+67 | Varicella-zoster immunoglobulin | Passive antibody given after exposure to prevent or modify varicella.
+67 | Group B streptococcus | A bacterium colonising the genital tract that causes neonatal sepsis.
+67 | Listeriosis | Food-borne infection that can cause miscarriage, stillbirth and neonatal sepsis.
+67 | Malaria in pregnancy | Infection causing anaemia, low birthweight and stillbirth; severe in pregnancy.
+67 | Zika virus | A mosquito-borne virus causing congenital microcephaly.
+67 | Hepatitis B vaccination of newborn | Birth dose of vaccine with immunoglobulin for infants of HBsAg-positive mothers.
+68 | Syphilis in pregnancy | Treponema pallidum infection that can cause congenital syphilis and stillbirth; treated with penicillin.
+68 | Congenital syphilis | Fetal infection causing hydrops, rash, hepatosplenomegaly and bone lesions.
+68 | Jarisch–Herxheimer reaction | Fever and contractions after treatment of syphilis.
+68 | Gonorrhoea | Infection that can cause ophthalmia neonatorum.
+68 | Chlamydia | Infection causing neonatal conjunctivitis and pneumonia.
+68 | Genital herpes | Herpes simplex infection; primary infection near delivery carries a high neonatal risk, so caesarean is advised with active lesions.
+68 | HIV in pregnancy | Infection managed with antiretroviral therapy to prevent vertical transmission.
+68 | Prevention of parent-to-child transmission | Antiretroviral therapy, safe delivery and infant prophylaxis to prevent HIV transmission.
+68 | Viral load and mode of delivery | Vaginal birth is appropriate with a suppressed viral load; planned caesarean when it is high.
+68 | Bacterial vaginosis | An imbalance of vaginal flora associated with preterm birth.
+68 | Trichomoniasis | A protozoal infection associated with preterm birth and PROM.
+68 | Human papillomavirus | Virus causing genital warts and cervical neoplasia.

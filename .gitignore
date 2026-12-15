@@ -1,0 +1,8 @@
+# Never commit the textbook or any downloaded question-paper PDFs
+*.pdf
+# Local scratch
+__pycache__/
+*.pyc
+.DS_Store
+content/questions/inbox/*.md
+!content/questions/inbox/README.md

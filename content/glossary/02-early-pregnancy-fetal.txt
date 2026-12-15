@@ -1,0 +1,169 @@
+# ch | Term | Definition (original wording)
+11 | Spontaneous abortion | Loss of a pregnancy before 20 weeks (or below 500 g) without intervention; most occur in the first trimester.
+11 | Early pregnancy loss | A non-viable intrauterine pregnancy in the first 12 6/7 weeks, either an empty sac or an embryo without cardiac activity.
+11 | Threatened abortion | Vaginal bleeding in early pregnancy with a closed cervix and a viable pregnancy.
+11 | Inevitable abortion | Bleeding or membrane rupture with cervical dilatation, so that pregnancy loss cannot be prevented.
+11 | Incomplete abortion | Partial expulsion of the products of conception with retained tissue and an open os.
+11 | Complete abortion | Expulsion of all products of conception with closure of the cervix.
+11 | Missed abortion | Death of the embryo or fetus retained in the uterus without expulsion, often with a closed os.
+11 | Anembryonic gestation (blighted ovum) | A gestational sac without an embryo; diagnostic with a mean sac diameter of 25 mm or more without an embryo.
+11 | Septic abortion | Abortion complicated by uterine infection, which may spread to cause sepsis and shock.
+11 | Recurrent pregnancy loss | Two or three or more consecutive pregnancy losses (definitions differ); evaluation looks for APS, uterine anomalies, parental chromosomal translocations and endocrine causes.
+11 | Antiphospholipid syndrome | An autoimmune condition with lupus anticoagulant, anticardiolipin or anti-β2-glycoprotein I antibodies plus thrombosis or obstetric morbidity; treated in pregnancy with heparin and aspirin.
+11 | Cervical insufficiency | Painless cervical dilatation in the second trimester leading to recurrent mid-trimester loss.
+11 | Cervical cerclage | A suture placed around the cervix (McDonald, Shirodkar, transabdominal) to prevent premature dilatation.
+11 | McDonald cerclage | A purse-string suture placed at the cervicovaginal junction without dissection of the bladder.
+11 | Shirodkar cerclage | A cerclage placed higher, near the internal os, after dissection of the bladder and rectum from the cervix.
+11 | Rescue (emergency) cerclage | Cerclage placed when the cervix is already dilated with membranes visible, in the absence of labour or infection.
+11 | Medical abortion | Termination with mifepristone (progesterone receptor blocker) followed by misoprostol (prostaglandin E1 analogue).
+11 | Mifepristone | An antiprogestogen that sensitises the uterus to prostaglandins and softens the cervix.
+11 | Misoprostol | A prostaglandin E1 analogue used for cervical ripening, abortion, labour induction and PPH.
+11 | Manual vacuum aspiration | Evacuation of the uterus with a handheld syringe and cannula, used for first-trimester abortion and miscarriage.
+11 | Dilatation and evacuation | Surgical abortion in the second trimester using cervical dilatation and forceps extraction.
+11 | Asherman syndrome | Intrauterine adhesions after curettage or infection, causing menstrual disturbance and infertility.
+11 | Medical Termination of Pregnancy Act | Indian law (1971, amended 2021) that sets conditions and gestational limits for legal termination of pregnancy.
+12 | Ectopic pregnancy | Implantation of the blastocyst outside the endometrial cavity; over 95% are in the fallopian tube, mostly the ampulla.
+12 | Pregnancy of unknown location | A positive pregnancy test with no pregnancy visible inside or outside the uterus on transvaginal ultrasound.
+12 | Discriminatory zone | The hCG level above which an intrauterine sac should be visible on transvaginal scan (commonly 1500–3500 mIU/mL).
+12 | hCG doubling | In a viable intrauterine pregnancy, serum hCG rises by at least about 35–50% in 48 hours in early gestation.
+12 | Tubal rupture | Rupture of the tube wall by an ectopic pregnancy, causing haemoperitoneum and shock.
+12 | Salpingostomy | Opening the tube to remove an ectopic pregnancy while conserving the tube; persistent trophoblast is possible.
+12 | Salpingectomy | Removal of the affected tube; preferred when the other tube is healthy.
+12 | Methotrexate for ectopic | A folic acid antagonist used in single-dose or multidose protocols for unruptured ectopic pregnancy with suitable hCG levels.
+12 | Separation pain | Abdominal pain a few days after methotrexate, usually from tubal distension or abortion, which must be distinguished from rupture.
+12 | Interstitial pregnancy | Implantation in the intramural part of the tube; can rupture late with heavy bleeding.
+12 | Cervical pregnancy | Implantation within the cervical canal; risk of severe haemorrhage.
+12 | Caesarean scar pregnancy | Implantation in the niche of a previous caesarean scar; risk of rupture and placenta accreta spectrum.
+12 | Heterotopic pregnancy | Coexisting intrauterine and ectopic pregnancies, more common after assisted reproduction.
+12 | Abdominal pregnancy | Implantation in the peritoneal cavity, primary or secondary after tubal abortion.
+12 | Ovarian pregnancy | Ectopic implantation within the ovary (Spiegelberg criteria).
+12 | Pseudosac | A fluid collection in the uterine cavity in ectopic pregnancy that may be confused with a gestational sac.
+12 | Arias-Stella reaction | Hypersecretory endometrial changes from pregnancy hormones, seen in both intrauterine and ectopic pregnancy.
+13 | Gestational trophoblastic disease | A group of disorders of abnormal trophoblast growth: hydatidiform mole, invasive mole, choriocarcinoma, PSTT and ETT.
+13 | Complete hydatidiform mole | A diploid (usually 46,XX) androgenetic mole with diffuse villous swelling, no fetus and high hCG.
+13 | Partial hydatidiform mole | A triploid mole (69,XXY or XXX) with focal villous change and fetal parts.
+13 | Snowstorm appearance | The classic ultrasound look of a complete mole with multiple anechoic spaces.
+13 | Theca-lutein cysts | Ovarian cysts caused by stimulation from very high hCG, as in molar pregnancy.
+13 | Gestational trophoblastic neoplasia | Malignant trophoblastic disease, usually diagnosed by a plateau or rise in hCG after evacuation of a mole.
+13 | Invasive mole | Molar villi invading the myometrium.
+13 | Choriocarcinoma | A highly malignant tumour of trophoblast without villi; it spreads by blood to lungs, vagina and brain.
+13 | Placental site trophoblastic tumour | A rare tumour of intermediate trophoblast producing human placental lactogen and relatively little hCG; often resistant to chemotherapy.
+13 | FIGO prognostic score | WHO/FIGO scoring of GTN based on age, antecedent pregnancy, interval, hCG, tumour size, metastases and prior chemotherapy; 7 or more is high risk.
+13 | Post-molar surveillance | Serial hCG after evacuation until normal, then for a further period, with reliable contraception.
+13 | Suction evacuation | The preferred method of evacuating a molar pregnancy, with oxytocin given after the uterus is emptied.
+14 | Obstetric ultrasound | Imaging using high-frequency sound waves; regarded as safe with appropriate exposure limits.
+14 | ALARA principle | Use of ultrasound energy as low as reasonably achievable for diagnostic purposes.
+14 | Thermal index and mechanical index | Displayed indicators of potential heating and cavitation effects of ultrasound energy.
+14 | First-trimester scan | Confirms viability, location and number, dates the pregnancy by crown–rump length, and assesses nuchal translucency.
+14 | Standard second-trimester scan | Anatomy survey at 18–22 weeks assessing biometry, fetal anatomy, placenta, fluid and cervix.
+14 | Biparietal diameter | Measurement from the outer edge of the proximal skull to the inner edge of the distal skull at the level of the thalami.
+14 | Head circumference | Ellipse measurement around the fetal skull, less affected by head shape than BPD.
+14 | Abdominal circumference | Measured at the level of the stomach and umbilical vein; the most sensitive measure of fetal growth.
+14 | Femur length | Length of the femoral diaphysis; used in biometry and to detect skeletal dysplasia.
+14 | Estimated fetal weight | Calculated from biometric measurements using formulas such as Hadlock.
+14 | Hydramnios | Excess amniotic fluid, defined as AFI ≥24–25 cm or a single deepest pocket ≥8 cm.
+14 | Oligohydramnios | Reduced amniotic fluid, defined as AFI ≤5 cm or single deepest pocket <2 cm.
+14 | Amniotic fluid index | Sum of the deepest vertical pockets in four uterine quadrants.
+14 | Single deepest pocket | The largest vertical pocket of amniotic fluid free of cord and limbs; normal 2–8 cm.
+14 | Doppler ultrasound | Measurement of blood flow velocity using the frequency shift of reflected sound.
+14 | Umbilical artery Doppler | Assessment of placental resistance; absent or reversed end-diastolic flow indicates severe placental insufficiency.
+14 | Systolic–diastolic ratio | The ratio of peak systolic to end-diastolic velocity in the umbilical artery; rises with placental resistance.
+14 | Pulsatility index | Doppler index of vascular resistance: (systolic − diastolic) / mean velocity.
+14 | Middle cerebral artery Doppler | Peak systolic velocity rises with fetal anaemia; a low pulsatility index indicates brain sparing.
+14 | Cerebroplacental ratio | MCA pulsatility index divided by umbilical artery pulsatility index; a low ratio suggests fetal redistribution.
+14 | Uterine artery Doppler | Raised resistance or a diastolic notch in mid-pregnancy predicts preeclampsia and FGR.
+14 | Fetal MRI | Magnetic resonance imaging used to clarify CNS and other anomalies or placenta accreta when ultrasound is inconclusive.
+14 | Three-dimensional ultrasound | Volume imaging useful for facial clefts, skeletal and uterine anomalies.
+15 | Anencephaly | Absence of the cranial vault and cerebral hemispheres; lethal; detectable in the first trimester.
+15 | Spina bifida | Open neural tube defect of the spine; ultrasound shows lemon and banana signs.
+15 | Lemon sign | Scalloping of the frontal bones in fetuses with open spina bifida.
+15 | Banana sign | Curved cerebellum from Chiari II malformation in open spina bifida.
+15 | Ventriculomegaly | Lateral ventricle atrial width of 10 mm or more.
+15 | Holoprosencephaly | Failure of the forebrain to divide into hemispheres, often with facial anomalies and trisomy 13.
+15 | Dandy–Walker malformation | Cystic dilatation of the fourth ventricle with absent or hypoplastic cerebellar vermis.
+15 | Cleft lip and palate | Failure of fusion of facial processes; the commonest facial anomaly.
+15 | Cystic hygroma | Lymphatic malformation of the neck, often linked with Turner syndrome and hydrops.
+15 | Congenital diaphragmatic hernia | Herniation of abdominal organs into the chest, causing pulmonary hypoplasia.
+15 | Congenital pulmonary airway malformation | A cystic or solid lung mass that can cause mediastinal shift and hydrops.
+15 | Four-chamber view | A basic fetal echocardiographic view used to screen for structural heart disease.
+15 | Outflow tract views | Views of the aortic and pulmonary outflow tracts that detect conotruncal anomalies.
+15 | Gastroschisis | Defect of the abdominal wall to the right of the cord insertion with free-floating bowel and no covering membrane.
+15 | Omphalocele | Herniation of abdominal contents into the base of the cord covered by a membrane; associated with aneuploidy.
+15 | Duodenal atresia | Obstruction showing a double-bubble sign; associated with trisomy 21.
+15 | Bilateral renal agenesis | Absence of both kidneys, causing anhydramnios and lethal pulmonary hypoplasia (Potter sequence).
+15 | Posterior urethral valves | Bladder outlet obstruction in male fetuses with a dilated bladder and keyhole sign.
+15 | Multicystic dysplastic kidney | A non-functioning kidney replaced by non-communicating cysts.
+15 | Skeletal dysplasia | Abnormal bone growth; a short femur with a small chest suggests a lethal type.
+15 | Clubfoot | Talipes equinovarus; the foot is persistently turned inward.
+15 | Potter sequence | Facial and limb deformities and pulmonary hypoplasia caused by severe oligohydramnios.
+16 | Aneuploidy | An abnormal number of chromosomes, such as trisomy or monosomy.
+16 | Trisomy 21 | Down syndrome, the commonest autosomal trisomy among live births; risk rises with maternal age.
+16 | Trisomy 18 | Edwards syndrome, with growth restriction, clenched hands and heart defects; most die early.
+16 | Trisomy 13 | Patau syndrome, with holoprosencephaly, facial clefts and polydactyly.
+16 | Turner syndrome | 45,X monosomy with cystic hygroma, hydrops, coarctation and ovarian failure.
+16 | Klinefelter syndrome | 47,XXY karyotype with hypogonadism and infertility.
+16 | Triploidy | 69 chromosomes; diandric type gives a partial mole, digynic type gives severe FGR with a small placenta.
+16 | Robertsonian translocation | Fusion of two acrocentric chromosomes; a balanced carrier can have offspring with translocation trisomy.
+16 | Reciprocal translocation | Exchange of segments between two chromosomes; carriers are at risk of unbalanced offspring and miscarriage.
+16 | Mosaicism | Two or more cell lines with different chromosome make-up in one individual.
+16 | Confined placental mosaicism | Mosaicism found in the placenta (on CVS) but not in the fetus.
+16 | Microdeletion syndromes | Small chromosomal deletions not visible on karyotype, such as 22q11.2 deletion (DiGeorge).
+16 | Chromosomal microarray | A genome-wide test detecting copy-number variants much smaller than visible on karyotype.
+16 | Copy-number variant | A gain or loss of DNA segment; some are pathogenic and others benign.
+16 | Autosomal dominant inheritance | One copy of the mutant gene causes disease; each child of an affected parent has a 50% risk.
+16 | Autosomal recessive inheritance | Disease requires two mutant copies; carrier parents have a 25% risk per pregnancy.
+16 | X-linked inheritance | Genes on the X chromosome; recessive disorders mainly affect males.
+16 | Genomic imprinting | Gene expression depending on the parent of origin, as in Prader–Willi and Angelman syndromes.
+16 | Uniparental disomy | Both copies of a chromosome inherited from one parent.
+16 | Fragile X syndrome | A triplet-repeat disorder causing intellectual disability; premutation carriers risk premature ovarian insufficiency.
+16 | Exome sequencing | Sequencing of all protein-coding genes, used when anomalies remain unexplained after microarray.
+17 | Prenatal diagnosis | Testing to identify fetal disorders before birth, including imaging and genetic tests.
+17 | Screening versus diagnostic test | Screening estimates risk in a population; diagnostic tests confirm or exclude the condition.
+17 | Combined first-trimester screening | Maternal age plus nuchal translucency, free β-hCG and PAPP-A at 11–14 weeks.
+17 | Quadruple test | Second-trimester screening using AFP, hCG, unconjugated estriol and inhibin A.
+17 | Cell-free DNA screening | Analysis of placental DNA fragments in maternal blood; the most sensitive screening test for common trisomies.
+17 | Fetal fraction | The proportion of cell-free DNA in maternal plasma that is placental; low values cause test failure.
+17 | Maternal serum alpha-fetoprotein | Raised in open neural tube defects and abdominal wall defects.
+17 | Chorionic villus sampling | Biopsy of placental villi at 10–13 weeks for genetic diagnosis.
+17 | Amniocentesis | Withdrawal of amniotic fluid, usually after 15 weeks, for genetic and other tests; procedure-related loss is very low.
+17 | Cordocentesis | Fetal blood sampling from the umbilical vein for diagnosis or transfusion.
+17 | Preimplantation genetic testing | Genetic testing of embryos created by IVF before transfer.
+17 | Soft markers | Minor ultrasound findings (e.g. echogenic bowel, choroid plexus cyst) that slightly modify aneuploidy risk.
+17 | PCPNDT Act | Indian law prohibiting sex selection and regulating prenatal diagnostic techniques.
+18 | Fetal anaemia | Low fetal haemoglobin from alloimmunisation, parvovirus, fetomaternal haemorrhage or other causes; detected by MCA peak systolic velocity.
+18 | Red-cell alloimmunisation | Maternal antibody formation against fetal red-cell antigens inherited from the father.
+18 | Haemolytic disease of the fetus and newborn | Destruction of fetal red cells by maternal antibodies causing anaemia, hydrops and neonatal jaundice.
+18 | Critical titre | The anti-D titre (usually 1:16) above which the fetus is at risk of serious anaemia and needs Doppler surveillance.
+18 | Anti-D immunoglobulin | Passive antibody that prevents Rh(D) sensitisation; 300 µg covers about 30 mL of fetal whole blood.
+18 | Kleihauer–Betke test | Acid-elution test that quantifies fetal red cells in maternal blood.
+18 | Kell alloimmunisation | Antibody that suppresses fetal erythropoiesis as well as causing haemolysis, so titres are less predictive.
+18 | ABO incompatibility | Usually a mild neonatal jaundice in group A or B infants of group O mothers; does not cause hydrops.
+18 | Fetomaternal haemorrhage | Passage of fetal blood into the maternal circulation; massive bleeding causes fetal anaemia or death.
+18 | Fetal hydrops | Fluid in two or more fetal body compartments, such as ascites, pleural effusion, pericardial effusion or skin oedema.
+18 | Non-immune hydrops | Hydrops without red-cell alloimmunisation; causes include cardiac, chromosomal, infectious and haematological disorders.
+18 | Mirror syndrome | Maternal oedema and a preeclampsia-like state accompanying fetal hydrops.
+18 | Parvovirus B19 | A virus that infects red-cell precursors and can cause fetal anaemia and hydrops.
+18 | Fetal thrombocytopenia | Low fetal platelets, especially from alloimmunisation (neonatal alloimmune thrombocytopenia).
+18 | Neonatal alloimmune thrombocytopenia | Maternal antibodies against fetal platelet antigens (often HPA-1a) causing fetal intracranial haemorrhage.
+19 | Fetal therapy | Treatment of the fetus with drugs or procedures before birth.
+19 | Intrauterine transfusion | Transfusion of red cells into the umbilical vein or fetal peritoneum to treat fetal anaemia.
+19 | Fetal arrhythmia therapy | Maternal antiarrhythmic drugs such as digoxin, flecainide or sotalol to treat fetal tachycardia.
+19 | Congenital heart block | Fetal complete heart block, often from maternal anti-Ro/La antibodies.
+19 | Fetoscopic laser photocoagulation | Laser ablation of placental vascular anastomoses for twin–twin transfusion syndrome.
+19 | Fetoscopic endoluminal tracheal occlusion | Placement of a balloon in the fetal trachea to promote lung growth in severe diaphragmatic hernia.
+19 | Open fetal surgery for myelomeningocele | Prenatal repair of spina bifida (MOMS trial) that reduces shunt need and improves motor function.
+19 | Thoracoamniotic shunt | Drainage of fetal pleural effusion or cyst into the amniotic cavity.
+19 | Vesicoamniotic shunt | Drainage of the fetal bladder in lower urinary tract obstruction.
+19 | Radiofrequency ablation | Coagulation of cord vessels to stop flow in an acardiac twin or for selective reduction.
+19 | EXIT procedure | Ex utero intrapartum treatment: securing the fetal airway while placental circulation is maintained.
+19 | Fetal neuroprotection | Maternal magnesium sulphate before preterm birth below 32 weeks to reduce cerebral palsy.
+20 | Antepartum fetal surveillance | Testing to identify fetuses at risk of injury or death so as to intervene in time.
+20 | Fetal movement counting | Maternal perception of decreased movement can signal fetal compromise.
+20 | Non-stress test | Fetal heart rate monitoring; reactive if there are two accelerations of 15 beats/min for 15 seconds within 20 minutes (from 32 weeks).
+20 | Reactive NST | Accelerations meeting criteria, indicating that the fetus is not acidaemic at the time.
+20 | Contraction stress test | Fetal heart rate response to contractions; late decelerations with half or more contractions are positive.
+20 | Biophysical profile | Five components (NST, breathing, movement, tone, amniotic fluid) each scored 0 or 2.
+20 | Modified biophysical profile | NST plus amniotic fluid index as a simpler surveillance test.
+20 | Vibroacoustic stimulation | A sound stimulus to elicit fetal accelerations and shorten testing.
+20 | Fetal heart rate acceleration | A temporary increase in fetal heart rate, a sign of a well-oxygenated fetus.
+20 | False-negative test rate | Fetal death within a week of a normal test, which is very low for NST and BPP.
