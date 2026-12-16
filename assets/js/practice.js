@@ -1,19 +1,29 @@
-/* Practice: browse/filter the bank, write an answer, reveal the model answer, self-rate (spaced repetition), mock papers. */
+/* Practice: browse/filter the bank, write an answer, reveal the model answer, self-rate (FSRS spaced repetition),
+   5-minute outline drills, timed mock papers. Hash: #q=<id> · #drill=<id> · #topic=<topic id> · #mock */
 (() => {
   'use strict';
-  const { $, store, getJSON, esc, norm } = window.OBG;
+  const { $, store, getJSON, esc, norm, logDay } = window.OBG;
+  const S = window.OBG.scheduler(), LBL = window.FSRS.label;
   const root = $('#practice');
   const DAY = 864e5;
   let Q = [], byId = {}, list = [], timer = null;
-  const F = Object.assign({ exam: '', paper: '', area: '', src: '', status: '', text: '' }, store.get('pf', {}));
+  const F = Object.assign({ exam: '', paper: '', area: '', src: '', status: '', text: '', topic: '' }, store.get('pf', {}));
+  let TOPICS = {};
 
-  const rate = id => store.get('rate:' + id, null);
+  // Essay questions are scheduled like flashcards (obg:qsrs). Older 3-button ratings (obg:rate:<id>) are read once and converted.
+  function qstate(id) {
+    const all = store.get('qsrs', {});
+    if (all[id]) return all[id];
+    const r = store.get('rate:' + id, null);
+    if (!r) return null;
+    return { st: 2, s: Math.max(1, r.iv || 1), d: r.r === 1 ? 7 : r.r === 2 ? 5.5 : 4, due: S.day(r.due), last: S.day(r.t), reps: r.n || 1, lapses: 0 };
+  }
   const ans = id => store.get('ans:' + id, '');
   const status = id => {
-    const r = rate(id);
+    const r = qstate(id);
     if (!r) return ans(id).trim() ? 'draft' : 'new';
-    if (r.due <= Date.now()) return 'due';
-    return r.r === 3 ? 'mastered' : 'revise';
+    if (S.isDue(r, Date.now())) return 'due';
+    return r.s >= 21 ? 'mastered' : 'revise';
   };
   const ST = { new: 'Not attempted', draft: 'Draft saved', due: 'Due today', revise: 'Revising', mastered: 'Confident' };
   const SRC = { nbems: ['ok', 'NBEMS paper'], reported: ['warn', 'Reported topic'], theme: ['', 'High-yield'] };
@@ -29,14 +39,15 @@
       (q.paper ? `<span class="tag">Paper ${esc(q.paper)}</span>` : '') + `<span class="tag">${esc(q.area)}</span>` +
       q.sess.map(x => `<span class="tag solid">${esc(x)}</span>`).join('');
   }
-  const chRefs = q => q.ch.length ? 'Williams 26e ' + q.ch.map(n => `<a href="chapters.html#ch${n}">Ch ${n}</a>`).join(', ') : '';
+  const modName = id => (id[0] === 'O' ? 'Obs ' : 'Gyn ') + id.slice(1);
+  const chRefs = q => q.m.length ? 'Williams ' + q.m.map(id => `<a href="learn.html#${id}">${modName(id)}</a>`).join(', ') : '';
 
   /* ---------------------------------------------------------- browse */
   function filtered() {
     const t = norm(F.text.trim());
     return Q.filter(q =>
       (!F.exam || q.exam.includes(F.exam)) && (!F.paper || q.paper === F.paper) &&
-      (!F.area || q.area === F.area) && (!F.src || q.src === F.src) &&
+      (!F.area || q.area === F.area) && (!F.src || q.src === F.src) && (!F.topic || q.topics.includes(F.topic)) &&
       (!F.status || status(q.id) === F.status || (F.status === 'todo' && ['new', 'draft', 'due'].includes(status(q.id)))) &&
       (!t || t.split(/\s+/).every(w => q._s.includes(w))));
   }
@@ -62,6 +73,7 @@
         <a class="btn ghost" href="#mock">Mock paper · 3 h</a>
         <button class="btn ghost" data-act="export">Export my answers</button>
       </div>
+      ${F.topic ? `<p class="small">Topic: <strong>${esc(TOPICS[F.topic] || F.topic)}</strong> <button class="linkish muted" data-act="untopic">× show all topics</button></p>` : ''}
       <div class="tabs" id="examTabs" style="margin-top:22px">${tab('', 'All')}${tab('DGO', 'DGO')}${tab('DNB', 'DNB')}
         <button class="end" data-act="clear">Clear filters</button></div>
       <div class="toolbar" role="search">
@@ -97,7 +109,8 @@
     if (a === 'due') { session(Q.filter(q => status(q.id) === 'due').map(q => q.id), 'Revision queue'); go(0); }
     if (a === 'random') { const pool = list.length ? list : Q; location.hash = 'q=' + pool[Math.floor(Math.random() * pool.length)].id; }
     if (a === 'export') exportAnswers();
-    if (a === 'clear') { Object.assign(F, { exam: '', paper: '', area: '', src: '', status: '', text: '' }); save(); }
+    if (a === 'clear') { Object.assign(F, { exam: '', paper: '', area: '', src: '', status: '', text: '', topic: '' }); save(); }
+    if (a === 'untopic') { F.topic = ''; save(); }
   });
 
   /* ---------------------------------------------------------- one question */
@@ -121,7 +134,7 @@
     let S = store.get('sess');
     if (!S || !S.ids.includes(id)) { session(list.some(x => x.id === id) ? list.map(x => x.id) : [id], list.some(x => x.id === id) ? 'Filtered list' : 'Single question'); S = store.get('sess'); }
     const idx = S.ids.indexOf(id), total = S.ids.length;
-    const r = rate(id), revealed = !!store.get('rev:' + id, false);
+    const revealed = !!store.get('rev:' + id, false);
     root.innerHTML = `
       <div class="tabs"><a href="#">← All questions</a><span class="label">${esc(S.label)} · ${idx + 1} / ${total}</span>
         <span class="end label">Suggested <span class="timer" id="tm">--:--</span></span><button id="tmStart">[T] Start timer</button></div>
@@ -141,12 +154,9 @@
           ${q.a}
           <p class="label" style="margin-top:20px">${chRefs(q)}: read these chapters for the full detail, tables and figures</p>
           <h3>How did you do?</h3>
-          <div class="rate">
-            <button class="r1" data-r="1">Missed key points<small>See again tomorrow</small></button>
-            <button class="r2" data-r="2">Partly right<small>See in 3 days</small></button>
-            <button class="r3" data-r="3">Confident<small>See in ${r && r.r === 3 ? Math.round(Math.max(7, (r.iv || 7) * 2.2)) : 7}+ days</small></button>
-          </div>
-          ${r ? `<p class="label" style="margin-top:10px">Last rated ${new Date(r.t).toLocaleDateString()} · next review ${new Date(r.due).toLocaleDateString()}</p>` : ''}
+          <p class="tiny muted">Compare headings first (did you have the right structure?), then key facts and numbers. The question returns on the day you are likely to start forgetting it.</p>
+          ${rateButtons(id)}
+          ${qstate(id) ? `<p class="label" style="margin-top:10px">Next review ${new Date(S.dayStart(qstate(id).due)).toLocaleDateString()}</p>` : ''}
         </section>
       </div>
       <nav class="pager"><button class="btn ghost" id="prev" ${idx > 0 ? '' : 'disabled'}>← Previous</button>
@@ -169,9 +179,7 @@
       if (show) { store.set('ans:' + id, ta.value); if (innerWidth < 1180) box.scrollIntoView({ behavior: 'smooth', block: 'start' }); }
     };
     root.querySelectorAll('[data-r]').forEach(b => b.onclick = () => {
-      const v = +b.dataset.r, old = rate(id);
-      const iv = v === 1 ? 1 : v === 2 ? 3 : Math.round(Math.max(7, ((old && old.r === 3 && old.iv) || 3.2) * 2.2));
-      store.set('rate:' + id, { r: v, t: Date.now(), iv, due: Date.now() + iv * DAY, n: ((old && old.n) || 0) + 1 });
+      rateQ(id, +b.dataset.r);
       store.set(tKey, null); stopTimer();
       if (idx < total - 1) go(idx + 1); else location.hash = '';
     });
@@ -184,6 +192,53 @@
       if (e.key.toLowerCase() === 't') startT();
       if (e.key.toLowerCase() === 'a') $('#reveal').click();
     };
+    scrollTo(0, 0);
+  }
+
+  function rateButtons(id) {
+    const pv = S.preview(qstate(id), Date.now(), 'q:' + id), now = Date.now();
+    const L = { 1: ['Missed key points', 'r1'], 2: ['Partly right', 'r2'], 3: ['Good answer', 'r3'], 4: ['Could teach it', 'r3'] };
+    return `<div class="rate rate4q">${[1, 2, 3, 4].map(g => `<button class="${L[g][1]}" data-r="${g}">${L[g][0]}<small>again in ${LBL(pv[g], now)}</small></button>`).join('')}</div>`;
+  }
+  function rateQ(id, g) {
+    const all = store.get('qsrs', {});
+    all[id] = S.review(qstate(id), g, Date.now(), 'q:' + id).card;
+    store.set('qsrs', all); store.set('rate:' + id, null); logDay('q');
+  }
+
+  /* ---------------------------------------------------------- outline drill (5 minutes) */
+  function outline(html) {
+    // the model answer's own headings and bold lead-ins are the skeleton an examiner looks for
+    const d = document.createElement('div'); d.innerHTML = html;
+    const hs = [...d.querySelectorAll('h3,h4,h5')].map(h => h.textContent.trim());
+    const bold = [...d.querySelectorAll('p > strong:first-child, li > strong:first-child')].map(b => b.textContent.replace(/[:.]\s*$/, '').trim()).filter(t => t.length > 2 && t.length < 60);
+    return { hs, bold: [...new Set(bold)].slice(0, 18) };
+  }
+  function drill(id) {
+    const q = byId[id]; if (!q) { location.hash = ''; return; }
+    stopTimer();
+    const o = outline(q.a);
+    root.innerHTML = `
+      <div class="tabs"><a href="#">← All questions</a><span class="label">Outline drill · 5 minutes</span>
+        <span class="end label">Time <span class="timer" id="dt">5:00</span></span></div>
+      <header class="q-head" style="margin-top:20px"><div class="tags">${tags(q)}</div><h1>${q.q}</h1>
+        <p class="label">${esc(q.topic)} · ${esc(q.marks)} marks · ${chRefs(q)}</p></header>
+      <p class="small">Write only the skeleton you would use in the hall: headings, the key points under each, one table or flowchart you would draw. No full sentences. This trains recall and structure, which is most of the marks, in a fraction of the time.</p>
+      <textarea id="dta" style="min-height:220px" placeholder="Definition · Causes/classification · Diagnosis · Management (stepwise) · Complications · Prevention…">${esc(store.get('drill:' + id, ''))}</textarea>
+      <div class="btns"><button class="btn" id="dshow">Compare with the model skeleton</button><a class="btn ghost" href="#q=${id}">Write the full answer instead</a></div>
+      <section id="dres" hidden>
+        <h3>The model answer's structure</h3>
+        <ol>${o.hs.map(h => `<li>${esc(h)}</li>`).join('') || '<li>See the full answer</li>'}</ol>
+        ${o.bold.length ? `<p class="small"><strong>Key points it makes:</strong> ${o.bold.map(esc).join(' · ')}</p>` : ''}
+        <details><summary><span class="n"></span><span class="t">Full model answer</span><span class="end"></span></summary><div class="body answer">${q.a}</div></details>
+        <h3>How close was your skeleton?</h3>${rateButtons(id)}
+      </section>`;
+    const end = Date.now() + 5 * 60e3; countdown($('#dt'), end);
+    const ta = $('#dta'); ta.focus();
+    ta.addEventListener('input', () => store.set('drill:' + id, ta.value));
+    ta.addEventListener('keydown', e => e.stopPropagation());
+    $('#dshow').onclick = () => { $('#dres').hidden = false; stopTimer(); $('#dres').scrollIntoView({ behavior: 'smooth' }); };
+    root.querySelectorAll('[data-r]').forEach(b => b.onclick = () => { rateQ(id, +b.dataset.r); window.OBG.toast('Saved. It will come back when due.'); location.hash = ''; });
     scrollTo(0, 0);
   }
 
@@ -220,8 +275,7 @@
 
   function exportAnswers() {
     const out = Q.filter(q => ans(q.id).trim()).map(q => {
-      const r = rate(q.id);
-      return `### ${q.id} | ${q.topic}\nQ: ${q.q.replace(/<[^>]+>/g, ' ')}\nStatus: ${ST[status(q.id)]}${r ? ' (rated ' + r.r + '/3)' : ''}\n\n${ans(q.id)}\n`;
+      return `### ${q.id} | ${q.topic}\nQ: ${q.q.replace(/<[^>]+>/g, ' ')}\nStatus: ${ST[status(q.id)]}\n\n${ans(q.id)}\n`;
     }).join('\n---\n\n');
     const a = document.createElement('a');
     a.href = URL.createObjectURL(new Blob([out || 'No answers written yet.'], { type: 'text/plain' }));
@@ -233,12 +287,14 @@
     document.onkeydown = null;
     const h = decodeURIComponent(location.hash.slice(1));
     if (h.startsWith('q=')) showQ(h.slice(2));
+    else if (h.startsWith('drill=')) drill(h.slice(6));
+    else if (h.startsWith('topic=')) { F.topic = h.slice(6); store.set('pf', F); history.replaceState(null, '', location.pathname); browse(); }
     else if (h === 'mock') store.get('mock') ? mockView() : mockSetup();
     else browse();
   }
-  getJSON('data/questions.json').then(data => {
-    Q = data;
-    Q.forEach(q => { byId[q.id] = q; q._s = norm(q.q.replace(/<[^>]+>/g, ' ') + ' ' + q.topic + ' ' + q.sess.join(' ') + ' ' + q.area + ' ' + q.id + ' ' + q.exam.join(' ')); });
+  Promise.all([getJSON('data/questions.json'), getJSON('data/topics.json')]).then(([data, tps]) => {
+    Q = data; TOPICS = Object.fromEntries(tps.map(t => [t.id, t.title]));
+    Q.forEach(q => { byId[q.id] = q; q._s = norm(q.q.replace(/<[^>]+>/g, ' ') + ' ' + q.topic + ' ' + q.sess.join(' ') + ' ' + q.area + ' ' + q.id + ' ' + q.exam.join(' ') + ' ' + q.topics.join(' ')); });
     const pre = new URLSearchParams(location.search);
     if (pre.has('exam')) F.exam = pre.get('exam');
     if (pre.has('paper')) F.paper = pre.get('paper');

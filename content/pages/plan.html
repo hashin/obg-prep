@@ -1,29 +1,9 @@
-<!-- title: Study plan | desc: An 18-week, chapter-by-chapter study plan for the DGO and DNB OBG theory papers, starting with past questions, with a parallel gynaecology track. | js: plan.js -->
+<!-- title: Your plan | desc: A study plan for DGO and DNB OBG that fits your exam date and daily time, recomputed every day as you progress. | js: fsrs.js,planner.js,plan.js -->
 <div class="page">
   <aside class="page-id">
-    <h1 class="wordmark">study.plan</h1>
-    <p>Eighteen weeks from orientation to final mock papers. Tick tasks as you go; your progress is saved on this device.</p>
-    <span class="label">≈ 3 h on weekdays · 6 h on weekend days</span>
-    <p class="small muted" style="margin-top:1rem">Short on time? Use the <strong>8-week fast track</strong>: do two weeks of the plan each week, write only the NBEMS-tagged questions, and keep weeks 17–18 as they are.</p>
+    <h1 class="wordmark">plan</h1>
+    <p>Your plan is recomputed every time you open the site, from three things: days left, minutes a day, and what you have finished. Miss a day and it simply re-spreads the work; nothing to reset.</p>
+    <span class="label">Edit settings below · backup at the bottom</span>
   </aside>
-  <div class="page-body">
-    <nav class="tabs"><a class="on" href="#">Weekly plan</a><a href="#method">Method</a><a href="#daily">Daily routine</a></nav>
-    <div id="plan"><p class="label">Loading plan…</p></div>
-    <h2 id="method">Why the plan is built this way</h2>
-    <ul>
-      <li><strong>Questions first (Week 0).</strong> Reading past questions before the text tells you what to read for. You will skim minor sections and study the high-yield ones closely.</li>
-      <li><strong>Weighted blocks.</strong> Hypertension, haemorrhage, early pregnancy, labour and medical disorders get whole weeks because they dominate the papers.</li>
-      <li><strong>Writing every week.</strong> Each chapter is linked to the questions mapped to it. Write those answers in the same week you read the chapter.</li>
-      <li><strong>Spaced revision.</strong> Ratings in Practice schedule each question again after 1, 3 or 7+ days, so revision builds up instead of being crammed at the end.</li>
-      <li><strong>A separate gynaecology track.</strong> <em>Williams Obstetrics</em> covers obstetrics, contraception and sterilisation only. Paper 3 needs a gynaecology text (e.g. <em>Williams Gynecology</em>, <em>Berek &amp; Novak's Gynecology</em>, <em>Shaw's Textbook of Gynaecology</em>). The plan gives you one gynaecology topic block per week.</li>
-    </ul>
-    <h2 id="daily">A day on the plan</h2>
-    <ol class="rows">
-      <li class="row">{{pix:book}}<span class="meta">90 min</span><span class="title">Read the week's Williams sections. Make one table or flowchart per chapter.</span><span class="end">read</span></li>
-      <li class="row">{{pix:list}}<span class="meta">45 min</span><span class="title">Write 2–3 answers on the timer, then compare with the model answers and rate yourself.</span><span class="end">write</span></li>
-      <li class="row">{{pix:clock}}<span class="meta">20 min</span><span class="title">Revise the questions that are due today (Practice → Revise due).</span><span class="end">revise</span></li>
-      <li class="row">{{pix:heart}}<span class="meta">30 min</span><span class="title">Gynaecology track topic for the week.</span><span class="end">gyn</span></li>
-      <li class="row">{{pix:clock}}<span class="meta">Sunday</span><span class="title">A 5-question timed mini-mock covering the week's topics.</span><span class="end">mock</span></li>
-    </ol>
-  </div>
+  <div class="page-body" id="plan"><p class="muted">Loading…</p></div>
 </div>

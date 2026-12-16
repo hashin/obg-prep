@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Learn · obg.prep</title>
+<meta name="description" content="Every chapter of Williams Obstetrics 26e and Williams Gynecology 4e as a short study module: pretest, original notes, numbers to know, exam angle, flashcards and the book's full concept checklist.">
+<meta name="theme-color" content="#f8f6f0">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="assets/css/style.css?v=d0626381">
+<script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="logo" href="index.html" aria-label="obg.prep home"><svg viewBox="0 0 12 10" width="54" height="45" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--accent)" d="M2 0h2v1H2zM8 0h2v1H8zM1 1h4v1H1zM7 1h4v1H7zM0 2h12v4H0zM1 6h10v1H1zM2 7h8v1H2zM4 8h4v1H4zM5 9h2v1H5z"/><path fill="var(--paper)" d="M3 3h1v2H3zM8 3h1v2H8zM5 4h2v1H5z"/></svg></a>
+    <nav class="nav" id="nav" aria-label="Main"><a href="index.html" data-key="H"><span class="k">[H]</span> Today</a><a href="learn.html" data-key="L" aria-current="page"><span class="k">[L]</span> Learn</a><a href="cards.html" data-key="R"><span class="k">[R]</span> Cards</a><a href="practice.html" data-key="Q"><span class="k">[Q]</span> Questions</a><a href="predict.html" data-key="Y"><span class="k">[Y]</span> High-yield</a><a href="updates.html" data-key="U"><span class="k">[U]</span> Updates</a><a href="plan.html" data-key="P"><span class="k">[P]</span> Plan</a><button class="nav-search" type="button" id="openSearch"><span class="k">[S]</span> Search</button></nav>
+    <a class="cta" href="cards.html#due">Review cards <span aria-hidden="true">→</span></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
+  </div>
+</header>
+
+<main id="main" class="wrap">
+<div class="page">
+  <aside class="page-id">
+    <h1 class="wordmark">learn</h1>
+    <p>Each chapter of both books is one module. Do it in this order: a 2-minute pretest (guessing first makes the reading stick), the notes, then add its flashcards so it stays.</p>
+    <span class="label">114 modules · 68 obstetrics · 46 gynaecology</span>
+    <div id="lside"></div>
+  </aside>
+  <div class="page-body" id="learn"><p class="muted">Loading…</p></div>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-grid">
+    <div class="foot-id">
+      <div class="word">obg.prep</div>
+      <p class="small muted">Free, independent preparation for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em> 26e and <em>Williams Gynecology</em> 4e.</p>
+      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Notes, cards and model answers are original summaries. They do not replace the textbooks or current national guidelines.</p>
+      <p><button class="btn ghost small" type="button" data-feedback>Report an error or suggest a change</button></p>
+    </div>
+    <div><div class="label">Study</div><ul class="foot-links"><li><a href="index.html">Today</a></li><li><a href="learn.html">Learn (both books)</a></li><li><a href="cards.html">Flashcards</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="plan.html">Study plan</a></li></ul></div>
+    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="predict.html">High-yield prediction</a></li><li><a href="updates.html">Guideline updates</a></li><li><a href="exam.html">Exam guide</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
+    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><button class="linkish" id="backupBtn" type="button">Back up my progress</button></li><li><a href="plan.html#data">Restore or move devices</a></li><li><a href="about.html#data">Your data</a></li></ul></div>
+  </div>
+</footer>
+
+<div class="search-dlg" id="searchDlg" role="dialog" aria-modal="true" aria-label="Search" hidden>
+  <div class="search-panel">
+    <div class="search-head">
+      <span class="label">[S]</span>
+      <input id="searchInput" type="search" placeholder="Search notes, cards, questions, topics, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <button class="x" id="closeSearch" type="button" aria-label="Close search">ESC</button>
+    </div>
+    <div class="tabs" id="searchFilters">
+      <button data-k="" class="on">All</button><button data-k="N">Notes</button><button data-k="T">Topics</button><button data-k="Q">Questions</button><button data-k="U">Updates</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
+    </div>
+    <ol class="search-results" id="searchResults" aria-live="polite"></ol>
+  </div>
+</div>
+<script src="assets/js/app.js?v=d0626381" defer></script>
+<script src="assets/js/icons.js?v=d0626381" defer></script><script src="assets/js/planner.js?v=d0626381" defer></script><script src="assets/js/learn.js?v=d0626381" defer></script>
+</body>
+</html>

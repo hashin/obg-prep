@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>DGO & DNB OBG exam preparation · obg.prep</title>
-<meta name="description" content="Free, fast, searchable revision for the NBEMS DGO and DNB Obstetrics & Gynaecology theory papers: past-question bank with model answers, study plan, mock papers and a Williams Obstetrics glossary.">
+<title>Today · obg.prep</title>
+<meta name="description" content="Free study system for the NBEMS DGO and DNB Obstetrics & Gynaecology theory exams: both Williams books chapter by chapter, spaced-repetition flashcards, past questions with model answers, a high-yield forecast and guideline updates.">
 <meta name="theme-color" content="#f8f6f0">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/css/style.css?v=895d8188">
+<link rel="stylesheet" href="assets/css/style.css?v=d0626381">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -17,7 +17,7 @@
   <div class="wrap bar">
     <a class="logo" href="index.html" aria-label="obg.prep home"><svg viewBox="0 0 12 10" width="54" height="45" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--accent)" d="M2 0h2v1H2zM8 0h2v1H8zM1 1h4v1H1zM7 1h4v1H7zM0 2h12v4H0zM1 6h10v1H1zM2 7h8v1H2zM4 8h4v1H4zM5 9h2v1H5z"/><path fill="var(--paper)" d="M3 3h1v2H3zM8 3h1v2H8zM5 4h2v1H5z"/></svg></a>
     <nav class="nav" id="nav" aria-label="Main"><a href="index.html" data-key="H" aria-current="page"><span class="k">[H]</span> Today</a><a href="learn.html" data-key="L"><span class="k">[L]</span> Learn</a><a href="cards.html" data-key="R"><span class="k">[R]</span> Cards</a><a href="practice.html" data-key="Q"><span class="k">[Q]</span> Questions</a><a href="predict.html" data-key="Y"><span class="k">[Y]</span> High-yield</a><a href="updates.html" data-key="U"><span class="k">[U]</span> Updates</a><a href="plan.html" data-key="P"><span class="k">[P]</span> Plan</a><button class="nav-search" type="button" id="openSearch"><span class="k">[S]</span> Search</button></nav>
-    <a class="cta" href="practice.html">Start practising <span aria-hidden="true">→</span></a>
+    <a class="cta" href="cards.html#due">Review cards <span aria-hidden="true">→</span></a>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -26,44 +26,13 @@
 <div class="page">
   <aside class="page-id">
     <h1 class="wordmark">obg.prep</h1>
-    <p>Answer-writing practice for the NBEMS <strong>DGO</strong> and <strong>DNB OBG</strong> theory papers, built on <em>Williams Obstetrics</em> 26e.</p>
-    <span class="label">Works offline · no sign-up · progress stays on your device</span>
+    <p>Prepare for the NBEMS <strong>DGO</strong> and <strong>DNB OBG</strong> theory papers in the minutes you have: <em>Williams Obstetrics</em> 26e and <em>Williams Gynecology</em> 4e chapter by chapter, flashcards that come back just before you would forget them, and past questions with model answers.</p>
+    <span class="label">Free · works offline · no sign-up · progress stays on this device</span>
+    <div id="side" class="side-stats"></div>
   </aside>
-  <div class="page-body">
-    <nav class="tabs" aria-label="Sections">
-      <a class="on" href="index.html">Start here</a><a href="practice.html">Questions</a><a href="plan.html">Plan</a><a href="glossary.html">Glossary</a><a href="chapters.html">Chapters</a>
-      <button class="end" type="button" onclick="OBG.openSearch()"><span class="muted">[S]</span> Search</button>
-    </nav>
-
-    <a class="feature" href="plan.html#w0">
-      <div class="art"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 1h4v1H3zM2 2h1v1H2zM7 2h1v1H7zM1 3h1v1H1zM8 3h1v1H8zM1 4h1v1H1zM8 4h1v1H8zM1 5h1v1H1zM8 5h1v1H8zM1 6h1v1H1zM8 6h1v1H8zM2 7h1v1H2zM7 7h2v1H7zM3 8h5v1H3zM9 8h1v1H9zM9 9h2v1H9zM10 10h2v1H10z"/></svg></div>
-      <div>
-        <div class="tags"><span class="tag solid">Start here</span><span class="tag">Week 0</span></div>
-        <h2>Read the questions before you read the book.</h2>
-        <p>Spend the first three days only reading past NBEMS questions. Once you know what the examiners keep asking, every chapter you read afterwards has a purpose.</p>
-      </div>
-      <div class="end label">3 days</div>
-    </a>
-
-    <ol class="rows" id="homeRows">
-      <li><a class="row" href="exam.html"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M10 1h1v1H10zM9 2h2v1H9zM4 3h1v1H4zM9 3h2v1H9zM4 4h1v1H4zM7 4h1v1H7zM9 4h2v1H9zM1 5h1v1H1zM4 5h1v1H4zM7 5h1v1H7zM9 5h2v1H9zM1 6h1v1H1zM4 6h1v1H4zM7 6h1v1H7zM9 6h2v1H9zM1 7h1v1H1zM3 7h2v1H3zM7 7h1v1H7zM9 7h2v1H9zM1 8h1v1H1zM3 8h2v1H3zM6 8h2v1H6zM9 8h2v1H9zM1 9h1v1H1zM3 9h2v1H3zM6 9h2v1H6zM9 9h2v1H9zM0 10h12v1H0z"/></svg><span class="meta">Step 1</span><span class="title">Exam guide: paper pattern, recurring themes and how a 10-mark answer is marked</span><span class="end">10 min</span></a></li>
-      <li><a class="row" href="plan.html"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M2 0h1v1H2zM7 0h1v1H7zM0 1h12v1H0zM0 2h1v1H0zM11 2h1v1H11zM0 3h12v1H0zM0 4h1v1H0zM3 4h1v1H3zM6 4h1v1H6zM9 4h1v1H9zM11 4h1v1H11zM0 5h1v1H0zM11 5h1v1H11zM0 6h1v1H0zM3 6h1v1H3zM6 6h1v1H6zM9 6h1v1H9zM11 6h1v1H11zM0 7h1v1H0zM11 7h1v1H11zM0 8h1v1H0zM3 8h1v1H3zM6 8h2v1H6zM9 8h1v1H9zM11 8h1v1H11zM0 9h1v1H0zM6 9h2v1H6zM11 9h1v1H11zM0 10h12v1H0z"/></svg><span class="meta">Step 2</span><span class="title">The 18-week study plan, chapter by chapter, with a parallel gynaecology track</span><span class="end">18 wk</span></a></li>
-      <li><a class="row" href="practice.html?src=nbems"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 1h2v1H0zM3 1h8v1H3zM0 2h2v1H0zM0 4h2v1H0zM3 4h8v1H3zM0 5h2v1H0zM0 7h2v1H0zM3 7h7v1H3zM0 8h2v1H0zM0 10h2v1H0zM3 10h8v1H3zM0 11h2v1H0z"/></svg><span class="meta">Step 3</span><span class="title">Question bank: write your answer, then reveal the model answer and rate yourself</span><span class="end" id="qCount">—</span></a></li>
-      <li><a class="row" href="practice.html#mock"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 1h6v1H3zM2 2h1v1H2zM9 2h1v1H9zM1 3h1v1H1zM5 3h1v1H5zM10 3h1v1H10zM1 4h1v1H1zM5 4h1v1H5zM10 4h1v1H10zM1 5h1v1H1zM5 5h1v1H5zM10 5h1v1H10zM1 6h1v1H1zM5 6h4v1H5zM10 6h1v1H10zM1 7h1v1H1zM10 7h1v1H10zM1 8h1v1H1zM10 8h1v1H10zM2 9h1v1H2zM9 9h1v1H9zM3 10h6v1H3z"/></svg><span class="meta">Step 4</span><span class="title">Timed mock paper: 10 questions in 3 hours, as in the exam hall</span><span class="end">3 h</span></a></li>
-      <li><a class="row" href="glossary.html"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h5v1H1zM7 1h4v1H7zM1 2h1v1H1zM5 2h1v1H5zM7 2h1v1H7zM10 2h1v1H10zM1 3h1v1H1zM3 3h1v1H3zM5 3h1v1H5zM7 3h1v1H7zM9 3h2v1H9zM1 4h1v1H1zM5 4h1v1H5zM7 4h1v1H7zM10 4h1v1H10zM1 5h1v1H1zM3 5h1v1H3zM5 5h1v1H5zM7 5h1v1H7zM9 5h2v1H9zM1 6h1v1H1zM5 6h1v1H5zM7 6h1v1H7zM10 6h1v1H10zM1 7h1v1H1zM3 7h1v1H3zM5 7h1v1H5zM7 7h1v1H7zM9 7h2v1H9zM1 8h1v1H1zM5 8h1v1H5zM7 8h1v1H7zM10 8h1v1H10zM1 9h5v1H1zM7 9h4v1H7zM6 10h1v1H6z"/></svg><span class="meta">Reference</span><span class="title">Glossary of concepts from all 68 chapters of Williams Obstetrics 26e</span><span class="end" id="gCount">—</span></a></li>
-      <li><a class="row" href="chapters.html"><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 1h1v1H0zM11 1h1v1H11zM0 2h2v1H0zM10 2h2v1H10zM1 3h10v1H1zM2 4h1v1H2zM9 4h1v1H9zM2 5h1v1H2zM5 5h2v1H5zM9 5h1v1H9zM2 6h1v1H2zM9 6h1v1H9zM3 7h1v1H3zM8 7h1v1H8zM4 8h1v1H4zM7 8h1v1H7zM5 9h2v1H5zM5 10h2v1H5zM4 11h4v1H4z"/></svg><span class="meta">Reference</span><span class="title">Chapter map: every section heading with page numbers, and the questions linked to each chapter</span><span class="end">68 ch</span></a></li>
-    </ol>
-
-    <h2 class="section-label" style="margin-top:56px">Continue where you left off</h2>
-    <div id="resume" class="rows"></div>
-
-    <h2 class="section-label" style="margin-top:56px">How this site is meant to be used</h2>
-    <div class="grid">
-      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 1h4v1H3zM2 2h1v1H2zM7 2h1v1H7zM1 3h1v1H1zM8 3h1v1H8zM1 4h1v1H1zM8 4h1v1H8zM1 5h1v1H1zM8 5h1v1H8zM1 6h1v1H1zM8 6h1v1H8zM2 7h1v1H2zM7 7h2v1H7zM3 8h5v1H3zM9 8h1v1H9zM9 9h2v1H9zM10 10h2v1H10z"/></svg><h3>1 · Orient</h3><p>Read every NBEMS question once. Mark the themes that recur across sessions.</p></div>
-      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h5v1H1zM7 1h4v1H7zM1 2h1v1H1zM5 2h1v1H5zM7 2h1v1H7zM10 2h1v1H10zM1 3h1v1H1zM3 3h1v1H3zM5 3h1v1H5zM7 3h1v1H7zM9 3h2v1H9zM1 4h1v1H1zM5 4h1v1H5zM7 4h1v1H7zM10 4h1v1H10zM1 5h1v1H1zM3 5h1v1H3zM5 5h1v1H5zM7 5h1v1H7zM9 5h2v1H9zM1 6h1v1H1zM5 6h1v1H5zM7 6h1v1H7zM10 6h1v1H10zM1 7h1v1H1zM3 7h1v1H3zM5 7h1v1H5zM7 7h1v1H7zM9 7h2v1H9zM1 8h1v1H1zM5 8h1v1H5zM7 8h1v1H7zM10 8h1v1H10zM1 9h5v1H1zM7 9h4v1H7zM6 10h1v1H6z"/></svg><h3>2 · Read</h3><p>Read the mapped Williams chapters for the week. Use the glossary for terms you cannot define in one line.</p></div>
-      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 1h2v1H0zM3 1h8v1H3zM0 2h2v1H0zM0 4h2v1H0zM3 4h8v1H3zM0 5h2v1H0zM0 7h2v1H0zM3 7h7v1H3zM0 8h2v1H0zM0 10h2v1H0zM3 10h8v1H3zM0 11h2v1H0z"/></svg><h3>3 · Write</h3><p>Write answers against the timer before you look at the model answer. This is the skill the exam tests.</p></div>
-      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M1 1h10v1H1zM1 2h1v1H1zM10 2h1v1H10zM1 3h1v1H1zM8 3h1v1H8zM10 3h1v1H10zM1 4h1v1H1zM7 4h2v1H7zM10 4h1v1H10zM1 5h1v1H1zM6 5h2v1H6zM10 5h1v1H10zM1 6h1v1H1zM3 6h1v1H3zM5 6h2v1H5zM10 6h1v1H10zM1 7h1v1H1zM3 7h3v1H3zM10 7h1v1H10zM1 8h1v1H1zM4 8h1v1H4zM10 8h1v1H10zM1 9h1v1H1zM10 9h1v1H10zM1 10h10v1H1z"/></svg><h3>4 · Rate &amp; repeat</h3><p>Rate each answer honestly. Weak answers come back tomorrow and strong ones in a week, so revision stays spaced.</p></div>
-    </div>
+  <div class="page-body" id="today">
+    <p class="muted">Loading…</p>
+    <noscript><p class="note">This site needs JavaScript for your plan and flashcards. The <a href="exam.html">exam guide</a> and <a href="about.html">about page</a> work without it.</p></noscript>
   </div>
 </div>
 
@@ -73,12 +42,13 @@
   <div class="wrap foot-grid">
     <div class="foot-id">
       <div class="word">obg.prep</div>
-      <p class="small muted">Free, independent revision for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em>, 26th edition.</p>
-      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Model answers are original summaries. They do not replace the textbook or current national guidelines.</p>
+      <p class="small muted">Free, independent preparation for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em> 26e and <em>Williams Gynecology</em> 4e.</p>
+      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Notes, cards and model answers are original summaries. They do not replace the textbooks or current national guidelines.</p>
+      <p><button class="btn ghost small" type="button" data-feedback>Report an error or suggest a change</button></p>
     </div>
-    <div><div class="label">Study</div><ul class="foot-links"><li><a href="plan.html">Study plan</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="exam.html">Exam guide</a></li></ul></div>
-    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="glossary.html">Glossary</a></li><li><a href="chapters.html">Chapter map</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
-    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><a href="about.html#data">Your data &amp; backup</a></li></ul></div>
+    <div><div class="label">Study</div><ul class="foot-links"><li><a href="index.html">Today</a></li><li><a href="learn.html">Learn (both books)</a></li><li><a href="cards.html">Flashcards</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="plan.html">Study plan</a></li></ul></div>
+    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="predict.html">High-yield prediction</a></li><li><a href="updates.html">Guideline updates</a></li><li><a href="exam.html">Exam guide</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
+    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><button class="linkish" id="backupBtn" type="button">Back up my progress</button></li><li><a href="plan.html#data">Restore or move devices</a></li><li><a href="about.html#data">Your data</a></li></ul></div>
   </div>
 </footer>
 
@@ -86,16 +56,16 @@
   <div class="search-panel">
     <div class="search-head">
       <span class="label">[S]</span>
-      <input id="searchInput" type="search" placeholder="Search questions, answers, glossary, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <input id="searchInput" type="search" placeholder="Search notes, cards, questions, topics, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
       <button class="x" id="closeSearch" type="button" aria-label="Close search">ESC</button>
     </div>
     <div class="tabs" id="searchFilters">
-      <button data-k="" class="on">All</button><button data-k="Q">Questions</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
+      <button data-k="" class="on">All</button><button data-k="N">Notes</button><button data-k="T">Topics</button><button data-k="Q">Questions</button><button data-k="U">Updates</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
     </div>
     <ol class="search-results" id="searchResults" aria-live="polite"></ol>
   </div>
 </div>
-<script src="assets/js/app.js?v=895d8188" defer></script>
-<script src="assets/js/icons.js?v=895d8188" defer></script><script src="assets/js/home.js?v=895d8188" defer></script>
+<script src="assets/js/app.js?v=d0626381" defer></script>
+<script src="assets/js/icons.js?v=d0626381" defer></script><script src="assets/js/fsrs.js?v=d0626381" defer></script><script src="assets/js/planner.js?v=d0626381" defer></script><script src="assets/js/today.js?v=d0626381" defer></script>
 </body>
 </html>

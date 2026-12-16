@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>About, sources & method · obg.prep</title>
-<meta name="description" content="How obg.prep was built: sources, method, limitations, data and privacy.">
+<meta name="description" content="How obg.prep was built: sources, learning method, prediction model, limitations, data and privacy.">
 <meta name="theme-color" content="#f8f6f0">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/css/style.css?v=895d8188">
+<link rel="stylesheet" href="assets/css/style.css?v=d0626381">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -17,7 +17,7 @@
   <div class="wrap bar">
     <a class="logo" href="index.html" aria-label="obg.prep home"><svg viewBox="0 0 12 10" width="54" height="45" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--accent)" d="M2 0h2v1H2zM8 0h2v1H8zM1 1h4v1H1zM7 1h4v1H7zM0 2h12v4H0zM1 6h10v1H1zM2 7h8v1H2zM4 8h4v1H4zM5 9h2v1H5z"/><path fill="var(--paper)" d="M3 3h1v2H3zM8 3h1v2H8zM5 4h2v1H5z"/></svg></a>
     <nav class="nav" id="nav" aria-label="Main"><a href="index.html" data-key="H"><span class="k">[H]</span> Today</a><a href="learn.html" data-key="L"><span class="k">[L]</span> Learn</a><a href="cards.html" data-key="R"><span class="k">[R]</span> Cards</a><a href="practice.html" data-key="Q"><span class="k">[Q]</span> Questions</a><a href="predict.html" data-key="Y"><span class="k">[Y]</span> High-yield</a><a href="updates.html" data-key="U"><span class="k">[U]</span> Updates</a><a href="plan.html" data-key="P"><span class="k">[P]</span> Plan</a><button class="nav-search" type="button" id="openSearch"><span class="k">[S]</span> Search</button></nav>
-    <a class="cta" href="practice.html">Start practising <span aria-hidden="true">→</span></a>
+    <a class="cta" href="cards.html#due">Review cards <span aria-hidden="true">→</span></a>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -26,29 +26,57 @@
 <div class="page">
   <aside class="page-id">
     <h1 class="wordmark">about</h1>
-    <p>How this resource was built, what it can and cannot do, and where your data lives.</p>
+    <p>How this resource was built, the evidence behind the way it asks you to study, what it can and cannot do, and where your data lives.</p>
   </aside>
   <div class="page-body">
-    <h2 style="margin-top:0">Method</h2>
+    <nav class="tabs"><a href="#method" class="on">Method</a><a href="#learning">Why it works</a><a href="#predict">Prediction</a><a href="#limits">Limitations</a><a href="#data">Your data</a><a href="#feedback">Feedback</a></nav>
+
+    <h2 id="method" style="margin-top:0">How the content was built</h2>
     <ol>
-      <li><strong>Question research.</strong> NBEMS DNB OBG and Diploma OBG theory papers from 2016 to 2026 were traced through the NBEMS archive and their indexed text. Each question is tagged with its session and its source level (NBEMS paper / reported topic / high-yield practice).</li>
-      <li><strong>Model answers.</strong> Each answer is an original, exam-structured synthesis based on the relevant <em>Williams Obstetrics</em> 26e chapters, which are cited with every answer. Where the Indian exam expects national context (MoHFW programmes, the MTP Act, FOGSI practice), this is added and labelled, because Williams is a US text.</li>
-      <li><strong>Glossary and chapter map.</strong> The section structure of all 68 chapters was extracted with printed page numbers. The glossary definitions were written as short original definitions, and each is linked to its chapter(s).</li>
+      <li><strong>Both books mapped.</strong> Every chapter of <em>Williams Obstetrics</em> 26e (68 chapters) and <em>Williams Gynecology</em> 4e (46 chapters, including the surgical atlas) was broken into its headings and subheadings with page numbers. Each chapter page on <a href="learn.html">Learn</a> lists those headings as a checklist, so nothing in the book is skipped silently.</li>
+      <li><strong>Original notes and cards.</strong> Chapter notes and flashcards are written from scratch for this site, chapter and page cited. No sentence of either book is reproduced. A coverage check compares each chapter's notes against the book's headings and lists what is still missing (it is published in the repository as <code>docs/COVERAGE.md</code>).</li>
+      <li><strong>Past papers.</strong> NBEMS DNB OBG papers from April 2016 and NBEMS Diploma OBG papers from December 2023 were traced through the NBEMS archive and indexed copies. Each item is tagged with its session, paper, marks and topic, and its source level (official paper or reported topic).</li>
+      <li><strong>Indian context.</strong> Williams is a US text. Where the exam expects national guidance (MoHFW programmes, the MTP and PCPNDT Acts, FOGSI and ICMR guidance) it is added and labelled, with source and year.</li>
     </ol>
-    <h2>Limitations</h2>
+
+    <h2 id="learning">Why the site asks you to study this way</h2>
+    <div class="grid">
+      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M4 0h7v1H4zM4 1h1v1H4zM10 1h1v1H10zM2 2h7v1H2zM10 2h1v1H10zM2 3h1v1H2zM8 3h1v1H8zM10 3h1v1H10zM0 4h7v1H0zM8 4h1v1H8zM10 4h1v1H10zM0 5h1v1H0zM6 5h1v1H6zM8 5h1v1H8zM10 5h1v1H10zM0 6h1v1H0zM2 6h3v1H2zM6 6h1v1H6zM8 6h3v1H8zM0 7h1v1H0zM6 7h1v1H6zM8 7h1v1H8zM0 8h1v1H0zM2 8h2v1H2zM6 8h1v1H6zM8 8h1v1H8zM0 9h1v1H0zM6 9h3v1H6zM0 10h7v1H0z"/></svg><h3>Spaced retrieval</h3><p>Recalling a fact from memory, rather than re-reading it, roughly doubles long-term retention, and spacing those recalls out beats massing them (Roediger &amp; Karpicke 2006; Cepeda et al. 2006; Dunlosky et al. 2013). Flashcards are scheduled by <strong>FSRS-6</strong>, which predicts when each card will drop below 90% recall and shows it just before.</p></div>
+      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M9 0h2v1H9zM8 1h1v1H8zM11 1h1v1H11zM7 2h1v1H7zM10 2h1v1H10zM6 3h1v1H6zM9 3h1v1H9zM5 4h1v1H5zM8 4h1v1H8zM4 5h1v1H4zM7 5h1v1H7zM3 6h1v1H3zM6 6h1v1H6zM2 7h1v1H2zM5 7h1v1H5zM1 8h1v1H1zM4 8h1v1H4zM1 9h1v1H1zM3 9h1v1H3zM1 10h2v1H1zM0 11h11v1H0z"/></svg><h3>Pretest, then read</h3><p>Trying to answer a question before reading the chapter, even when you get it wrong, improves what you remember from the reading (Richland, Kornell &amp; Kao 2009). Each chapter opens with three quick questions for this reason.</p></div>
+      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M0 1h2v1H0zM3 1h8v1H3zM0 2h2v1H0zM0 4h2v1H0zM3 4h8v1H3zM0 5h2v1H0zM0 7h2v1H0zM3 7h7v1H3zM0 8h2v1H0zM0 10h2v1H0zM3 10h8v1H3zM0 11h2v1H0z"/></svg><h3>Outline drills</h3><p>A 5-minute drill (write only the headings of a model answer) practises the retrieval structure of a 10-mark answer without the 16 minutes a full answer takes. Full timed answers are still scheduled, fewer and further apart.</p></div>
+      <div><svg class="ico" viewBox="0 0 12 12" shape-rendering="crispEdges" aria-hidden="true"><path fill="currentColor" d="M3 1h6v1H3zM2 2h1v1H2zM9 2h1v1H9zM1 3h1v1H1zM5 3h1v1H5zM10 3h1v1H10zM1 4h1v1H1zM5 4h1v1H5zM10 4h1v1H10zM1 5h1v1H1zM5 5h1v1H5zM10 5h1v1H10zM1 6h1v1H1zM5 6h4v1H5zM10 6h1v1H10zM1 7h1v1H1zM10 7h1v1H10zM1 8h1v1H1zM10 8h1v1H10zM2 9h1v1H2zM9 9h1v1H9zM3 10h6v1H3z"/></svg><h3>Small daily blocks</h3><p>The Today page builds a session for whatever time you have, from 5 minutes up. Reviews come first because a missed review costs more than a missed new chapter.</p></div>
+    </div>
+
+    <h2 id="predict">How the high-yield prediction works</h2>
+    <p>Each past item is assigned to topics. For each paper, a topic's share of recent questions is estimated with older sessions down-weighted (half-weight after 4 years) and shrunk towards an even spread across the paper's topics, so a topic asked once is not over-trusted. The chance a topic appears in your exam combines its shares across the papers. The diploma has far fewer past papers, so its estimate borrows strength from the matching DNB papers. Details, assumptions and caveats are on the <a href="predict.html">high-yield page</a>. A prediction is a way to order revision, not a reason to skip anything.</p>
+
+    <h2 id="limits">Limitations</h2>
     <ul>
-      <li>Model answers are revision aids, not clinical guidelines. Drug doses and thresholds follow Williams 26e (2022) and may differ from later guidance. Check current national protocols.</li>
-      <li>Gynaecology (Paper 3) is largely outside the scope of <em>Williams Obstetrics</em>. Gynaecology answers here are brief outlines and say so; read a gynaecology textbook for those.</li>
-      <li>Reported-topic questions may differ in wording from the original paper. Use the NBEMS archive to check.</li>
-      <li>This site contains no text reproduced from the textbook. Read the book itself for full detail, figures and tables.</li>
+      <li>Notes, cards and model answers are revision aids, not clinical guidelines. Doses and thresholds follow the books (Williams Obstetrics 2022, Williams Gynecology 2020) unless an update on the <a href="updates.html">updates page</a> says otherwise. Check current national protocols.</li>
+      <li>Chapter notes are being written in order of exam yield. Where a chapter has no notes yet, its page shows the book's headings and the past questions, and the coverage report says so.</li>
+      <li>The past-paper record is incomplete, and reported topics may differ in wording from the original paper. Use the NBEMS archive to check.</li>
     </ul>
+
     <h2 id="data">Your data</h2>
-    <p>Everything you write, every rating and every ticked task is stored only in your browser (<code>localStorage</code>). Nothing is sent anywhere, there is no account and no tracking. Clearing site data or changing browser or phone erases your progress, so use <strong>Practice → Export my answers</strong> to keep a copy.</p>
-    <p><button class="btn ghost" type="button" onclick="if(confirm('Erase all your answers, ratings and plan progress on this device?')){Object.keys(localStorage).filter(k=>k.startsWith('obg:')).forEach(k=>localStorage.removeItem(k));location.reload()}">Erase my progress on this device</button></p>
+    <p>Everything you do (your plan, flashcard history, answers and ticks) is stored only in this browser (<code>localStorage</code>). Nothing is sent anywhere, there is no account and no tracking. Clearing site data or changing phone erases your progress, so <strong>download a backup</strong> now and then (footer → Back up my progress) and restore it on the new device from the <a href="plan.html#data">plan page</a>.</p>
     <h2>Offline use</h2>
-    <p>After your first visit the whole site (questions, answers, glossary and search) is cached and works without a connection. On a phone, use “Add to Home Screen” to open it like an app.</p>
+    <p>After your first visit the site is cached and works without a connection. On a phone, use “Add to Home Screen” to open it like an app.</p>
+
+    <h2 id="feedback">Feedback</h2>
+    <p>Found an error, or want something changed? Use <button class="linkish" type="button" data-feedback>Report or suggest</button>. Every report is read, and corrections are logged in the repository with their reason.</p>
+
     <h2>Copyright</h2>
-    <p><em>Williams Obstetrics</em> is © McGraw Hill. Chapter titles and page numbers are cited for reference. All explanatory text on this site is original. Past question papers are published by NBEMS.</p>
+    <p><em>Williams Obstetrics</em> and <em>Williams Gynecology</em> are © McGraw Hill. Chapter titles, headings and page numbers are cited for reference only. All explanatory text on this site is original. Past question papers are published by NBEMS.</p>
+
+    <h2>Sources for the learning method</h2>
+    <ol class="small">
+      <li>Roediger HL, Karpicke JD. Test-enhanced learning. <em>Psychol Sci</em> 2006;17:249–55.</li>
+      <li>Cepeda NJ, Pashler H, Vul E, Wixted JT, Rohrer D. Distributed practice in verbal recall tasks. <em>Psychol Bull</em> 2006;132:354–80.</li>
+      <li>Dunlosky J, Rawson KA, Marsh EJ, Nathan MJ, Willingham DT. Improving students' learning with effective learning techniques. <em>Psychol Sci Public Interest</em> 2013;14:4–58.</li>
+      <li>Larsen DP, Butler AC, Roediger HL. Test-enhanced learning in medical education. <em>Med Educ</em> 2008;42:959–66.</li>
+      <li>Richland LE, Kornell N, Kao LS. The pretesting effect. <em>J Exp Psychol Appl</em> 2009;15:243–57.</li>
+      <li>Ye J, Su J, Cao Y. A stochastic shortest path algorithm for optimizing spaced repetition scheduling. <em>KDD</em> 2022. FSRS: <a href="https://github.com/open-spaced-repetition" rel="noopener">open-spaced-repetition</a>.</li>
+    </ol>
   </div>
 </div>
 
@@ -58,12 +86,13 @@
   <div class="wrap foot-grid">
     <div class="foot-id">
       <div class="word">obg.prep</div>
-      <p class="small muted">Free, independent revision for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em>, 26th edition.</p>
-      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Model answers are original summaries. They do not replace the textbook or current national guidelines.</p>
+      <p class="small muted">Free, independent preparation for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em> 26e and <em>Williams Gynecology</em> 4e.</p>
+      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Notes, cards and model answers are original summaries. They do not replace the textbooks or current national guidelines.</p>
+      <p><button class="btn ghost small" type="button" data-feedback>Report an error or suggest a change</button></p>
     </div>
-    <div><div class="label">Study</div><ul class="foot-links"><li><a href="plan.html">Study plan</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="exam.html">Exam guide</a></li></ul></div>
-    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="glossary.html">Glossary</a></li><li><a href="chapters.html">Chapter map</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
-    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><a href="about.html#data">Your data &amp; backup</a></li></ul></div>
+    <div><div class="label">Study</div><ul class="foot-links"><li><a href="index.html">Today</a></li><li><a href="learn.html">Learn (both books)</a></li><li><a href="cards.html">Flashcards</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="plan.html">Study plan</a></li></ul></div>
+    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="predict.html">High-yield prediction</a></li><li><a href="updates.html">Guideline updates</a></li><li><a href="exam.html">Exam guide</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
+    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><button class="linkish" id="backupBtn" type="button">Back up my progress</button></li><li><a href="plan.html#data">Restore or move devices</a></li><li><a href="about.html#data">Your data</a></li></ul></div>
   </div>
 </footer>
 
@@ -71,16 +100,16 @@
   <div class="search-panel">
     <div class="search-head">
       <span class="label">[S]</span>
-      <input id="searchInput" type="search" placeholder="Search questions, answers, glossary, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <input id="searchInput" type="search" placeholder="Search notes, cards, questions, topics, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
       <button class="x" id="closeSearch" type="button" aria-label="Close search">ESC</button>
     </div>
     <div class="tabs" id="searchFilters">
-      <button data-k="" class="on">All</button><button data-k="Q">Questions</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
+      <button data-k="" class="on">All</button><button data-k="N">Notes</button><button data-k="T">Topics</button><button data-k="Q">Questions</button><button data-k="U">Updates</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
     </div>
     <ol class="search-results" id="searchResults" aria-live="polite"></ol>
   </div>
 </div>
-<script src="assets/js/app.js?v=895d8188" defer></script>
-<script src="assets/js/icons.js?v=895d8188" defer></script>
+<script src="assets/js/app.js?v=d0626381" defer></script>
+<script src="assets/js/icons.js?v=d0626381" defer></script>
 </body>
 </html>

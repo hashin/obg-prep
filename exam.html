@@ -8,7 +8,7 @@
 <meta name="theme-color" content="#f8f6f0">
 <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
 <link rel="manifest" href="manifest.webmanifest">
-<link rel="stylesheet" href="assets/css/style.css?v=895d8188">
+<link rel="stylesheet" href="assets/css/style.css?v=d0626381">
 <script>try{var t=localStorage.getItem('theme');if(t)document.documentElement.dataset.theme=t}catch(e){}</script>
 </head>
 <body>
@@ -17,7 +17,7 @@
   <div class="wrap bar">
     <a class="logo" href="index.html" aria-label="obg.prep home"><svg viewBox="0 0 12 10" width="54" height="45" shape-rendering="crispEdges" aria-hidden="true"><path fill="var(--accent)" d="M2 0h2v1H2zM8 0h2v1H8zM1 1h4v1H1zM7 1h4v1H7zM0 2h12v4H0zM1 6h10v1H1zM2 7h8v1H2zM4 8h4v1H4zM5 9h2v1H5z"/><path fill="var(--paper)" d="M3 3h1v2H3zM8 3h1v2H8zM5 4h2v1H5z"/></svg></a>
     <nav class="nav" id="nav" aria-label="Main"><a href="index.html" data-key="H"><span class="k">[H]</span> Today</a><a href="learn.html" data-key="L"><span class="k">[L]</span> Learn</a><a href="cards.html" data-key="R"><span class="k">[R]</span> Cards</a><a href="practice.html" data-key="Q"><span class="k">[Q]</span> Questions</a><a href="predict.html" data-key="Y"><span class="k">[Y]</span> High-yield</a><a href="updates.html" data-key="U"><span class="k">[U]</span> Updates</a><a href="plan.html" data-key="P"><span class="k">[P]</span> Plan</a><button class="nav-search" type="button" id="openSearch"><span class="k">[S]</span> Search</button></nav>
-    <a class="cta" href="practice.html">Start practising <span aria-hidden="true">→</span></a>
+    <a class="cta" href="cards.html#due">Review cards <span aria-hidden="true">→</span></a>
     <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><span></span><span></span><span></span></button>
   </div>
 </header>
@@ -30,7 +30,7 @@
     <span class="label">Sources listed at the end of this page</span>
   </aside>
   <div class="page-body">
-    <nav class="tabs"><a href="#pattern" class="on">Pattern</a><a href="#themes">Themes</a><a href="#writing">Answer writing</a><a href="#papers">Papers</a><a href="#sources">Sources</a></nav>
+    <nav class="tabs"><a href="#pattern" class="on">Pattern</a><a href="#map">Book → paper map</a><a href="#themes">Themes</a><a href="#writing">Answer writing</a><a href="#papers">Papers</a><a href="#sources">Sources</a></nav>
 
     <h2 id="pattern">Two examinations, one board</h2>
     <p>The <strong>National Board of Examinations in Medical Sciences (NBEMS)</strong> runs both. The <strong>DNB (Obstetrics &amp; Gynaecology)</strong> is the 3-year broad-specialty postgraduate qualification. The <strong>NBEMS Diploma in Obstetrics &amp; Gynaecology</strong> is the 2-year post-MBBS diploma; this site calls it the <strong>DGO</strong>, the traditional name for the diploma. NBEMS held the first diploma final theory examination in December 2023. Both are subjective, short-essay examinations, followed by a practical/clinical examination for candidates who clear theory.</p>
@@ -48,6 +48,17 @@
         <tr><td>Mode</td><td colspan="2">Answers are written by hand and the scripts scanned for on-screen marking. Write legibly, use headings, and number each sub-part.</td></tr>
       </tbody></table></div>
     <aside class="note warn"><p><strong>Always confirm with the current NBEMS information bulletin.</strong> Paper titles, pass rules and timings can change between sessions. The table above comes from the NBEMS DNB OBG curriculum and from published reports of the diploma pattern (sources below).</p></aside>
+
+    <h2 id="map">Which book feeds which paper</h2>
+    <p>Neither exam follows a book. Each paper draws on both: obstetric physiology and gynaecological anatomy both sit in Paper 1, and contraception appears in gynaecology and in recent-advances papers. Every topic on this site is tagged with the papers it has been asked in, and the <a href="predict.html">high-yield page</a> shows the share per paper.</p>
+    <div class="tw"><table>
+      <thead><tr><th>Paper</th><th>Mostly from</th><th>Also from</th></tr></thead>
+      <tbody>
+        <tr><td>DNB P1 · DGO P1</td><td>Obs sections 2–3 (anatomy, placenta, physiology, embryology), Gyn sections 1 and 4 (anatomy, reproductive endocrinology)</td><td>Genetics and teratology (Obs 16–17), pharmacology, research methods; DGO P1 adds national programmes</td></tr>
+        <tr><td>DNB P2 · DGO P2</td><td>Obs sections 4–12 (antepartum, intrapartum, puerperium, newborn, complications, medical disorders)</td><td>Gyn 33–34 (cervical screening in pregnancy), Gyn 7 (ectopic), Gyn 6 (early loss)</td></tr>
+        <tr><td>DNB P3 · DGO P3</td><td>Gyn sections 1–3 and 5 (benign gynaecology, urogynaecology, oncology), Gyn atlas (operative steps)</td><td>Contraception (Gyn 5), Obs 38 (family planning)</td></tr>
+        <tr><td>DNB P4</td><td>Recent advances: the <a href="updates.html">updates feed</a>, ART (Gyn 20), minimally invasive surgery (Gyn 41–42), fetal therapy (Obs 19)</td><td>Ethics, law (MTP and PCPNDT Acts), audits and quality, related specialties</td></tr>
+      </tbody></table></div>
 
     <h3>Time budget per question</h3>
     <div class="bars">
@@ -85,6 +96,7 @@
       <li>NBEMS question-paper archive. <a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">natboard.edu.in/dnb_old_qp</a>, e.g. DNB OBG Paper 2, December 2021; Paper 2, October 2024; Paper 1, May 2024; Diploma OBG Paper 1, June 2024; April 2016 Papers I–II.</li>
       <li>NBEMS Information Bulletins, DNB Final and NBEMS Diploma Final (current session). <a href="https://nbe.edu.in" rel="noopener">nbe.edu.in</a></li>
       <li>Cunningham FG, Leveno KJ, Dashe JS, Hoffman BL, Spong CY, Casey BM. <em>Williams Obstetrics</em>, 26th ed. New York: McGraw Hill; 2022.</li>
+      <li>Hoffman BL, Schorge JO, Halvorson LM, Hamid CA, Corton MM, Schaffer JI. <em>Williams Gynecology</em>, 4th ed. New York: McGraw Hill; 2020.</li>
     </ol>
   </div>
 </div>
@@ -95,12 +107,13 @@
   <div class="wrap foot-grid">
     <div class="foot-id">
       <div class="word">obg.prep</div>
-      <p class="small muted">Free, independent revision for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em>, 26th edition.</p>
-      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Model answers are original summaries. They do not replace the textbook or current national guidelines.</p>
+      <p class="small muted">Free, independent preparation for the NBEMS DGO and DNB Obstetrics &amp; Gynaecology theory papers, keyed to <em>Williams Obstetrics</em> 26e and <em>Williams Gynecology</em> 4e.</p>
+      <p class="tiny muted">Not affiliated with NBEMS or McGraw Hill. Notes, cards and model answers are original summaries. They do not replace the textbooks or current national guidelines.</p>
+      <p><button class="btn ghost small" type="button" data-feedback>Report an error or suggest a change</button></p>
     </div>
-    <div><div class="label">Study</div><ul class="foot-links"><li><a href="plan.html">Study plan</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="exam.html">Exam guide</a></li></ul></div>
-    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="glossary.html">Glossary</a></li><li><a href="chapters.html">Chapter map</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
-    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><a href="about.html#data">Your data &amp; backup</a></li></ul></div>
+    <div><div class="label">Study</div><ul class="foot-links"><li><a href="index.html">Today</a></li><li><a href="learn.html">Learn (both books)</a></li><li><a href="cards.html">Flashcards</a></li><li><a href="practice.html">Question bank</a></li><li><a href="practice.html#mock">Mock paper</a></li><li><a href="plan.html">Study plan</a></li></ul></div>
+    <div><div class="label">Reference</div><ul class="foot-links"><li><a href="predict.html">High-yield prediction</a></li><li><a href="updates.html">Guideline updates</a></li><li><a href="exam.html">Exam guide</a></li><li><a href="glossary.html">Glossary</a></li><li><a href="about.html">Sources &amp; method</a></li><li><a href="https://natboard.edu.in/dnb_old_qp" rel="noopener">NBEMS papers ↗</a></li></ul></div>
+    <div><div class="label">Settings</div><ul class="foot-links"><li><button class="linkish" id="themeBtn" type="button">Toggle dark mode</button></li><li><button class="linkish" id="kbdBtn" type="button">Keyboard shortcuts</button></li><li><button class="linkish" id="backupBtn" type="button">Back up my progress</button></li><li><a href="plan.html#data">Restore or move devices</a></li><li><a href="about.html#data">Your data</a></li></ul></div>
   </div>
 </footer>
 
@@ -108,16 +121,16 @@
   <div class="search-panel">
     <div class="search-head">
       <span class="label">[S]</span>
-      <input id="searchInput" type="search" placeholder="Search questions, answers, glossary, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
+      <input id="searchInput" type="search" placeholder="Search notes, cards, questions, topics, book sections…" autocomplete="off" spellcheck="false" aria-label="Search">
       <button class="x" id="closeSearch" type="button" aria-label="Close search">ESC</button>
     </div>
     <div class="tabs" id="searchFilters">
-      <button data-k="" class="on">All</button><button data-k="Q">Questions</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
+      <button data-k="" class="on">All</button><button data-k="N">Notes</button><button data-k="T">Topics</button><button data-k="Q">Questions</button><button data-k="U">Updates</button><button data-k="G">Glossary</button><button data-k="C">Chapters</button><button data-k="S">Sections</button>
     </div>
     <ol class="search-results" id="searchResults" aria-live="polite"></ol>
   </div>
 </div>
-<script src="assets/js/app.js?v=895d8188" defer></script>
-<script src="assets/js/icons.js?v=895d8188" defer></script><script src="assets/js/exam.js?v=895d8188" defer></script>
+<script src="assets/js/app.js?v=d0626381" defer></script>
+<script src="assets/js/icons.js?v=d0626381" defer></script><script src="assets/js/exam.js?v=d0626381" defer></script>
 </body>
 </html>
