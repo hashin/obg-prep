@@ -6,14 +6,14 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 9 of 114 · **flashcards:** 611 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
+**Chapters with notes:** 10 of 114 · **flashcards:** 707 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
 
 ## Williams Obstetrics 26th edition (2022)
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
 | 1 | Overview of Obstetrics | — |  |  | 0% | 7/5 |
-| 2 | Maternal Anatomy | — |  |  | 0% | 5/2 |
+| 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 5/2 |
 | 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 33/24 |
 | 4 | Maternal Physiology | — |  |  | 0% | 9/3 |
 | 5 | Implantation and Placental Development | — |  |  | 0% | 41/35 |
