@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 10 of 114 · **flashcards:** 707 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
+**Chapters with notes:** 11 of 114 · **flashcards:** 812 · **questions:** 64 · **past-question items:** 151 · **updates:** 24
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -106,7 +106,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 19 | Anatomic Disorders | — |  |  | 0% | 19/9 |
 | 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 13/2 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/11 |
-| 22 | Menopause and the Mature Woman | — |  |  | 0% | 5/12 |
+| 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 5/12 |
 | 23 | Urinary Incontinence | — |  |  | 0% | 21/28 |
 | 24 | Pelvic Organ Prolapse | — |  |  | 0% | 32/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/22 |
