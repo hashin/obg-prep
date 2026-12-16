@@ -5,6 +5,7 @@ source: nbems
 sessions: DNB Oct 2024 P2
 area: Obstetrics
 topic: Preeclampsia with severe features
+topics: preeclampsia-mgmt
 chapters: 40, 41
 marks: 10
 q: Discuss the management of a 28-year-old primigravida at 33 weeks of gestation with BP 150/110 mmHg.
@@ -54,6 +55,7 @@ source: reported
 sessions: DNB Dec 2025 P2 (MgSO4)
 area: Obstetrics
 topic: Eclampsia and magnesium sulphate
+topics: preeclampsia-mgmt
 chapters: 41
 marks: 10
 q: Discuss the management of eclampsia. Describe the role of magnesium sulphate in obstetrics.
@@ -98,6 +100,7 @@ paper: 1
 source: theme
 area: Basic sciences
 topic: Pathogenesis and prediction of preeclampsia
+topics: preeclampsia-path
 chapters: 40
 marks: 10
 q: Discuss the pathogenesis of preeclampsia. Add a note on its prediction and prevention.
@@ -141,6 +144,7 @@ paper: 2
 source: theme
 area: Obstetrics
 topic: HELLP syndrome
+topics: preeclampsia-mgmt, liver
 chapters: 40, 41, 58
 marks: 10
 q: Discuss the diagnosis and management of HELLP syndrome. How will you differentiate it from acute fatty liver of pregnancy?
@@ -194,6 +198,7 @@ source: nbems
 sessions: DNB Dec 2021 P2 Q7
 area: Haemorrhage
 topic: Placenta previa and antepartum haemorrhage
+topics: placenta-previa
 chapters: 43, 14
 marks: 2+2+6
 q: a) Discuss the etiology and classification of placenta previa. / b) Discuss the management of a third gravida with painless bleeding at 32 weeks of gestation.
@@ -254,6 +259,7 @@ source: reported
 sessions: DNB Apr 2023 P2
 area: Haemorrhage
 topic: Placental abruption
+topics: abruption
 chapters: 43, 44
 marks: 10
 q: Define antepartum haemorrhage. Enumerate its causes. Discuss the management of a primigravida with abruptio placentae at 32 weeks.
@@ -302,6 +308,7 @@ source: nbems
 sessions: DNB Dec 2021 P2
 area: Haemorrhage
 topic: Postpartum haemorrhage
+topics: pph
 chapters: 42, 44, 27
 marks: 10
 q: Define postpartum haemorrhage. Discuss the prevention of PPH and the stepwise management of atonic PPH.
@@ -358,6 +365,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Haemorrhage
 topic: Placenta accreta spectrum
+topics: pas
 chapters: 43, 30
 marks: 10
 q: Discuss the risk factors, diagnosis and management of morbidly adherent placenta (placenta accreta spectrum).
@@ -413,6 +421,7 @@ paper: 2
 source: theme
 area: Haemorrhage
 topic: Acute uterine inversion
+topics: obstetric-emergencies, pph
 chapters: 42
 marks: 10
 q: Discuss the causes, clinical features and management of acute puerperal inversion of the uterus.
@@ -451,6 +460,7 @@ paper: 1
 source: theme
 area: Haemorrhage
 topic: Disseminated intravascular coagulation in obstetrics
+topics: transfusion-dic
 chapters: 44, 4
 marks: 10
 q: Discuss the obstetric causes, diagnosis and management of disseminated intravascular coagulation. Add a note on blood component therapy.

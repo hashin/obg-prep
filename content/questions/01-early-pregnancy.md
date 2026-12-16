@@ -5,7 +5,8 @@ source: nbems
 sessions: DNB Oct 2024 P2 Q1
 area: Obstetrics
 topic: Ectopic pregnancy
-chapters: 12, 10
+topics: ectopic
+chapters: 12, 10, G7
 marks: 4+6
 q: a) Discuss the diagnosis of unruptured ectopic pregnancy. / b) A 30-year-old G2P0+1 is 11 days overdue (past her expected period) and asymptomatic. Transvaginal sonography shows endometrial thickness 8 mm and serum β-hCG is 836 IU/L. How will you manage her?
 ---
@@ -53,7 +54,8 @@ source: reported
 sessions: DNB Jun 2025 P2
 area: Obstetrics
 topic: Gestational trophoblastic disease
-chapters: 13
+topics: gtd, ectopic
+chapters: 13, 12, G37, G7
 marks: 10
 q: Classify gestational trophoblastic disease. Discuss the management and follow-up of a complete hydatidiform mole.
 ---
@@ -96,7 +98,8 @@ paper: 2
 source: theme
 area: Obstetrics
 topic: Ectopic pregnancy
-chapters: 12
+topics: ectopic
+chapters: 12, G7
 marks: 10
 q: Discuss the medical management of tubal ectopic pregnancy. Add a note on the management of a caesarean scar pregnancy.
 ---
@@ -133,6 +136,7 @@ source: nbems
 sessions: DNB Apr 2016 P2; DNB Oct 2024 P2 (cerclage)
 area: Obstetrics
 topic: Cervical insufficiency and cerclage
+topics: cervical-insufficiency
 chapters: 11, 45
 marks: 10
 q: Define cervical incompetence (insufficiency). Discuss its diagnosis and the indications and techniques of cervical cerclage.
@@ -177,7 +181,8 @@ source: nbems
 sessions: DNB Apr 2016 P1; DNB May 2024 P2 (APS in recurrent abortion)
 area: Obstetrics
 topic: Recurrent pregnancy loss and antiphospholipid syndrome
-chapters: 11, 62
+topics: rpl, autoimmune
+chapters: 11, 62, G6
 marks: 10
 q: Define recurrent pregnancy loss. Outline its evaluation. Discuss the role and management of antiphospholipid syndrome in recurrent abortion.
 ---
@@ -215,7 +220,8 @@ source: nbems
 sessions: DNB Dec 2021 P2
 area: Obstetrics
 topic: Medical methods of abortion
-chapters: 11
+topics: abortion-care
+chapters: 11, G6
 marks: 10
 q: Discuss medical methods of first-trimester abortion: drugs, regimens, follow-up and complications.
 ---
@@ -258,7 +264,8 @@ source: nbems
 sessions: Diploma Dec 2023 P3
 area: Social obstetrics
 topic: MTP Act and its 2021 amendment
-chapters: 11
+topics: reproductive-law, abortion-care
+chapters: 11, G6
 marks: 10
 q: Describe the salient features of the Medical Termination of Pregnancy (Amendment) Act, 2021.
 ---
@@ -298,6 +305,7 @@ paper: 2
 source: theme
 area: Medical disorders
 topic: Hyperemesis gravidarum
+topics: hyperemesis
 chapters: 57, 61
 marks: 10
 q: Define hyperemesis gravidarum. Discuss its evaluation and management.

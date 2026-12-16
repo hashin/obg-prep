@@ -72,6 +72,7 @@ pas | HEM | Placenta accreta spectrum | 2 | 2,4 | 43 |
 pph | HEM | Postpartum haemorrhage: prevention, diagnosis and management | 2 | 1,2,4 | 42,44 |
 transfusion-dic | HEM | Blood transfusion, massive haemorrhage and DIC | 2 | 2,4 | 42,44 |
 maternal-collapse | MED | Maternal collapse, critical care, resuscitation and trauma | 2 | 2,4 | 50 |
+surgery-imaging-pregnancy | MED | Non-obstetric surgery, laparoscopy and radiation/imaging safety in pregnancy | 1,2 | 1,2,4 | 49 |
 preeclampsia-path | HTN | Preeclampsia: pathogenesis, prediction and prevention | 1,2 | 1,2,4 | 40 |
 preeclampsia-mgmt | HTN | Preeclampsia, eclampsia and HELLP: management | 2 | 2 | 41 |
 chronic-htn | HTN | Chronic hypertension in pregnancy | 2 | 2 | 53 |

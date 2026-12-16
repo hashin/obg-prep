@@ -5,6 +5,7 @@ source: nbems
 sessions: DNB Dec 2021 P2 Q1
 area: Labour
 topic: WHO Labour Care Guide
+topics: normal-labour, intrapartum-monitoring
 chapters: 22, 23
 marks: 5+5
 q: a) What is the WHO Labour Care Guide? / b) How does it differ from the modified WHO partograph?
@@ -47,6 +48,7 @@ paper: 2
 source: theme
 area: Labour
 topic: Mechanism of labour
+topics: normal-labour, pelvis-anatomy
 chapters: 22, 2
 marks: 10
 q: Describe the mechanism of normal labour in occipito-anterior position. Add a note on persistent occiput posterior position.
@@ -80,6 +82,7 @@ source: nbems
 sessions: DNB Dec 2021 P2
 area: Labour
 topic: Induction of labour
+topics: induction
 chapters: 26
 marks: 10
 q: What are the indications for induction of labour? Discuss the methods of cervical ripening and the complications of induction.
@@ -136,6 +139,7 @@ source: reported
 sessions: DNB Apr 2023 P2
 area: Labour
 topic: Shoulder dystocia
+topics: shoulder-dystocia
 chapters: 27
 marks: 10
 q: Define shoulder dystocia. Enumerate its risk factors and describe its management.
@@ -178,6 +182,7 @@ source: nbems
 sessions: DNB Oct 2024 P2
 area: Labour
 topic: Operative vaginal delivery
+topics: operative-vaginal
 chapters: 29
 marks: 10
 q: Enumerate the prerequisites for forceps delivery. Discuss the causes and management of failed forceps.
@@ -226,6 +231,7 @@ source: reported
 sessions: DNB Dec 2025 P2
 area: Labour
 topic: Breech presentation
+topics: breech, malpresentation
 chapters: 28
 marks: 10
 q: Discuss the selection criteria for vaginal breech delivery and describe the technique of assisted breech delivery. Add a note on external cephalic version.
@@ -270,6 +276,7 @@ source: nbems
 sessions: DNB Dec 2021 P2
 area: Labour
 topic: Trial of labour after caesarean (TOLAC / VBAC)
+topics: prior-caesarean, breech
 chapters: 31, 28
 marks: 10
 q: A woman with one previous lower segment caesarean section done for breech presentation presents in spontaneous labour at term with a cephalic fetus. How will you manage her?
@@ -307,6 +314,7 @@ source: nbems
 sessions: DNB Apr 2016 P1
 area: Labour
 topic: Trial of labour after caesarean (TOLAC / VBAC)
+topics: prior-caesarean
 chapters: 31
 marks: 10
 q: Discuss the factors predicting success of a trial of labour after caesarean (TOLAC) and the risks of uterine rupture.
@@ -352,6 +360,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Labour
 topic: Electronic fetal monitoring (CTG)
+topics: intrapartum-monitoring, fetal-surveillance
 chapters: 24, 20
 marks: 10
 q: What are the indications for intrapartum electronic fetal monitoring? Describe the interpretation of the cardiotocograph and management of an abnormal tracing.
@@ -400,7 +409,8 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Labour
 topic: Anal sphincter complex and obstetric anal sphincter injury
-chapters: 2, 27
+topics: perineal-trauma, pelvic-floor-anatomy
+chapters: 2, 27, G25
 marks: 4+6
 q: a) Describe the structure and function of the anal sphincter complex. / b) What are the risk factors for anorectal injury during delivery? How is it repaired?
 ---
@@ -445,6 +455,7 @@ paper: 2
 source: theme
 area: Labour
 topic: Umbilical cord prolapse
+topics: obstetric-emergencies
 chapters: 23
 marks: 10
 q: Discuss the risk factors, diagnosis and management of umbilical cord prolapse.

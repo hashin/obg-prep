@@ -5,6 +5,7 @@ source: reported
 sessions: DNB Dec 2025 P2
 area: Medical disorders
 topic: Peripartum cardiomyopathy
+topics: heart-disease
 chapters: 52
 marks: 10
 q: Define peripartum cardiomyopathy. Discuss its risk factors, diagnosis and management.
@@ -61,6 +62,7 @@ source: nbems
 sessions: DNB Dec 2021 P2; DNB Apr 2016 P2; DNB Dec 2025 P2 (reported)
 area: Medical disorders
 topic: HIV in pregnancy: PPTCT
+topics: hiv-emtct
 chapters: 68
 marks: 10
 q: A woman is found to be HIV-positive at 12 weeks of pregnancy. Outline her management, including prevention of parent-to-child transmission.
@@ -100,6 +102,7 @@ source: reported
 sessions: DNB Apr 2023 P1
 area: Medical disorders
 topic: Gestational diabetes: screening and management
+topics: diabetes
 chapters: 60
 marks: 10
 q: Discuss the screening and diagnosis of gestational diabetes mellitus with special reference to Indian guidelines. Outline management.
@@ -146,6 +149,7 @@ source: nbems
 sessions: DNB Dec 2021 P2
 area: Medical disorders
 topic: Thyroid disorders in pregnancy
+topics: thyroid
 chapters: 61, 4
 marks: 10
 q: Describe the physiological changes in thyroid function during pregnancy. Discuss the diagnosis and management of hypothyroidism and hyperthyroidism in pregnancy.
@@ -191,6 +195,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Medical disorders
 topic: Intrahepatic cholestasis of pregnancy
+topics: liver
 chapters: 58
 marks: 10
 q: Discuss the pathogenesis, diagnosis, fetal risks and management of intrahepatic cholestasis of pregnancy.
@@ -236,6 +241,7 @@ source: reported
 sessions: DNB May 2024 P1
 area: Medical disorders
 topic: Venous thromboembolism: risk assessment and prophylaxis
+topics: vte
 chapters: 55, 36
 marks: 10
 q: Enumerate the risk factors for postpartum venous thromboembolism. How will you assess risk and provide thromboprophylaxis? Outline the management of deep vein thrombosis in pregnancy.
@@ -281,6 +287,7 @@ paper: 2
 source: theme
 area: Medical disorders
 topic: Heart disease in pregnancy (rheumatic mitral stenosis)
+topics: heart-disease
 chapters: 52, 4
 marks: 10
 q: A 24-year-old primigravida at 28 weeks has rheumatic mitral stenosis (NYHA class II). Discuss the management during pregnancy, labour and the puerperium.
@@ -326,6 +333,7 @@ paper: 2
 source: theme
 area: Medical disorders
 topic: Anaemia in pregnancy (India)
+topics: anaemia
 chapters: 59, 4
 marks: 10
 q: Classify anaemia in pregnancy. Discuss the diagnosis and management of iron-deficiency anaemia, including the Anemia Mukt Bharat strategy.

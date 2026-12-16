@@ -1,11 +1,9 @@
 // Service worker: makes the site work offline and load instantly on repeat visits.
 // The cache name changes on each build, so students get fresh content after an update.
+// The CORE list is filled in by tools/build.py. Chapter notes (data/notes/*.json) are cached
+// as they are opened, so a student can pre-load everything from the Learn page for offline use.
 const CACHE = 'obgprep-{{v}}';
-const CORE = ['./', 'index.html', 'exam.html', 'plan.html', 'practice.html', 'glossary.html',
-  'chapters.html', 'about.html', 'assets/css/style.css', 'assets/js/app.js', 'assets/js/practice.js',
-  'assets/js/glossary.js', 'assets/js/chapters.js', 'assets/js/plan.js', 'assets/js/home.js', 'assets/js/exam.js',
-  'assets/js/icons.js', 'assets/icon.svg', 'manifest.webmanifest',
-  'data/questions.json', 'data/glossary.json', 'data/chapters.json', 'data/plan.json', 'data/search.json'];
+const CORE = {{core}};
 
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(CORE)).then(() => self.skipWaiting()));

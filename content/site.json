@@ -12,11 +12,12 @@
   "prediction": {
     "_help": "Parameters of the high-yield model. See docs/PREDICTION.md before changing.",
     "half_life_years": 4,
-    "prior_strength_dnb": 25,
-    "prior_strength_dgo": 40,
-    "tier_a": 0.40,
-    "tier_b": 0.20,
-    "momentum_years": 3
+    "prior_strength_dnb": 12,
+    "prior_strength_dgo": 12,
+    "tier_a": 0.4,
+    "tier_b": 0.2,
+    "momentum_years": 3,
+    "momentum_factor_note": "topics with an update in the last momentum_years get their per-paper share multiplied by 1.25"
   },
   "exams": {
     "DGO": {
@@ -29,7 +30,10 @@
         "2": "Obstetrics including neonatology",
         "3": "Gynaecology including contraception"
       },
-      "exam_months": [6, 12]
+      "exam_months": [
+        6,
+        12
+      ]
     },
     "DNB": {
       "name": "DNB Obstetrics & Gynaecology",
@@ -42,7 +46,10 @@
         "3": "Gynaecology including gynaecological pathology and operative gynaecology",
         "4": "Recent advances and related disciplines"
       },
-      "exam_months": [6, 12]
+      "exam_months": [
+        6,
+        12
+      ]
     }
   }
 }

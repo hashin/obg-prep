@@ -5,6 +5,7 @@ source: nbems
 sessions: DNB Oct 2024 P2
 area: Fetal medicine
 topic: Rh isoimmunisation
+topics: alloimmunisation
 chapters: 18
 marks: 10
 q: Discuss the management of an Rh-negative pregnant woman: (a) non-immunised; (b) immunised (alloimmunised) with rising anti-D titres.
@@ -41,6 +42,7 @@ source: reported
 sessions: DNB Jun 2025 P2
 area: Fetal medicine
 topic: Non-immune hydrops fetalis
+topics: hydrops
 chapters: 18
 marks: 10
 q: Define non-immune hydrops fetalis. Enumerate its causes and outline the evaluation.
@@ -85,6 +87,7 @@ source: nbems
 sessions: Diploma Dec 2023 P1
 area: Fetal medicine
 topic: Fetal growth restriction
+topics: fgr
 chapters: 47, 20
 marks: 10
 q: Discuss the management of a primigravida at 30 weeks of gestation with fetal growth restriction.
@@ -137,6 +140,7 @@ source: nbems
 sessions: Diploma Jun 2024 P1; Diploma Jun 2026 P1 (reported)
 area: Fetal medicine
 topic: Amniotic fluid: polyhydramnios
+topics: amniotic-fluid
 chapters: 14, 60, 18
 marks: 10
 q: Enumerate the causes and mechanisms of polyhydramnios. Discuss its management.
@@ -194,6 +198,7 @@ source: nbems
 sessions: DNB Dec 2020 P1
 area: Basic sciences
 topic: Amniotic fluid physiology
+topics: amniotic-fluid
 chapters: 14, 7, 5
 marks: 10
 q: Describe the formation, circulation and functions of amniotic fluid. How is amniotic fluid volume assessed?
@@ -235,6 +240,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Obstetrics
 topic: Preterm prelabour rupture of membranes
+topics: prom
 chapters: 45
 marks: 10
 q: Discuss the diagnosis and management of preterm prelabour rupture of membranes (PPROM).
@@ -279,6 +285,7 @@ source: reported
 sessions: DNB May 2024 P2
 area: Obstetrics
 topic: Antenatal corticosteroids
+topics: preterm
 chapters: 45, 34
 marks: 10
 q: Discuss antenatal corticosteroid therapy: mechanism, indications, regimens, benefits and controversies.
@@ -327,6 +334,7 @@ paper: 2
 source: theme
 area: Obstetrics
 topic: Preterm labour and tocolysis
+topics: preterm
 chapters: 45
 marks: 10
 q: Discuss the prediction, prevention and management of spontaneous preterm labour. Add a note on tocolytic agents.
@@ -376,6 +384,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Fetal medicine
 topic: Multifetal pregnancy reduction
+topics: multifetal
 chapters: 48
 marks: 10
 q: What is multifetal pregnancy reduction? Discuss its purpose, technique and precautions.
@@ -411,6 +420,7 @@ paper: 2
 source: theme
 area: Fetal medicine
 topic: Twin pregnancy and TTTS
+topics: multifetal, fetal-therapy
 chapters: 48, 19
 marks: 10
 q: Discuss the determination of chorionicity in twin pregnancy and its importance. Describe the diagnosis and management of twin-twin transfusion syndrome.
@@ -465,6 +475,7 @@ source: nbems
 sessions: DNB Apr 2016 P2
 area: Obstetrics
 topic: Stillbirth: evaluation and counselling
+topics: stillbirth
 chapters: 35
 marks: 10
 q: How will you evaluate a case of stillbirth? How will you counsel the couple for the next pregnancy?

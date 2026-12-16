@@ -5,6 +5,7 @@ source: reported
 sessions: DNB Apr 2023 P1
 area: Basic sciences
 topic: Cardiovascular changes in pregnancy
+topics: physiology-cvs
 chapters: 4
 marks: 10
 q: Describe the cardiovascular changes in normal pregnancy and their clinical significance.
@@ -54,6 +55,7 @@ source: nbems
 sessions: DNB Apr 2016 P1
 area: Basic sciences
 topic: Placental hormones
+topics: placenta
 chapters: 5
 marks: 10
 q: Describe the hormones produced by the placenta and their functions. What is meant by the fetoplacental unit?
@@ -104,6 +106,7 @@ source: nbems
 sessions: DNB Dec 2020 P1
 area: Basic sciences
 topic: Obstetric pelvis: anatomy and clinical assessment
+topics: pelvis-anatomy
 chapters: 2, 22
 marks: 10
 q: Describe the anatomy of the female bony pelvis with obstetric diameters. Add a note on clinical pelvimetry and pelvic types.
@@ -158,7 +161,8 @@ source: nbems
 sessions: Diploma Jun 2024 P1
 area: Basic sciences
 topic: Physiology of ovulation and the menstrual cycle
-chapters: 5
+topics: menstrual-physiology
+chapters: 5, G16
 marks: 10
 q: Describe the physiology of ovulation. Add a note on methods of detecting ovulation.
 ---
@@ -205,6 +209,7 @@ source: nbems
 sessions: Diploma Jun 2024 P1; DNB Apr 2016 P1; DNB Apr 2023 P2 (reported)
 area: Social obstetrics
 topic: Maternal mortality in India: causes and strategies
+topics: maternal-mortality, health-programmes
 chapters: 1
 marks: 10
 q: Define maternal mortality ratio. Discuss the causes of maternal deaths in India and the strategies and programmes to reduce maternal mortality.
@@ -255,6 +260,7 @@ source: reported
 sessions: Diploma Jun 2026 P1 (reported)
 area: Puerperium
 topic: Physiology of the puerperium
+topics: puerperium
 chapters: 36
 marks: 10
 q: Describe the physiological changes during the normal puerperium. Add a note on lactation.
@@ -323,6 +329,7 @@ paper: 2
 source: theme
 area: Neonatology
 topic: Neonatal resuscitation and Apgar score
+topics: newborn
 chapters: 32
 marks: 10
 q: Describe the Apgar score and its significance. Outline the steps of neonatal resuscitation at birth.
@@ -378,7 +385,8 @@ source: nbems
 sessions: Diploma Dec 2023 P3; DNB Dec 2021 P2 (contraception)
 area: Contraception
 topic: Postpartum contraception and PPIUCD
-chapters: 38, 39
+topics: iucd, hormonal-contraception
+chapters: 38, 39, G5
 marks: 10
 q: Discuss the methods of postpartum contraception. Describe the technique and advantages of post-placental IUCD insertion (PPIUCD).
 ---
@@ -435,7 +443,8 @@ source: nbems
 sessions: Diploma Dec 2023 P3
 area: Gynaecology
 topic: Interventional radiology in obstetrics and gynaecology
-chapters: 44, 43
+topics: interventional-radiology
+chapters: 44, 43, G2, G9
 marks: 10
 q: Discuss the role of interventional radiology in obstetrics and gynaecology.
 ---
@@ -474,7 +483,8 @@ source: nbems
 sessions: Diploma Dec 2023 P3
 area: Social obstetrics
 topic: MTP (Amendment) Act 2021 and abortion methods
-chapters: 11
+topics: reproductive-law, abortion-care
+chapters: 11, G6
 marks: 10
 q: List the salient features of the MTP (Amendment) Act 2021. Outline the methods of second-trimester abortion.
 ---
@@ -527,7 +537,8 @@ source: reported
 sessions: DNB Jun 2025 P3
 area: Gynaecology
 topic: Menopause: vasomotor symptoms
-chapters: 
+topics: menopause
+chapters: G22
 marks: 10
 q: Discuss the pathophysiology and management of vasomotor symptoms in postmenopausal women.
 ---
@@ -580,7 +591,8 @@ source: reported
 sessions: DNB May 2024 P1
 area: Gynaecology
 topic: Abnormal uterine bleeding: PALM-COEIN
-chapters: 
+topics: aub
+chapters: G8
 marks: 10
 q: Describe the FIGO PALM-COEIN classification of abnormal uterine bleeding. Outline the evaluation of a woman aged 42 with heavy menstrual bleeding.
 ---
@@ -634,7 +646,8 @@ source: nbems
 sessions: Diploma Jun 2024 P1
 area: Gynaecology
 topic: Markers of ovarian reserve
-chapters: 
+topics: ovarian-reserve
+chapters: G20
 marks: 10
 q: What is ovarian reserve? Describe the markers of ovarian reserve and their clinical uses.
 ---
@@ -674,7 +687,8 @@ source: reported
 sessions: DNB May 2024 P1
 area: Gynaecology
 topic: Tumour markers in gynaecological oncology
-chapters: 
+topics: tumour-markers
+chapters: G10, G35, G36, G37
 marks: 10
 q: Discuss the tumour markers used in gynaecological malignancies and their clinical applications.
 ---
@@ -717,7 +731,8 @@ source: reported
 sessions: DNB Apr 2023 P1
 area: Gynaecology
 topic: Endometriosis
-chapters: 
+topics: endometriosis
+chapters: G11
 marks: 10
 q: Discuss the pathogenesis, diagnosis and management of endometriosis.
 ---
@@ -774,7 +789,8 @@ source: reported
 sessions: DNB Jun 2025 P3
 area: Gynaecology
 topic: Post-hysterectomy vault prolapse
-chapters: 
+topics: prolapse, pelvic-floor-surgery
+chapters: G24, G45
 marks: 10
 q: Discuss the aetiology, prevention and management of post-hysterectomy vaginal vault prolapse.
 ---
