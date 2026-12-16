@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 7 of 114 · **flashcards:** 460 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
+**Chapters with notes:** 8 of 114 · **flashcards:** 537 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -38,7 +38,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 24 | Intrapartum Assessment | — |  |  | 0% | 54/48 |
 | 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 60/56 |
 | 26 | Induction and Augmentation of Labor | — |  |  | 0% | 43/36 |
-| 27 | Vaginal Delivery | — |  |  | 0% | 4/8 |
+| 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/8 |
 | 28 | Singleton Breech Delivery | — |  |  | 0% | 50/43 |
 | 29 | Operative Vaginal Delivery | — |  |  | 0% | 22/45 |
 | 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 37/57 |
