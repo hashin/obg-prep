@@ -8,9 +8,10 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-   Done so far: O1, O2, O11, O18, O27, O38, O39, O45, G5, G6, G11, G17, G21, G22, G35 (see the session 1 part 3 entry).
-2. **Updates feed**: 26 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
-   2023 ACR/EULAR APS criteria and the 2024 ESHRE/ASRM POI guideline added). Still to add from the candidate list:
+   Done so far: O1, O2, O11, O18, O27, O38, O39, O45, G5, G6, G11, G17, G21, G22, G29, G35 (see the session 1 part 3 entry).
+2. **Updates feed**: 28 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
+   2023 ACR/EULAR APS criteria, the 2024 ESHRE/ASRM POI guideline, ASCCP 2019 risk-based management with
+   the 2024 self-collection/dual-stain additions, and the ANCHOR trial with IANS 2024 anal screening added). Still to add from the candidate list:
    heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
    FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
    POCSO and biomedical waste, PARP inhibitors and mirvetuximab, ART Act details (elinzanetant is in G22).
@@ -55,6 +56,7 @@ Chapters written (frontmatter `status: draft`; every book heading covered in bod
 | G6 First-Trimester Abortion (RPL work-up, APS, US law, outcome data) | content/notes/gyn/g6.md | 89 | 100% |
 | G17 Amenorrhea (compartments, POI, Kallmann, Sheehan, work-up flowchart) | content/notes/gyn/g17.md | 75 | 100% |
 | O1 Overview of Obstetrics (definitions, MMR/SRS, near-miss, MDSR, India programmes) | content/notes/obs/o1.md | 43 | 100% |
+| G29 Preinvasive lesions (HPV, screening, Bethesda, ASCCP 2019, colposcopy, LEEP/CKC, VaIN, VIN, AIN, HIV) | content/notes/gyn/g29.md | 109 | 100% |
 
 Also:
 - **Update added**: FDA removed the cardiovascular, breast-cancer and dementia boxed warnings from menopausal
@@ -79,7 +81,7 @@ Also:
 - **Cross-reference rule**: gyn module numbers equal Williams Gynecology chapter numbers (G19 = müllerian
   anomalies/DSD, G16 = reproductive endocrinology incl. prolactin, G18 = PCOS). O11 facts were aligned
   with the Gynecology text (infections, corpus luteum progesterone, hCG rise 33–49%).
-- Next in yield order: O1, G29, then the traditional high-yield O42/O44 PPH, O40/O41 preeclampsia,
+- Next in yield order (O1 and G29 now done): the traditional high-yield O42/O44 PPH, O40/O41 preeclampsia,
   O12 ectopic, G7 ectopic, G37 GTD, G8 AUB, G9 fibroids, G18 PCOS, G30 cervical and G33 endometrial cancer.
 
 ## 2026-12-16 — Session 1, part 2 (front end, docs, prediction backtest)

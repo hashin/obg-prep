@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 15 of 114 · **flashcards:** 1111 · **questions:** 64 · **past-question items:** 151 · **updates:** 26
+**Chapters with notes:** 16 of 114 · **flashcards:** 1232 · **questions:** 64 · **past-question items:** 151 · **updates:** 28
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -113,7 +113,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 41/37 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 34/42 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 35/43 |
-| 29 | Preinvasive Lesions of the Lower Anogenital Tract | — |  |  | 0% | 8/11 |
+| 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/11 |
 | 30 | Cervical Cancer | — |  |  | 0% | 14/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
