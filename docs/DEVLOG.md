@@ -8,7 +8,7 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-   Done so far: O1, O2, O11, O18, O40, O41, O42, O43, O44, O27, O38, O39, O45, G5, G6, G7, G11, G17, G21, G22, G29, G30, G35 (see the session 1 part 3 entry).
+   Done so far: O1, O2, O11, O12, O18, O40, O41, O42, O43, O44, O27, O38, O39, O45, G5, G6, G7, G11, G17, G21, G22, G29, G30, G35 (see the session 1 part 3 entry).
 2. **Updates feed**: 28 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
    2023 ACR/EULAR APS criteria, the 2024 ESHRE/ASRM POI guideline, ASCCP 2019 risk-based management with
    the 2024 self-collection/dual-stain additions, and the ANCHOR trial with IANS 2024 anal screening added). Still to add from the candidate list:
@@ -58,6 +58,7 @@ Chapters written (frontmatter `status: draft`; every book heading covered in bod
 | O1 Overview of Obstetrics (definitions, MMR/SRS, near-miss, MDSR, India programmes) | content/notes/obs/o1.md | 43 | 100% |
 | G7 Ectopic pregnancy (risk-factor ORs, hCG kinetics and discriminatory zone, PUL, TVS terminology, MTX regimens and NICE thresholds, salpingectomy vs salpingostomy, expectant, persistent trophoblast, CSP with SMFM 2020, interstitial, cervical, ovarian, heterotopic) | content/notes/gyn/g7.md | 89 | 100% |
 | G29 Preinvasive lesions (HPV, screening, Bethesda, ASCCP 2019, colposcopy, LEEP/CKC, VaIN, VIN, AIN, HIV) | content/notes/gyn/g29.md | 109 | 100% |
+| O12 Ectopic pregnancy, obstetric view (compact revision pointing to G7; abdominal pregnancy in depth, CSP endogenic/exogenic and 2022 Delphi types, METEX, heterotopic) | content/notes/obs/o12.md | 30 | 100% |
 | O40 Preeclampsia syndrome (ACOG/ISSHP definitions, two-stage pathogenesis, sFlt-1/PlGF, organ changes, HELLP criteria, PRES, prediction incl. FMF, PROGNOSIS, FDA 2023 ratio, gestosis score, aspirin/calcium prevention) | content/notes/obs/o40.md | 71 | 100% |
 | O41 Clinical management of preeclampsia (delivery timing with HYPITAT/PHOENIX, outpatient care, CHIPS, expectant care <34 w, eclampsia, MgSO4 regimens and toxicity, severe-BP drugs, fluids, anaesthesia, postpartum, TMA, RCVS, long-term risk) | content/notes/obs/o41.md | 84 | 100% |
 | O43 Haemorrhagic placental disorders (abruption, Couvelaire, DIC, previa and migration, PAS with Silver table, US/MRI signs, caesarean hysterectomy, conservative PAS) | content/notes/obs/o43.md | 81 | 100% |
@@ -90,7 +91,7 @@ Also:
   with the Gynecology text (infections, corpus luteum progesterone, hCG rise 33–49%).
 - Next in yield order (O1, G29, G30, O42 and O44 now done, plus O43; O42, O43 and O44 were written from the heading map and
   standard sources because the Obs PDF is not in the container; O40 and O41 likewise):
-  O12 ectopic (G7 done; O12 should cross-link and cover abdominal pregnancy in depth), G37 GTD, G8 AUB, G9 fibroids, G18 PCOS and G33 endometrial cancer.
+  G37 GTD (with O13), G8 AUB, G9 fibroids, G18 PCOS and G33 endometrial cancer.
   G30 adds post-book evidence (GOG 263 published 2025: no gain from cisplatin for Sedlis risk; LACC final 2024;
   KEYNOTE-826; tisotumab vedotin) inside the note, beside the existing 2024 cervical-trials update.
 
