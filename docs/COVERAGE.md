@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 11 of 114 · **flashcards:** 812 · **questions:** 64 · **past-question items:** 151 · **updates:** 24
+**Chapters with notes:** 12 of 114 · **flashcards:** 894 · **questions:** 64 · **past-question items:** 151 · **updates:** 24
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -22,7 +22,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 48/38 |
 | 9 | Preconceptional Counseling | — |  |  | 0% | 30/23 |
 | 10 | Prenatal Care | — |  |  | 0% | 31/47 |
-| 11 | First- and Second-Trimester Pregnancy Loss | — |  |  | 0% | 6/4 |
+| 11 | First- and Second-Trimester Pregnancy Loss | draft | 9008 | 82 | 100% | 6/4 |
 | 12 | Ectopic Pregnancy | — |  |  | 0% | 40/37 |
 | 13 | Gestational Trophoblastic Disease | — |  |  | 0% | 49/44 |
 | 14 | Obstetrical Imaging | — |  |  | 0% | 17/16 |
