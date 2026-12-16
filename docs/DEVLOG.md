@@ -8,7 +8,7 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-   Done so far: O1, O2, O11, O18, O42, O44, O27, O38, O39, O45, G5, G6, G11, G17, G21, G22, G29, G30, G35 (see the session 1 part 3 entry).
+   Done so far: O1, O2, O11, O18, O42, O43, O44, O27, O38, O39, O45, G5, G6, G11, G17, G21, G22, G29, G30, G35 (see the session 1 part 3 entry).
 2. **Updates feed**: 28 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
    2023 ACR/EULAR APS criteria, the 2024 ESHRE/ASRM POI guideline, ASCCP 2019 risk-based management with
    the 2024 self-collection/dual-stain additions, and the ANCHOR trial with IANS 2024 anal screening added). Still to add from the candidate list:
@@ -57,6 +57,7 @@ Chapters written (frontmatter `status: draft`; every book heading covered in bod
 | G17 Amenorrhea (compartments, POI, Kallmann, Sheehan, work-up flowchart) | content/notes/gyn/g17.md | 75 | 100% |
 | O1 Overview of Obstetrics (definitions, MMR/SRS, near-miss, MDSR, India programmes) | content/notes/obs/o1.md | 43 | 100% |
 | G29 Preinvasive lesions (HPV, screening, Bethesda, ASCCP 2019, colposcopy, LEEP/CKC, VaIN, VIN, AIN, HIV) | content/notes/gyn/g29.md | 109 | 100% |
+| O43 Haemorrhagic placental disorders (abruption, Couvelaire, DIC, previa and migration, PAS with Silver table, US/MRI signs, caesarean hysterectomy, conservative PAS) | content/notes/obs/o43.md | 81 | 100% |
 | G30 Cervical cancer (FIGO 2018, imaging, sentinel nodes, radical hysterectomy types, LACC, trachelectomy, Sedlis/Peters, GOG 263, chemoradiation/brachytherapy, exenteration, pregnancy) | content/notes/gyn/g30.md | 105 | 100% |
 | O42 Causes of obstetrical haemorrhage (PPH definitions, AMTSL, carbetocin, uterotonics, TXA, inversion, haematomas, AFE) | content/notes/obs/o42.md | 70 | 100% |
 | O44 Management of obstetrical haemorrhage (shock, components, MTP, fibrinogen, coagulation in pregnancy, DIC, B-Lynch, ligation, embolisation, packing) | content/notes/obs/o44.md | 64 | 100% |
@@ -84,8 +85,8 @@ Also:
 - **Cross-reference rule**: gyn module numbers equal Williams Gynecology chapter numbers (G19 = müllerian
   anomalies/DSD, G16 = reproductive endocrinology incl. prolactin, G18 = PCOS). O11 facts were aligned
   with the Gynecology text (infections, corpus luteum progesterone, hCG rise 33–49%).
-- Next in yield order (O1, G29, G30, O42 and O44 now done; O42 and O44 were written from the heading map and
-  standard sources because the Obs PDF is not in the container): O43 placental disorders, O40/O41 preeclampsia,
+- Next in yield order (O1, G29, G30, O42 and O44 now done, plus O43; O42, O43 and O44 were written from the heading map and
+  standard sources because the Obs PDF is not in the container): O40/O41 preeclampsia,
   O12 ectopic, G7 ectopic, G37 GTD, G8 AUB, G9 fibroids, G18 PCOS and G33 endometrial cancer.
   G30 adds post-book evidence (GOG 263 published 2025: no gain from cisplatin for Sedlis risk; LACC final 2024;
   KEYNOTE-826; tisotumab vedotin) inside the note, beside the existing 2024 cervical-trials update.

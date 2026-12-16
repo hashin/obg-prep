@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 19 of 114 · **flashcards:** 1471 · **questions:** 64 · **past-question items:** 151 · **updates:** 28
+**Chapters with notes:** 20 of 114 · **flashcards:** 1552 · **questions:** 64 · **past-question items:** 151 · **updates:** 28
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -54,7 +54,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 40 | Preeclampsia Syndrome | — |  |  | 0% | 15/16 |
 | 41 | Clinical Management of the Preeclampsia Syndrome | — |  |  | 0% | 32/28 |
 | 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/35 |
-| 43 | Hemorrhagic Placental Disorders | — |  |  | 0% | 12/15 |
+| 43 | Hemorrhagic Placental Disorders | draft | 5041 | 81 | 100% | 12/15 |
 | 44 | Management of Obstetrical Hemorrhage | draft | 5270 | 64 | 100% | 11/22 |
 | 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/10 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 62/59 |
