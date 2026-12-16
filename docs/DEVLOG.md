@@ -8,11 +8,11 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-   Done so far: O18, O38, O39, O45, G5, G21, G35 (see the session 1 part 3 entry).
-2. **Updates feed**: 23 entries written and verified (Dec 2026; WHO MEC 6th edition added). Still to add from the candidate list:
+   Done so far: O2, O18, O27, O38, O39, O45, G5, G11, G21, G22, G35 (see the session 1 part 3 entry).
+2. **Updates feed**: 24 entries written and verified (Dec 2026; WHO MEC 6th edition and FDA HT label change added). Still to add from the candidate list:
    heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
    FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
-   POCSO and biomedical waste, PARP inhibitors and mirvetuximab, elinzanetant, ART Act details.
+   POCSO and biomedical waste, PARP inhibitors and mirvetuximab, ART Act details (elinzanetant is in G22).
 3. Gynaecology model answers for the DNB/DGO Paper 3 items in `content/pyq/corpus.txt`; gynaecology
    glossary terms (`content/glossary/06-gynaecology.txt`, chapters as `G35`).
 4. Set up the feedback webhook (docs/FEEDBACK.md) and fill `content/site.json` → `feedback.webhook`.
@@ -46,8 +46,15 @@ Chapters written (frontmatter `status: draft`; every book heading covered in bod
 | O38 Contraception (postpartum, post-abortion, PPIUCD) | content/notes/obs/o38.md | 56 | 100% |
 | O39 Sterilization (puerperal; India law and FPIS) | content/notes/obs/o39.md | 28 | 100% |
 | O45 Preterm Birth | content/notes/obs/o45.md | 77 | 100% |
+| O27 Vaginal Delivery (shoulder dystocia, OASIS, FGM) | content/notes/obs/o27.md | 77 | 100% |
+| G11 Endometriosis | content/notes/gyn/g11.md | 74 | 100% |
+| O2 Maternal Anatomy (pelvis, pudendal, ureter, iliac ligation) | content/notes/obs/o2.md | 96 | 100% |
+| G22 Menopause and the Mature Woman | content/notes/gyn/g22.md | 103 | 100% |
 
 Also:
+- **Update added**: FDA removed the cardiovascular, breast-cancer and dementia boxed warnings from menopausal
+  HT labels (10 Nov 2025; endometrial-cancer warning stays for systemic oestrogen alone). G22 also
+  records elinzanetant (FDA 24 Oct 2025, 120 mg at bedtime) and India's mean menopause age (~46, IMS).
 - **Update added**: WHO MEC 6th edition (3 Nov 2025): DMPA/NET-EN in breastfeeding women <6 weeks moved
   from category 3 to 2; PrEP and IBD added; PIs/nevirapine to category 1. G5 now names the 6th edition.
 - **build.py fixes**: `outline_list()` splits gyn outline subheadings on , and ; outside parentheses only;
@@ -60,7 +67,7 @@ Also:
   mohfw PDFs, NCBI and WHO IRIS are blocked here). The notes say "check the current manual".
 - Obstetrics notes are written from `content/books/obs/concepts.json` headings (the Obs PDF is not in this
   container) plus current guidelines; page numbers = concepts.json `pg` − 15.
-- Next in yield order: O27 Vaginal Delivery, G11 Endometriosis, O2 Maternal Anatomy, G22 Menopause, O11
+- Next in yield order: O11
   Pregnancy Loss, G6 First-Trimester Abortion, G17 Amenorrhea, O1, G29, then the traditional high-yield
   O42/O44 PPH, O40/O41 preeclampsia, O12 ectopic, G37 GTD, G30 cervical and G33 endometrial cancer.
 
