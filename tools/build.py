@@ -357,9 +357,21 @@ be its it was were which when where who whom whose what how why use uses used us
 management treatment diagnosis evaluation overview definitions definition role specific clinical'''.split())
 
 
+def spelling(s):
+    """Fold British/American spelling and hyphens so 'non-immune haemorrhage' matches 'Nonimmune Hemorrhage'."""
+    s = s.lower().replace('-', '')
+    for a, b in (('ae', 'e'), ('oe', 'e'), ('isation', 'ization'), ('ise', 'ize'), ('our', 'or'), ('tre', 'ter')):
+        s = s.replace(a, b)
+    return s
+
+
+def stems_of(text):
+    return set(w[:6] for w in re.findall(r'[a-z][a-z0-9]{2,}', spelling(text)))
+
+
 def keywords(title):
     w = re.findall(r'[a-z][a-z0-9-]{2,}', title.lower())
-    return [x[:6] for x in w if x not in STOP]
+    return [spelling(x)[:6] for x in w if x not in STOP]
 
 
 for path in sorted(glob.glob(C('notes', '*', '*.md'))):
@@ -681,7 +693,7 @@ for m in MODULES:
     cov = []
     if note:
         txt = note['_text']
-        stems = set(w[:6] for w in re.findall(r'[a-z][a-z0-9-]{2,}', txt))
+        stems = stems_of(txt)
         for t, pg, lvl in m['concepts']:
             if lvl > 2:
                 continue
@@ -781,7 +793,7 @@ def coverage_md():
         n = NOTES.get(m['id'])
         if not n:
             continue
-        stems = set(w[:6] for w in re.findall(r'[a-z][a-z0-9-]{2,}', n['_text']))
+        stems = stems_of(n['_text'])
         miss = [t for t, pg, lvl in m['concepts'] if lvl <= 2 and keywords(t) and
                 sum(k in stems for k in keywords(t)) / len(keywords(t)) < 0.6]
         if miss:
