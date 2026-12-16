@@ -142,6 +142,22 @@ def ids_list(s):
     return [x.strip() for x in re.split(r'[,;]', s or '') if x.strip()]
 
 
+def outline_list(s):
+    """Split outline subheadings on , and ; but not inside parentheses."""
+    out, buf, depth = [], '', 0
+    for ch in s or '':
+        if ch in '([':
+            depth += 1
+        elif ch in ')]':
+            depth = max(0, depth - 1)
+        if ch in ',;' and depth == 0:
+            out.append(buf); buf = ''
+        else:
+            buf += ch
+    out.append(buf)
+    return [x.strip() for x in out if x.strip()]
+
+
 # ================================================================ site, topics
 SITE = json.load(open(C('site.json'), encoding='utf-8'))
 EXAMS = SITE['exams']
@@ -206,7 +222,7 @@ for no, ln in enumerate(open(C('books', 'gyn', 'outline.txt'), encoding='utf-8')
     mm = re.match(r'^-\s+(.+?)(?::\s+(.*))?$', ln)
     if mm and cur:
         cur['concepts'].append([mm.group(1).strip(), None, 1])
-        for sub in ids_list(mm.group(2)):
+        for sub in outline_list(mm.group(2)):
             cur['concepts'].append([sub, None, 2])
         continue
     err(f'books/gyn/outline.txt:{no}: cannot parse line: {ln[:60]}')
