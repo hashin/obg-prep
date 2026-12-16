@@ -12,8 +12,8 @@
   "prediction": {
     "_help": "Parameters of the high-yield model. See docs/PREDICTION.md before changing.",
     "half_life_years": 4,
-    "prior_strength_dnb": 12,
-    "prior_strength_dgo": 12,
+    "prior_strength_dnb": 48,
+    "prior_strength_dgo": 48,
     "tier_a": 0.4,
     "tier_b": 0.2,
     "momentum_years": 3,

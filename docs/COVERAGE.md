@@ -12,125 +12,125 @@ as covered when at least 60% of its significant words occur in the notes; check 
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
-| 1 | Overview of Obstetrics | — |  |  | 0% | 10/9 |
-| 2 | Maternal Anatomy | — |  |  | 0% | 5/11 |
-| 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 47/26 |
-| 4 | Maternal Physiology | — |  |  | 0% | 6/2 |
-| 5 | Implantation and Placental Development | — |  |  | 0% | 45/45 |
-| 6 | Placental Abnormalities | — |  |  | 0% | 33/54 |
-| 7 | Embryogenesis and Fetal Development | — |  |  | 0% | 29/6 |
-| 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 53/48 |
-| 9 | Preconceptional Counseling | — |  |  | 0% | 28/25 |
-| 10 | Prenatal Care | — |  |  | 0% | 48/55 |
-| 11 | First- and Second-Trimester Pregnancy Loss | — |  |  | 0% | 7/10 |
-| 12 | Ectopic Pregnancy | — |  |  | 0% | 31/24 |
-| 13 | Gestational Trophoblastic Disease | — |  |  | 0% | 38/44 |
-| 14 | Obstetrical Imaging | — |  |  | 0% | 18/7 |
-| 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 34/56 |
-| 16 | Genetics | — |  |  | 0% | 39/43 |
-| 17 | Prenatal Diagnosis | — |  |  | 0% | 20/18 |
-| 18 | Fetal Disorders | — |  |  | 0% | 1/15 |
-| 19 | Fetal Therapy | — |  |  | 0% | 13/22 |
-| 20 | Antepartum Fetal Assessment | — |  |  | 0% | 59/52 |
-| 21 | Physiology of Labor | — |  |  | 0% | 49/29 |
-| 22 | Normal Labor | — |  |  | 0% | 42/33 |
-| 23 | Abnormal Labor | — |  |  | 0% | 50/36 |
-| 24 | Intrapartum Assessment | — |  |  | 0% | 51/46 |
-| 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 60/57 |
-| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/34 |
-| 27 | Vaginal Delivery | — |  |  | 0% | 4/14 |
-| 28 | Singleton Breech Delivery | — |  |  | 0% | 35/35 |
-| 29 | Operative Vaginal Delivery | — |  |  | 0% | 17/39 |
-| 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 37/58 |
-| 31 | Prior Cesarean Delivery | — |  |  | 0% | 12/4 |
-| 32 | The Newborn | — |  |  | 0% | 61/59 |
-| 33 | Complications of the Term Newborn | — |  |  | 0% | 57/67 |
-| 34 | The Preterm Newborn | — |  |  | 0% | 58/68 |
-| 35 | Stillbirth | — |  |  | 0% | 55/49 |
-| 36 | The Puerperium | — |  |  | 0% | 43/3 |
-| 37 | Puerperal Infection | — |  |  | 0% | 52/47 |
-| 38 | Contraception | — |  |  | 0% | 3/1 |
-| 39 | Sterilization | — |  |  | 0% | 68/53 |
-| 40 | Preeclampsia Syndrome | — |  |  | 0% | 19/19 |
-| 41 | Clinical Management of the Preeclampsia Syndrome | — |  |  | 0% | 16/20 |
-| 42 | Causes of Obstetrical Hemorrhage | — |  |  | 0% | 21/41 |
-| 43 | Hemorrhagic Placental Disorders | — |  |  | 0% | 11/12 |
-| 44 | Management of Obstetrical Hemorrhage | — |  |  | 0% | 15/17 |
-| 45 | Preterm Birth | — |  |  | 0% | 2/13 |
-| 46 | Postterm Pregnancy | — |  |  | 0% | 62/60 |
-| 47 | Fetal-Growth Disorders | — |  |  | 0% | 44/8 |
-| 48 | Multifetal Pregnancy | — |  |  | 0% | 14/50 |
-| 49 | General Considerations and Maternal Evaluation | — |  |  | 0% | 36/27 |
-| 50 | Critical Care and Trauma | — |  |  | 0% | 22/30 |
-| 51 | Obesity | — |  |  | 0% | 23/31 |
-| 52 | Cardiovascular Disorders | — |  |  | 0% | 24/32 |
-| 53 | Chronic Hypertension | — |  |  | 0% | 63/61 |
-| 54 | Pulmonary Disorders | — |  |  | 0% | 64/62 |
-| 55 | Thromboembolic Disorders | — |  |  | 0% | 8/16 |
-| 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 40/51 |
-| 57 | Gastrointestinal Disorders | — |  |  | 0% | 56/37 |
-| 58 | Hepatic, Biliary, and Pancreatic Disorders | — |  |  | 0% | 27/5 |
-| 59 | Hematological Disorders | — |  |  | 0% | 25/21 |
-| 60 | Diabetes Mellitus | — |  |  | 0% | 26/63 |
-| 61 | Endocrine Disorders | — |  |  | 0% | 46/40 |
-| 62 | Connective Tissue Disorders | — |  |  | 0% | 9/38 |
-| 63 | Neurological Disorders | — |  |  | 0% | 65/64 |
-| 64 | Psychiatric Disorders | — |  |  | 0% | 66/65 |
-| 65 | Dermatological Disorders | — |  |  | 0% | 67/66 |
-| 66 | Neoplastic Disorders | — |  |  | 0% | 54/42 |
-| 67 | Infectious Diseases | — |  |  | 0% | 30/23 |
-| 68 | Sexually Transmitted Infections | — |  |  | 0% | 32/28 |
+| 1 | Overview of Obstetrics | — |  |  | 0% | 11/13 |
+| 2 | Maternal Anatomy | — |  |  | 0% | 4/1 |
+| 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 32/23 |
+| 4 | Maternal Physiology | — |  |  | 0% | 7/3 |
+| 5 | Implantation and Placental Development | — |  |  | 0% | 41/34 |
+| 6 | Placental Abnormalities | — |  |  | 0% | 34/53 |
+| 7 | Embryogenesis and Fetal Development | — |  |  | 0% | 26/6 |
+| 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 48/37 |
+| 9 | Preconceptional Counseling | — |  |  | 0% | 30/22 |
+| 10 | Prenatal Care | — |  |  | 0% | 38/54 |
+| 11 | First- and Second-Trimester Pregnancy Loss | — |  |  | 0% | 9/4 |
+| 12 | Ectopic Pregnancy | — |  |  | 0% | 39/36 |
+| 13 | Gestational Trophoblastic Disease | — |  |  | 0% | 49/44 |
+| 14 | Obstetrical Imaging | — |  |  | 0% | 16/15 |
+| 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 35/55 |
+| 16 | Genetics | — |  |  | 0% | 28/27 |
+| 17 | Prenatal Diagnosis | — |  |  | 0% | 12/5 |
+| 18 | Fetal Disorders | — |  |  | 0% | 1/21 |
+| 19 | Fetal Therapy | — |  |  | 0% | 19/20 |
+| 20 | Antepartum Fetal Assessment | — |  |  | 0% | 57/52 |
+| 21 | Physiology of Labor | — |  |  | 0% | 37/24 |
+| 22 | Normal Labor | — |  |  | 0% | 44/33 |
+| 23 | Abnormal Labor | — |  |  | 0% | 46/31 |
+| 24 | Intrapartum Assessment | — |  |  | 0% | 54/47 |
+| 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 58/56 |
+| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 43/35 |
+| 27 | Vaginal Delivery | — |  |  | 0% | 3/7 |
+| 28 | Singleton Breech Delivery | — |  |  | 0% | 50/43 |
+| 29 | Operative Vaginal Delivery | — |  |  | 0% | 21/45 |
+| 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 36/57 |
+| 31 | Prior Cesarean Delivery | — |  |  | 0% | 8/9 |
+| 32 | The Newborn | — |  |  | 0% | 59/58 |
+| 33 | Complications of the Term Newborn | — |  |  | 0% | 66/67 |
+| 34 | The Preterm Newborn | — |  |  | 0% | 67/68 |
+| 35 | Stillbirth | — |  |  | 0% | 56/49 |
+| 36 | The Puerperium | — |  |  | 0% | 51/16 |
+| 37 | Puerperal Infection | — |  |  | 0% | 55/48 |
+| 38 | Contraception | — |  |  | 0% | 5/2 |
+| 39 | Sterilization | — |  |  | 0% | 68/66 |
+| 40 | Preeclampsia Syndrome | — |  |  | 0% | 14/14 |
+| 41 | Clinical Management of the Preeclampsia Syndrome | — |  |  | 0% | 31/28 |
+| 42 | Causes of Obstetrical Hemorrhage | — |  |  | 0% | 17/39 |
+| 43 | Hemorrhagic Placental Disorders | — |  |  | 0% | 10/11 |
+| 44 | Management of Obstetrical Hemorrhage | — |  |  | 0% | 13/25 |
+| 45 | Preterm Birth | — |  |  | 0% | 2/12 |
+| 46 | Postterm Pregnancy | — |  |  | 0% | 60/59 |
+| 47 | Fetal-Growth Disorders | — |  |  | 0% | 52/18 |
+| 48 | Multifetal Pregnancy | — |  |  | 0% | 20/50 |
+| 49 | General Considerations and Maternal Evaluation | — |  |  | 0% | 18/19 |
+| 50 | Critical Care and Trauma | — |  |  | 0% | 23/40 |
+| 51 | Obesity | — |  |  | 0% | 24/41 |
+| 52 | Cardiovascular Disorders | — |  |  | 0% | 25/42 |
+| 53 | Chronic Hypertension | — |  |  | 0% | 61/60 |
+| 54 | Pulmonary Disorders | — |  |  | 0% | 62/61 |
+| 55 | Thromboembolic Disorders | — |  |  | 0% | 15/10 |
+| 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 33/51 |
+| 57 | Gastrointestinal Disorders | — |  |  | 0% | 47/29 |
+| 58 | Hepatic, Biliary, and Pancreatic Disorders | — |  |  | 0% | 29/8 |
+| 59 | Hematological Disorders | — |  |  | 0% | 22/17 |
+| 60 | Diabetes Mellitus | — |  |  | 0% | 27/62 |
+| 61 | Endocrine Disorders | — |  |  | 0% | 53/46 |
+| 62 | Connective Tissue Disorders | — |  |  | 0% | 6/38 |
+| 63 | Neurological Disorders | — |  |  | 0% | 63/63 |
+| 64 | Psychiatric Disorders | — |  |  | 0% | 64/64 |
+| 65 | Dermatological Disorders | — |  |  | 0% | 65/65 |
+| 66 | Neoplastic Disorders | — |  |  | 0% | 42/30 |
+| 67 | Infectious Diseases | — |  |  | 0% | 40/26 |
+| 68 | Sexually Transmitted Infections | — |  |  | 0% | 45/32 |
 
 ## Williams Gynecology 4th edition (2020)
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
-| 1 | Well Woman Care | — |  |  | 0% | 37/32 |
-| 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 31/33 |
+| 1 | Well Woman Care | — |  |  | 0% | 37/31 |
+| 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 26/32 |
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/41 |
-| 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 38/34 |
+| 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 38/33 |
 | 5 | Contraception and Sterilization | — |  |  | 0% | 3/1 |
-| 6 | First-Trimester Abortion | — |  |  | 0% | 12/7 |
-| 7 | Ectopic Pregnancy | — |  |  | 0% | 22/14 |
-| 8 | Abnormal Uterine Bleeding | — |  |  | 0% | 9/9 |
-| 9 | Benign Uterine Pathology | — |  |  | 0% | 10/6 |
-| 10 | Benign Adnexal Mass | — |  |  | 0% | 11/16 |
+| 6 | First-Trimester Abortion | — |  |  | 0% | 8/9 |
+| 7 | Ectopic Pregnancy | — |  |  | 0% | 25/23 |
+| 8 | Abnormal Uterine Bleeding | — |  |  | 0% | 10/18 |
+| 9 | Benign Uterine Pathology | — |  |  | 0% | 11/7 |
+| 10 | Benign Adnexal Mass | — |  |  | 0% | 14/13 |
 | 11 | Endometriosis | — |  |  | 0% | 4/26 |
-| 12 | Pelvic Pain | — |  |  | 0% | 39/35 |
-| 13 | Breast Disease | — |  |  | 0% | 40/36 |
-| 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 32/37 |
-| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 34/31 |
-| 16 | Reproductive Endocrinology | — |  |  | 0% | 24/4 |
-| 17 | Amenorrhea | — |  |  | 0% | 7/5 |
-| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | — |  |  | 0% | 13/19 |
-| 19 | Anatomic Disorders | — |  |  | 0% | 28/8 |
-| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 18/3 |
+| 12 | Pelvic Pain | — |  |  | 0% | 39/34 |
+| 13 | Breast Disease | — |  |  | 0% | 40/35 |
+| 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/36 |
+| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 36/30 |
+| 16 | Reproductive Endocrinology | — |  |  | 0% | 17/5 |
+| 17 | Amenorrhea | — |  |  | 0% | 5/3 |
+| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | — |  |  | 0% | 16/17 |
+| 19 | Anatomic Disorders | — |  |  | 0% | 18/8 |
+| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 13/2 |
 | 21 | Treatment of the Infertile Couple | — |  |  | 0% | 2/12 |
-| 22 | Menopause and the Mature Woman | — |  |  | 0% | 6/15 |
-| 23 | Urinary Incontinence | — |  |  | 0% | 19/28 |
-| 24 | Pelvic Organ Prolapse | — |  |  | 0% | 23/29 |
-| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 21/22 |
-| 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 41/38 |
-| 27 | Principles of Chemotherapy | — |  |  | 0% | 35/42 |
-| 28 | Principles of Radiation Therapy | — |  |  | 0% | 36/43 |
-| 29 | Preinvasive Lesions of the Lower Anogenital Tract | — |  |  | 0% | 5/11 |
-| 30 | Cervical Cancer | — |  |  | 0% | 15/20 |
+| 22 | Menopause and the Mature Woman | — |  |  | 0% | 6/11 |
+| 23 | Urinary Incontinence | — |  |  | 0% | 21/28 |
+| 24 | Pelvic Organ Prolapse | — |  |  | 0% | 32/40 |
+| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/21 |
+| 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 41/37 |
+| 27 | Principles of Chemotherapy | — |  |  | 0% | 34/42 |
+| 28 | Principles of Radiation Therapy | — |  |  | 0% | 35/43 |
+| 29 | Preinvasive Lesions of the Lower Anogenital Tract | — |  |  | 0% | 9/10 |
+| 30 | Cervical Cancer | — |  |  | 0% | 19/14 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
-| 33 | Endometrial Cancer | — |  |  | 0% | 29/27 |
-| 34 | Uterine Sarcoma | — |  |  | 0% | 42/39 |
-| 35 | Epithelial Ovarian Cancer | — |  |  | 0% | 1/2 |
-| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | — |  |  | 0% | 43/40 |
-| 37 | Gestational Trophoblastic Disease | — |  |  | 0% | 27/23 |
-| 38 | Anatomy | — |  |  | 0% | 14/17 |
-| 39 | Preoperative Considerations | — |  |  | 0% | 8/10 |
-| 40 | Intraoperative Considerations | — |  |  | 0% | 33/25 |
-| 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 25/46 |
-| 42 | Postoperative Considerations | — |  |  | 0% | 20/24 |
-| 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 30/21 |
-| 44 | Minimally Invasive Surgery | — |  |  | 0% | 17/30 |
-| 45 | Surgeries for Pelvic Floor Disorders | — |  |  | 0% | 16/18 |
-| 46 | Surgeries for Gynecologic Malignancies | — |  |  | 0% | 26/13 |
+| 33 | Endometrial Cancer | — |  |  | 0% | 29/24 |
+| 34 | Uterine Sarcoma | — |  |  | 0% | 42/38 |
+| 35 | Epithelial Ovarian Cancer | — |  |  | 0% | 1/4 |
+| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | — |  |  | 0% | 43/39 |
+| 37 | Gestational Trophoblastic Disease | — |  |  | 0% | 31/27 |
+| 38 | Anatomy | — |  |  | 0% | 12/16 |
+| 39 | Preoperative Considerations | — |  |  | 0% | 7/6 |
+| 40 | Intraoperative Considerations | — |  |  | 0% | 30/22 |
+| 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 28/46 |
+| 42 | Postoperative Considerations | — |  |  | 0% | 15/19 |
+| 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 33/25 |
+| 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/29 |
+| 45 | Surgeries for Pelvic Floor Disorders | — |  |  | 0% | 20/15 |
+| 46 | Surgeries for Gynecologic Malignancies | — |  |  | 0% | 22/20 |
 
 ## Concepts not yet found in the notes
 

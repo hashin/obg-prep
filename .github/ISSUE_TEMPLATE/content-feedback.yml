@@ -1,0 +1,27 @@
+name: Content feedback
+description: Report an error, something missing, or an unclear explanation
+labels: [feedback]
+body:
+  - type: dropdown
+    id: type
+    attributes:
+      label: What is it?
+      options: [Error in content, Something is missing, Unclear explanation, Exam question I remember, Feature idea, Bug on the site, Other]
+    validations: { required: true }
+  - type: input
+    id: where
+    attributes:
+      label: Where (page link, chapter, card id or question id)
+      placeholder: e.g. learn.html#O41, card o41-7c2a
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Details
+      description: What is wrong or missing, and what should it say? A source (guideline, Williams page) helps.
+    validations: { required: true }
+  - type: dropdown
+    id: role
+    attributes:
+      label: You are (optional)
+      options: [Prefer not to say, DGO resident, DNB resident, MS/MD resident, Consultant / faculty, Other]

@@ -5,19 +5,17 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 
 ## Next steps (keep this list current)
 
-1. Front end for the new data (in progress): `app.js` (profile, backup, feedback dialog),
-   `planner.js`, `today.js` (onboarding + Today), `learn.js`, `cards.js` (FSRS review),
-   `predict.js`, `updates.js`, adapt `practice.js` (FSRS for essays, outline drill, topic filters),
-   `plan.js`, `glossary.js`; pages `index, learn, cards, practice, predict, updates, plan, exam,
-   glossary, chapters (redirect to learn), about, 404`; CSS for the new components.
-2. Updates feed: `content/updates/*.md` (see list in DECISIONS D-05x and the candidate list below).
-3. Chapter notes + flashcards in `content/notes/{obs,gyn}/`, highest predicted yield first
-   (order: `docs/COVERAGE.md` "Yield rank"). Every chapter needs one; until then the Learn page shows
-   the concept checklist and the book pages.
-4. Docs: `docs/DESIGN.md`, `docs/CONTENT-GUIDE.md`, `docs/FEEDBACK.md`, `docs/ROADMAP.md`,
-   `docs/PREDICTION.md`, `docs/SRS.md`; update README.md.
-5. Verify: `python3 tools/build.py`, `node tests/fsrs.test.js`, `node tests/planner.test.js`,
-   Playwright smoke test (`node tests/smoke.js`), then commit and push.
+1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
+   `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
+   until then the Learn page shows the book-heading checklist and the book pages.
+2. **Updates feed** `content/updates/*.md` from the candidate list below. Verify each against its
+   primary source and give the year.
+3. Gynaecology model answers for the DNB/DGO Paper 3 items in `content/pyq/corpus.txt`; gynaecology
+   glossary terms (`content/glossary/06-gynaecology.txt`, chapters as `G35`).
+4. Set up the feedback webhook (docs/FEEDBACK.md) and fill `content/site.json` → `feedback.webhook`.
+5. After adding past papers: `python3 tools/build.py && python3 tools/backtest_prediction.py`;
+   revisit α in site.json (DECISIONS D-044).
+6. Roadmap items: docs/ROADMAP.md.
 
 Candidate updates (verify each against its primary source before writing):
 WHO 2023 PPH bundle / E-MOTIVE (NEJM 2023); FIGO 2022 PPH; heat-stable carbetocin; WOMAN-2 (2024);
@@ -32,6 +30,26 @@ maternal RSV vaccine (2023); India GDM guideline (DIPSI, 2018); SRS maternal mor
 KEYNOTE-A18 and INTERLACE (cervical cancer, 2024); RUBY / NRG-GY018 (endometrial, 2023); SHAPE (2024);
 LACC (2018); PARP inhibitors; mirvetuximab; US MEC 2024; FDA HPV self-collection (2024);
 LaQshya, SUMAN, PMSMA, JSY/JSSK, Anemia Mukt Bharat; POCSO; Biomedical Waste Rules 2016/2018.
+
+## 2026-12-16 — Session 1, part 2 (front end, docs, prediction backtest)
+
+Done
+- Front end rebuilt for both books and both tracks: Today (onboarding + time-boxed session),
+  Learn (114 modules), Cards (FSRS-6), Practice (FSRS for essays, outline drill, topic filter),
+  High-yield, Updates, Plan (settings, split, timeline, weekly list, backup/restore), glossary for
+  module ids, chapters.html redirect, feedback dialog, footer backup, search over notes/topics/updates.
+- Tests: `tests/fsrs.test.js`, `tests/planner.test.js`, `tests/smoke.js` (Playwright, desktop and phone,
+  all pages, console errors, onboarding → plan flow, sideways scroll on phone). All pass.
+- Docs: CONTENT-GUIDE, PREDICTION, SRS, FEEDBACK, ROADMAP; README; DECISIONS D-043 to D-064;
+  GitHub issue form `.github/ISSUE_TEMPLATE/content-feedback.yml`.
+- `tools/backtest_prediction.py`: rolling-origin backtest of the prediction.
+
+Learned
+- **Past DNB topics do not predict the next session's topics better than the syllabus does**
+  (90 held-out questions, 2022–2025; uniform log score −3.957 vs −4.203 for α = 12). Topic repetition
+  within a paper is at chance (31.1% vs 32.2%). α raised to 48; the High-yield page now says how
+  reliable it is (D-044, docs/PREDICTION.md). Full coverage is the right strategy.
+- Williams Gynecology 4e is © 2020 (copyright page), even though the PDF's file name says 2022.
 
 ## 2026-12-16 — Session 1 (rebuild for two books and two tracks)
 

@@ -1,58 +1,74 @@
 # obg.prep
 
-A free, fast, offline-capable study site for the NBEMS **DNB Obstetrics & Gynaecology** and **Diploma (DGO)** theory examinations.
+A free, fast, offline-capable study site for the NBEMS **DNB Obstetrics & Gynaecology** (3 years,
+4 theory papers) and **DGO / NBEMS Diploma in OBG** (2 years, 3 theory papers) theory examinations,
+built on *Williams Obstetrics* 26e and *Williams Gynecology* 4e. Live at
+[obgprep.hashin.me](https://obgprep.hashin.me).
 
-- **Practice:** NBEMS-style 10-mark questions. Write your answer, reveal an original model answer, rate yourself; spaced repetition schedules reviews. Includes a timed mock paper.
-- **Exam guide:** paper pattern for both exams, recurring themes from past papers, how answers are marked.
-- **Study plan:** an 18-week plan that starts from the questions, then walks through Williams Obstetrics chapter by chapter, with a parallel gynaecology track.
-- **Glossary:** about 900 concepts with original definitions, linked to chapters and questions.
-- **Chapter map:** all 68 chapters of Williams Obstetrics 26e with every section heading and printed page number, as a reading index.
-- **Search everything** with `S` or `/`. Works offline after the first visit (service worker).
+- **Today:** one-minute setup (exam, date, minutes a day, areas already done), then a session sized to
+  the time you have right now: due flashcards first, then the next chapter, then an answer drill.
+- **Learn:** all 114 chapters of both books as modules: pretest → notes → flashcards, with the book's
+  headings as a checklist, past questions, guideline updates and glossary terms for each chapter.
+- **Cards:** spaced repetition with FSRS-6 (target retention 85/90/93%).
+- **Questions:** NBEMS-style 10-mark questions with original model answers, scheduled by FSRS;
+  5-minute outline drills; timed mock paper.
+- **High-yield:** topic probabilities for each exam from past papers, with an honest backtest.
+- **Updates:** guideline, trial and law changes since the books, each with cards.
+- **Plan:** a plan recomputed every day from days left, minutes a day and progress; triage mode when
+  time is short. Backup and restore of progress.
 
-No framework, no tracking, no runtime dependencies. Progress is stored only in the student's browser (`localStorage`).
+No framework, no tracking, no accounts. Progress is stored only in the student's browser.
 
-## Layout
+## For maintainers
+
+Start with [CLAUDE.md](CLAUDE.md). Then:
+
+| Doc | What it holds |
+|---|---|
+| [docs/DEVLOG.md](docs/DEVLOG.md) | next steps and the history of each work session |
+| [docs/DECISIONS.md](docs/DECISIONS.md) | every design decision and its reason (owner's and Claude's) |
+| [docs/CONTENT-GUIDE.md](docs/CONTENT-GUIDE.md) | how to add notes, cards, past papers, updates, glossary |
+| [docs/COVERAGE.md](docs/COVERAGE.md) | generated: notes, cards and questions per chapter; missing book headings |
+| [docs/PREDICTION.md](docs/PREDICTION.md) | the high-yield model, its backtest and limits |
+| [docs/SRS.md](docs/SRS.md) | spaced repetition: evidence, FSRS-6, settings |
+| [docs/FEEDBACK.md](docs/FEEDBACK.md) | collecting feedback (webhook to a Google Sheet) and turning it into fixes |
+| [docs/ROADMAP.md](docs/ROADMAP.md) | what to build next |
 
 ```
-content/            source you edit
-  questions/*.md    question bank (format: content/questions/README.md)
-  glossary/*.txt    "chapter | Term | definition" lines
-  pages/*.html      page bodies; content/layout.html wraps them
-  plan.json         study plan
-  chapters.json     Williams 26e chapter list; concepts.json = section headings
-assets/             CSS, JS, icons
-tools/build.py      builds data/*.json and the root *.html pages (Python 3, standard library)
-tools/import_nbems_paper.py   turns an official NBEMS paper PDF into draft questions
-data/, *.html, sw.js          build output (committed, because GitHub Pages serves it directly)
+content/                sources you edit (see docs/CONTENT-GUIDE.md)
+  notes/obs/oNN.md      chapter notes + cards, Williams Obstetrics 26e
+  notes/gyn/gNN.md      chapter notes + cards, Williams Gynecology 4e
+  books/                chapter lists and headings of both books (page-referenced)
+  topics.txt            topic taxonomy linking books, papers, questions and predictions
+  curriculum.txt        default learning order
+  pyq/corpus.txt        past-question corpus
+  questions/*.md        model answers
+  updates/*.md          guideline / trial / law updates
+  glossary/*.txt        glossary
+  pages/*.html          page bodies (wrapped by layout.html)
+  site.json             exams, papers, feedback channels, model parameters
+assets/                 CSS, JS (fsrs.js, planner.js, one script per page)
+tools/                  build.py, backtest_prediction.py, import_nbems_paper.py, OCR helpers
+tests/                  fsrs, planner and Playwright smoke tests
+data/, *.html, sw.js    build output (committed: GitHub Pages serves the repository as is)
 ```
 
-## Build and preview
+## Build and test
 
 ```bash
 python3 tools/build.py
 ```
 
 ```bash
-python3 -m http.server 8000
+node tests/fsrs.test.js && node tests/planner.test.js && node tests/smoke.js
 ```
 
-Open http://localhost:8000. Run the build again after every content change and commit the output.
-
-## Adding questions from a new NBEMS paper
-
-1. Download the paper PDF from the NBEMS website (natboard.edu.in → Previous question papers).
-2. Run:
-
-```bash
-python3 tools/import_nbems_paper.py paper.pdf --exam DNB --paper 2 --session "DNB Dec 2025 P2"
-```
-
-3. Edit the draft in `content/questions/inbox/`, write original answers, move the blocks into `content/questions/`, rebuild.
-
-PDFs are git-ignored. Do not commit textbook or paper PDFs.
+Preview with `python3 -m http.server 8000` and open http://localhost:8000.
 
 ## Copyright
 
-Model answers and glossary definitions are original text written for this site. Williams Obstetrics chapter titles, section headings and page numbers are used only as a reading index; no textbook text is reproduced. Students should read the book itself.
+Notes, cards, model answers and glossary definitions are original text written for this site. The
+books' chapter titles, headings and page numbers are used only as a reading index; no textbook text
+is reproduced. Textbook and question-paper PDFs are never committed (`.gitignore`).
 
 Deployment and custom domain: see [DEPLOY.md](DEPLOY.md).

@@ -96,3 +96,28 @@ These come from the owner's instructions and are the fixed points every later de
 *Why:* D-009. Feedback is only useful if it points at the exact line to change.
 
 **D-051 · 2026-12-16 · Claude** — **Generated coverage report** `docs/COVERAGE.md` (written by the build) lists every chapter of both books with note status, card count, question count and topic links. Later sessions start from it to see what is thin.
+
+**D-043 · 2026-12-16 · Claude** — **Supersedes D-041.** The prediction is **paper-stratified**: topic shares are estimated separately for each paper, s_p(t) = (w_p(t) + α·prior_p(t)) / (W_p + α), with the syllabus topics of that paper as a uniform prior (DGO: half uniform, half the DNB shares of the matching papers). P(t) = 1 − Π_p(1 − s_p(t))^10. Tiers: A ≥ 0.40, B ≥ 0.20. Momentum multiplies s_p by 1.25 for topics with an update in the last 3 years.
+*Why:* the corpus documents papers unevenly (some sessions are known for one paper only), so pooling over papers over-weighted the topics of the best-documented papers. The D-041 formula was never shipped in this form. *Details:* docs/PREDICTION.md.
+
+**D-044 · 2026-12-16 · Claude** — **Prior strength α = 48 (was 12), chosen by backtest, and the site states the model's weakness.** A rolling-origin backtest over the DNB sessions from 2022 (90 held-out questions) found that past topic frequency did **not** beat a uniform-over-syllabus baseline (log score −3.957 uniform vs −4.203 at α = 12 and −4.037 at α = 48); repetition of a topic within a paper was at chance (31% vs 32%). α = 48 was the best finite value tested. The High-yield page now has a "How reliable is this?" box with these numbers, and the in-sample share of past questions by tier.
+*Why:* D-007 asks for a clear prediction; honesty about its accuracy matters more than its clarity, because a student who skips tier C topics on a false promise loses marks. The data support the owner's other requirement (D-002, cover everything): full coverage is the right strategy, and the prediction is for ordering under time pressure.
+*Alternatives:* keep α = 12 (sharper tiers, worse out-of-sample); drop the prediction (loses the breadth signal and the per-topic history of past questions, which students value). *Status:* active; re-run `tools/backtest_prediction.py` after adding papers.
+
+**D-045 · 2026-12-16 · Claude** — **Essays are scheduled with FSRS too.** Each model-answer question gets an FSRS card state (`obg:qsrs`) rated with the same four grades after a full answer or a 5-minute outline drill (write the headings only). Older 3-level self-ratings are converted on first load.
+*Why:* one scheduler, one mental model for the student; essays need spaced retrieval as much as facts. Outline drills let a resident practise an answer's structure in 5 minutes instead of 16 (D-004, D-036).
+
+## F. Planner (assets/js/planner.js)
+
+**D-060 · 2026-12-16 · Claude** — **Two modes, recomputed daily.** *Complete*: all remaining chapters in curriculum order, obstetrics and gynaecology interleaved 55 : 45, at a pace = max(needed minutes ÷ (learning days × 0.8), 25 min/day), capped by the student's minutes after reviews and practice. *Triage* (needed > 85% of capacity): chapters sorted by predicted marks per minute; take whole chapters up to 85% of capacity, then "skims" (summary + high-yield cards, ~25% of the time), the rest "after the exam".
+*Why:* D-003 and D-004. The 0.8 factor leaves slack for missed days; the 85% cap leaves room for reviews that grow as cards accumulate.
+
+**D-061 · 2026-12-16 · Claude** — **Daily time split.** Review time is forecast as 0.012 min × active cards (about 0.07 reviews per active card per day at 90% retention × ~10 s per review), capped at 50% of the day; answer practice gets 15%; the rest goes to new chapters. The revision sprint is the last clamp(12% of days left, 7, 28) days.
+*Why:* reviews are the cheapest marks but grow without bound if new cards are added unchecked; the cap forces the plan to slow new learning before reviews crowd out everything. Numbers are first estimates: replace them with medians from real review logs (`obg:log`) once students share backups.
+
+**D-062 · 2026-12-16 · Claude** — **Exam sessions** are assumed in June and December (NBEMS has held DNB/DGO finals in both halves of the year); onboarding offers the next seven, and any date can be typed.
+
+**D-063 · 2026-12-16 · Claude** — **Card ids are written back into the notes file by the build** (` ^o41-7c2a`), from a hash of the chapter prefix and the card text (lengthened on collision). Once written, the id stays when the wording is edited, so authors never type ids.
+*Why:* progress is keyed to card ids; generated-but-not-stored ids would change whenever text changed and wipe students' history.
+
+**D-064 · 2026-12-16 · Claude** — **Scheduled check-in.** A scheduled task fires into the working session every 2 hours while the rebuild is in progress, so a usage-limit pause does not end the work (owner's instruction, 2026-12-16). It is deleted when the rebuild is reported finished.

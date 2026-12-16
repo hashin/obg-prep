@@ -12,7 +12,8 @@ sessions: DNB Dec 2021 P2 Q7   ; separated list of sessions where asked
 area: Obstetrics               Obstetrics | Haemorrhage | Labour | Medical disorders | Basic sciences |
                                Fetal medicine | Neonatology | Social obstetrics | Contraception | Gynaecology
 topic: Placenta previa         short topic label (used for grouping)
-chapters: 43, 41               Williams Obstetrics 26e chapter numbers
+topics: previa-accreta, aph    topic ids from content/topics.txt (first = main)
+chapters: 43, 41, G7           chapters: bare numbers = Williams Obstetrics 26e, G prefix = Williams Gynecology 4e
 marks: 4+6
 q: a) Question text. / b) Second part.     " / " becomes a line break
 ---
@@ -27,5 +28,6 @@ Source levels
 - `reported`: topic reported for that session in indexed or third-party copies; wording may differ.
 - `theme`: high-yield practice question on a recurring NBEMS theme (no session claimed).
 
-Model answers must be original writing (no text copied from the textbook) and cite Williams chapters in `chapters:`.
+Model answers must be original writing (no text copied from the textbooks) and cite chapters in `chapters:`.
+A question with a `sessions:` line is also counted in the past-question corpus (docs/PREDICTION.md); do not add it to `content/pyq/corpus.txt` again.
 Run `python3 tools/build.py` after editing.
