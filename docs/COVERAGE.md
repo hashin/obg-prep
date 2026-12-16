@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 4 of 114 · **flashcards:** 294 · **questions:** 64 · **past-question items:** 151 · **updates:** 22
+**Chapters with notes:** 5 of 114 · **flashcards:** 355 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -49,7 +49,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 35 | Stillbirth | — |  |  | 0% | 56/50 |
 | 36 | The Puerperium | — |  |  | 0% | 51/17 |
 | 37 | Puerperal Infection | — |  |  | 0% | 55/49 |
-| 38 | Contraception | — |  |  | 0% | 3/1 |
+| 38 | Contraception | draft | 5331 | 56 | 100% | 3/1 |
 | 39 | Sterilization | — |  |  | 0% | 68/68 |
 | 40 | Preeclampsia Syndrome | — |  |  | 0% | 15/15 |
 | 41 | Clinical Management of the Preeclampsia Syndrome | — |  |  | 0% | 32/28 |
@@ -89,7 +89,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 26/32 |
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/41 |
 | 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 38/33 |
-| 5 | Contraception and Sterilization | draft | 6362 | 61 | 100% | 2/1 |
+| 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
 | 6 | First-Trimester Abortion | — |  |  | 0% | 6/5 |
 | 7 | Ectopic Pregnancy | — |  |  | 0% | 25/24 |
 | 8 | Abnormal Uterine Bleeding | — |  |  | 0% | 10/18 |
