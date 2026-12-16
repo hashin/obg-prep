@@ -1,0 +1,568 @@
+# Williams Gynecology, 4th edition (Hoffman et al., McGraw Hill 2020) — concept outline
+#
+# Headings only (level 1 and level 2), cleaned by hand from OCR of the owner's scanned copy.
+# Where the OCR of a level-2 heading was illegible, the item was reconstructed from the chapter's
+# content and modernised spelling is used (e.g. haemorrhage). Check against the book when convenient.
+# No body text from the book is reproduced here or anywhere on the site (DECISIONS D-025).
+# Page numbers are PRINTED page numbers. In the owner's PDF, PDF page = printed page + 27.
+#
+# Format
+#   G<n> | <chapter title> | <book section> | <first printed page>-<last printed page>
+#   - <level-1 heading>: <level-2>; <level-2>; ...
+#
+# The build (tools/build.py) turns this into data/books.json and the per-chapter concept
+# checklists. Every level-1 and level-2 item is a "concept" that the chapter notes in
+# content/notes/gyn/gNN.md must explain; docs/COVERAGE.md reports which are covered.
+
+G1 | Well Woman Care | Benign General Gynecology | 2-28
+- Medical history: Gynaecological and obstetric history; Sexual history; Medications and family history; Review of systems
+- Physical examination: Breast examination; Pelvic examination; Examination interval; Care of the transgender patient
+- Preventive care: Immunization; Cancer screening; Lifestyle changes; Obesity; Cardiovascular disease; Chronic hypertension; Stroke; Dyslipidaemia; Diabetes mellitus; Thyroid disease; Geriatric screening; Mental health
+- Violence against women: Sexual violence; Child sexual abuse; Elder abuse; Intimate partner violence; Female genital mutilation
+
+G2 | Techniques Used for Imaging in Gynecology | Benign General Gynecology | 29-55
+- Sonography: Physics and instrumentation; Transvaginal and transabdominal technique; Doppler; Saline infusion sonography; 3-D sonography; Safety
+- Radiography: Intravenous pyelography; Voiding cystourethrography and positive-pressure urethrography; Hysterosalpingography; Selective salpingography; Bone densitometry
+- Computed tomography: Technique; Radiation dose; Use in gynaecology
+- Magnetic resonance imaging: Technique; Safety; Use in gynaecology
+- Nuclear medicine: PET and PET-CT; Sentinel lymph node mapping
+- Interventional radiology: Uterine artery embolisation; Image-guided drainage and biopsy
+
+G3 | Gynecologic Infection | Benign General Gynecology | 56-91
+- Normal vaginal flora: Vaginal pH; Altered flora; Bacterial vaginosis
+- Genital ulcer infections: Herpes simplex virus infection; Syphilis; Chancroid; Granuloma inguinale; Lymphogranuloma venereum
+- Infectious vaginitis: Initial evaluation; Vulvovaginal candidiasis; Trichomoniasis
+- Suppurative cervicitis: Neisseria gonorrhoeae; Chlamydia trachomatis; Mycoplasma genitalium
+- Pelvic inflammatory disease: Microbiology and pathogenesis; Diagnosis; Treatment; Tubo-ovarian abscess; Chronic pelvic inflammatory disease
+- Infectious warts and papules: External genital warts; Molluscum contagiosum
+- Pruritic infestations: Scabies; Pediculosis
+- Urinary tract infection: Asymptomatic bacteriuria; Acute cystitis; Acute pyelonephritis
+- Postoperative infection: Wound classification; Surgical site infection classification; Diagnosis; Specific infections (cuff cellulitis, pelvic abscess, necrotising fasciitis)
+- Other gynaecologic infections: Toxic shock syndrome; Vulvar abscess
+- Human immunodeficiency virus: Pathogenesis; Diagnosis; Treatment; Prevention (PrEP, PEP)
+
+G4 | Benign Disorders of the Lower Reproductive Tract | Benign General Gynecology | 92-110
+- Vulvar lesions: General approach; Diagnosis and vulvar biopsy
+- Vulvar dermatoses: Lichen simplex chronicus; Lichen sclerosus; Lichen planus; Inflammatory dermatoses (contact dermatitis, psoriasis, seborrhoeic dermatitis, intertrigo)
+- Manifestations of systemic disease: Acanthosis nigricans; Crohn disease; Behcet disease; Aphthous ulcers; Hidradenitis suppurativa
+- Disorders of pigmentation: Vitiligo; Lentigo and naevi; Acanthosis
+- Solid vulvar tumours: Epidermal and dermal lesions (acrochordon, seborrhoeic keratosis); Subcutaneous masses (lipoma, leiomyoma)
+- Cystic vulvar tumours: Bartholin gland duct cyst and abscess; Urethral diverticulum and Skene gland cysts; Epidermal inclusion cysts; Canal of Nuck cyst
+- Vulvodynia: Diagnosis; Treatment
+- Vulvovaginal trauma: Vulvar haematoma; Vaginal laceration
+- Vaginal conditions: Foreign body; Desquamative inflammatory vaginitis; Vaginal cysts; Vaginal adenosis
+
+G5 | Contraception and Sterilization | Benign General Gynecology | 111-136
+- Medical eligibility criteria: Categories 1-4; Special populations (adolescents, perimenopause, postpartum, medical disease)
+- Top-tier contraceptive methods: Intrauterine contraception (copper IUD, LNG-IUS); Progestin implants; Female sterilisation; Male sterilisation (vasectomy)
+- Second-tier contraceptive methods: Combined hormonal contraceptives (pill, patch, ring); Progestin-only contraceptives (DMPA, progestin-only pills)
+- Third-tier contraceptive methods: Barrier methods (condoms, diaphragm, cap, sponge); Fertility awareness-based methods; Lactational amenorrhoea
+- Fourth-tier contraceptive methods: Spermicides; Withdrawal
+- Emergency contraception: Hormone-based options (levonorgestrel, ulipristal); Copper-containing intrauterine devices
+
+G6 | First-Trimester Abortion | Benign General Gynecology | 137-160
+- Terminology: Pregnancy of unknown location; Early pregnancy loss definitions
+- Spontaneous abortion: Incidence; Fetal factors; Euploid abortion; Maternal factors; Clinical classification (threatened, incomplete, complete, missed, septic); Management
+- Recurrent miscarriage: Aetiology; Parental chromosomal abnormalities; Anatomic factors; Immunologic factors (antiphospholipid syndrome); Endocrinologic factors; Thrombophilias; Evaluation and treatment
+- Induced abortion: Rates; Indications; Abortion law; Counselling before abortion
+- Abortion techniques: Surgical abortion (manual and electric vacuum aspiration, D&C); Medication abortion (mifepristone, misoprostol, methotrexate)
+- Abortion consequences: Complications; Future pregnancy outcomes; Mental health
+- Postabortal contraception
+
+G7 | Ectopic Pregnancy | Benign General Gynecology | 161-178
+- Epidemiology
+- Risk factors
+- Pathophysiology
+- Clinical manifestations: Symptoms and signs; Beta-hCG and discriminatory zone; Sonography; Laparoscopy; Diagnostic algorithm
+- Management: Medical management (methotrexate regimens); Surgical management (salpingectomy, salpingostomy); Medical versus surgical therapy; Expectant management; Persistent trophoblast
+- Caesarean scar pregnancy
+- Interstitial pregnancy
+- Cervical pregnancy
+- Ovarian pregnancy
+- Heterotopic pregnancy
+- Other ectopic pregnancy sites: Abdominal pregnancy; Intramural pregnancy
+
+G8 | Abnormal Uterine Bleeding | Benign General Gynecology | 179-203
+- Pathophysiology: Endometrial haemostasis; Menstruation
+- Definitions: Normal menstrual parameters; Heavy menstrual bleeding; Intermenstrual bleeding
+- Aetiology: PALM-COEIN; Structural; Nonstructural
+- Diagnosis: History and physical examination; Laboratory evaluation; Endometrial biopsy; Sonography and saline infusion sonography; Hysteroscopy; Summary of diagnostic procedures
+- Endometrial abnormalities: Hyperplasia and intraepithelial neoplasia; Metaplasia; Endometritis; Endometrial polyps
+- Structural abnormalities: Uterine enlargement; Endocervical polyp; Caesarean scar defect (isthmocele); Arteriovenous malformation
+- External sources: Hormonal therapy; Anticoagulants
+- Systemic causes: Kidney, liver and thyroid disease; Coagulopathy (von Willebrand disease)
+- Ovulatory disorders
+- Primary endometrial dysfunction: Acute haemorrhage management; Levonorgestrel-releasing IUS; Combined hormonal contraceptives; Progestins; Tranexamic acid; Nonsteroidal anti-inflammatory drugs; Other agents (GnRH analogues); Uterine procedures (endometrial ablation, hysterectomy)
+
+G9 | Benign Uterine Pathology | Benign General Gynecology | 204-218
+- Leiomyomas: Pathogenesis; Classification (FIGO 0-8); Symptoms; Diagnosis; Medical treatment; Uterine artery embolisation and ablation; Surgery; Rare manifestations (benign metastasising, disseminated peritoneal leiomyomatosis, intravenous leiomyomatosis)
+- Adenomyosis: Pathophysiology; Diagnosis; Treatment
+- Haematometra: Pathophysiology; Diagnosis and treatment
+- Other uterine entities
+
+G10 | Benign Adnexal Mass | Benign General Gynecology | 219-232
+- Ovarian cysts as a group: Diagnosis; Sonographic risk stratification
+- Cysts with benign qualities
+- Cysts with indeterminate but probably benign qualities
+- Cysts with qualities suggesting malignancy: Management; Tumour markers and risk indices
+- Functional ovarian cysts: Follicular and corpus luteum cysts; Theca lutein cysts; Associated factors
+- Benign neoplastic ovarian cysts: Ovarian teratoma; Serous and mucinous cystadenoma; Endometrioma
+- Solid ovarian masses: Fibroma and thecoma; Brenner tumour
+- Adnexal torsion: Diagnosis; Management
+- Paraovarian masses
+- Fallopian tube pathology: Hydrosalpinx; Other tubal lesions
+
+G11 | Endometriosis | Benign General Gynecology | 233-252
+- Epidemiology
+- Pathophysiology: Pathogenesis (retrograde menstruation, coelomic metaplasia, induction, lymphovascular spread); Molecular mechanisms
+- Symptoms: Pain; Infertility; Symptoms from specific sites
+- Classification: ASRM revised classification; Other staging systems
+- Diagnostic evaluation: Physical examination; Imaging; Laparoscopy; Pathologic analysis
+- Treatment: Medical treatment of pain; Surgical treatment of pain; Endometriosis-related infertility
+
+G12 | Pelvic Pain | Benign General Gynecology | 253-278
+- Pain pathophysiology: Somatic or visceral pain; Neuropathic pain; Central sensitisation
+- Acute pain: History; Physical examination; Laboratory testing; Radiologic imaging; Diagnostic laparoscopy
+- Chronic pelvic pain: History; Physical examination; Testing; Treatment (analgesics, hormones, antiseizure drugs, antidepressants, physiotherapy, surgery); Specific causes of chronic pelvic pain
+- Dysmenorrhoea: Primary and secondary; Diagnosis; Treatment
+- Dyspareunia: Diagnosis; Treatment
+- Urologic aetiologies: Infection; Urethral diverticulum; Lower urinary tract stones; Interstitial cystitis/bladder pain syndrome; Other causes
+- Gastrointestinal disease: Colonic diverticular disease; Celiac disease; Inflammatory bowel disease; Functional bowel disorders (irritable bowel syndrome); Functional anorectal pain
+- Musculoskeletal aetiologies: Myofascial pain syndrome; Peripartum pelvic pain syndrome; Hernia
+- Neurologic aetiologies: Pudendal neuralgia; Piriformis syndrome; Ilioinguinal and iliohypogastric neuropathy
+- Pelvic congestion syndrome
+
+G13 | Breast Disease | Benign General Gynecology | 279-301
+- Anatomy: Ductal system; Lymphatic drainage
+- Development and physiology
+- Evaluation of a breast lump: Physical examination; Diagnostic imaging; Triple test; BI-RADS
+- Benign lumps and fibroepithelial neoplasms: Cysts; Fibroadenoma; Phyllodes tumour
+- Nipple discharge
+- Breast infections: Puerperal mastitis and abscess; Nonpuerperal infections
+- Mastalgia
+- Benign breast disease: Benign breast disease without atypia; Benign proliferative disease with atypia
+- Lobular carcinoma in situ
+- Ductal carcinoma in situ
+- Breast cancer risk factors: Breast cancer genetics; Hereditary breast-ovarian cancer syndrome; Risk stratification models
+- Breast cancer screening: Screening mammography and the controversy; Breast magnetic resonance imaging; Other breast imaging modalities; Screening physical examination
+- Invasive breast cancer: Tumour characteristics (receptor status); Breast cancer staging; Breast cancer treatment; Surveillance; Inflammatory breast cancer
+
+G14 | Psychosocial Issues and Female Sexuality | Benign General Gynecology | 302-319
+- Mood disorders: Major depression; Bipolar disorder; Screening tools
+- Anxiety disorders
+- Substance use disorders
+- Eating disorders: Anorexia and bulimia; Treatment
+- Menstruation-related disorders: Premenstrual syndrome and premenstrual dysphoric disorder; Pathophysiology; Diagnosis; Treatment
+- Perinatal disorders: Perinatal depression; Postpartum psychosis and other psychiatric disorders; Perinatal loss, trauma and grief
+- Menopausal transition and menopause
+- Late life: Evaluation and treatment
+- Overview of sexual health
+- Female sexual functioning: Female sexual response cycle; Female sexual dysfunction (desire, arousal, orgasm, pain disorders)
+- Assessment of sexual functioning: Brief assessment; Complete assessment
+- Treatment: Pharmacologic treatments (flibanserin, bremelanotide, testosterone); Psychologic treatments
+
+G15 | Pediatric and Adolescent Gynecology | Benign General Gynecology | 320-335
+- Physiology and anatomy: Hypothalamic-pituitary-ovarian axis in childhood; Anatomy of the child's genitalia
+- Gynaecologic examination: Positioning; Examination of the child and adolescent
+- Congenital anatomic anomalies: Labial adhesions; Imperforate hymen
+- Vulvitis: Allergic and contact dermatitis; Lichen sclerosus; Infection
+- Vulvovaginitis: Nonspecific vulvovaginitis; Specific infections; Foreign body
+- Genital trauma: Straddle and penetrating injuries; Sexual abuse evaluation
+- Ovarian tumours: Cysts and neoplasms in children
+- Breast development and disease: Polythelia; Breast shape and asymmetry; Absent breast development; Breast masses
+- Vaginal bleeding in childhood
+- Precocious puberty: Central precocious puberty; Peripheral precocious puberty; Heterosexual precocious puberty; Variations of normal puberty (premature thelarche, adrenarche, menarche)
+- Delayed puberty
+- Sexuality: Gender identity; Adolescent sexuality; Adolescent contraception
+
+G16 | Reproductive Endocrinology | Reproductive Endocrinology, Infertility, and the Menopause | 336-370
+- Hormone biosynthesis and mechanism of action: Peptide hormones; Steroid hormones; Two-cell two-gonadotropin theory
+- Receptor structure and function: G protein-coupled receptors; Receptor tyrosine kinases; Nuclear (steroid) receptors; Oestrogen and progesterone receptors
+- Hormone immunoassays: Stimulation and suppression tests
+- Hypothalamic-pituitary axis: Hypothalamic neuroendocrinology (GnRH pulse generator, kisspeptin); Anterior pituitary hormones; Hypothalamic releasing peptides; Other hypothalamic-pituitary axes (thyroid, adrenal, growth hormone, prolactin); Posterior pituitary peptides
+- Menstrual cycle: Follicular development; Menstrual cycle phases (follicular, ovulation, luteal); Luteal-follicle transition
+- Endometrium: Menstrual cycle changes; Regulation of endometrial function; Implantation window
+- Disorders of peptide and steroid hormones in reproduction: Hypothalamic abnormalities; Pituitary adenomas; Hyperprolactinaemia and its treatment
+- Oestrogens and progestins in clinical practice: Oestrogens; Progestogens; Selective oestrogen-receptor modulators; Selective progesterone-receptor modulators; Aromatase inhibitors; Androgens
+
+G17 | Amenorrhea | Reproductive Endocrinology, Infertility, and the Menopause | 371-388
+- Normal menstrual cycle
+- Classification system: Primary and secondary amenorrhoea; Compartment approach
+- Anatomic disorders: Congenital disorders (Mullerian agenesis, outflow obstruction); Acquired disorders (Asherman syndrome, cervical stenosis)
+- Hypergonadotropic hypogonadism: Heritable disorders (Turner syndrome, gonadal dysgenesis, FMR1 premutation); Acquired disorders (premature ovarian insufficiency, chemotherapy, radiation, autoimmune)
+- Hypogonadotropic hypogonadism: Hypothalamic disorders (functional hypothalamic amenorrhoea, Kallmann syndrome); Anterior pituitary gland disorders (Sheehan syndrome, adenomas)
+- Eugonadotropic amenorrhoea: Polycystic ovarian syndrome; Nonclassic congenital adrenal hyperplasia; Ovarian tumour; Hyperprolactinaemia and hypothyroidism
+- Evaluation: History; Physical examination; Laboratory testing (pregnancy test, TSH, prolactin, FSH, progestin challenge); Imaging
+- Treatment: Hormone replacement; Functional hypothalamic amenorrhoea; Polycystic ovarian syndrome; Infertility; Patient education
+
+G18 | Polycystic Ovarian Syndrome and Hyperandrogenism | Reproductive Endocrinology, Infertility, and the Menopause | 389-405
+- Definition: Polycystic ovarian syndrome (NIH 1990, Rotterdam 2003, AE-PCOS 2006 criteria); Ovarian hyperthecosis and other hyperandrogenic disorders
+- Incidence and aetiology
+- Pathophysiology: Gonadotropins; Insulin resistance; Androgens; Sex hormone-binding globulin; Anovulation
+- Signs and symptoms: Menstrual dysfunction; Hyperandrogenism (hirsutism, acne, alopecia); Insulin resistance; Obstructive sleep apnoea; Metabolic syndrome and cardiovascular disease; Endometrial neoplasia; Infertility; Complications in pregnancy; Psychologic health
+- Diagnosis: Thyroid-stimulating hormone; Prolactin; Testosterone, DHEAS and 17-hydroxyprogesterone; Gonadotropins; Measurements of insulin resistance and dyslipidaemia; Sonography
+- Treatment: Conservative treatment (weight loss); Oral contraceptives; Insulin sensitisers; Hirsutism treatment; Acne; Infertility
+
+G19 | Anatomic Disorders | Reproductive Endocrinology, Infertility, and the Menopause | 406-427
+- Normal embryology: Urinary system; Gonadal determination; Genital ducts; External genitalia
+- Disorders of sex development: Sex chromosome disorders; 46,XX DSD (congenital adrenal hyperplasia); 46,XY DSD (androgen insensitivity, 5-alpha-reductase deficiency); Ovotesticular DSD; Evaluation of the newborn with atypical genitalia
+- Defects of the bladder and perineum: Bladder exstrophy
+- Defects of the clitoris
+- Hymeneal defects: Imperforate hymen
+- Transverse vaginal septum
+- Longitudinal vaginal septum
+- Congenital vaginal cysts: Gartner duct cyst
+- Mullerian anomalies: Classification (ASRM 2021); Mullerian agenesis (MRKH); Unicornuate uterus; Uterus didelphys; Bicornuate uterus; Septate uterus; Arcuate uterus; Diethylstilbestrol-induced reproductive tract abnormalities
+- Fallopian tube anomalies
+- Ovarian anomalies: Supernumerary and accessory ovary
+
+G20 | Evaluation of the Infertile Couple | Reproductive Endocrinology, Infertility, and the Menopause | 428-449
+- Definitions and timing of evaluation
+- Aetiology of infertility
+- Medical history: Female history; Male history
+- Physical examination
+- Evaluation for anovulation: Clinical evaluation; Basal body temperature; Ovulation predictor kits; Serum progesterone; Endometrial biopsy; Sonography
+- Evaluation for diminished ovarian reserve: Follicle-stimulating hormone and oestradiol; Clomiphene citrate challenge test; Anti-Mullerian hormone; Antral follicle count
+- Evaluation for female anatomic abnormalities: Tubal and pelvic factors (HSG, sonohysterography, laparoscopy); Uterine abnormalities
+- Evaluation of male infertility: Normal spermatogenesis; Semen analysis (WHO reference values); Additional sperm testing; Hormonal evaluation; Testicular biopsy
+- Genetic screening: Genetic screening in the female; Genetic screening in the male (Y microdeletions, CFTR, karyotype)
+
+G21 | Treatment of the Infertile Couple | Reproductive Endocrinology, Infertility, and the Menopause | 450-472
+- Lifestyle therapies: Weight optimisation; Exercise; Smoking and alcohol
+- Correction of ovarian dysfunction: Hyperprolactinaemia; Hypothyroidism; Ovulation induction (clomiphene, letrozole, gonadotropins, pulsatile GnRH, ovarian drilling); Ovarian hyperstimulation syndrome; Multifetal gestation
+- Correction of diminished ovarian reserve
+- Correction of anatomic abnormalities: Tubal factors (tubal surgery, hydrosalpinx); Uterine factors (septum, fibroids, synechiae, polyps); Peritoneal disease (endometriosis)
+- Correction of cervical abnormalities
+- Correction of male infertility: Abnormal semen volume; Abnormal sperm count; Abnormal sperm motility or morphology; Varicocele; Surgical sperm retrieval
+- Unexplained infertility
+- Intrauterine insemination
+- Assisted reproductive technology: In vitro fertilisation; Intracytoplasmic sperm injection; Egg donation; Gestational carrier; Gamete or zygote intrafallopian transfer; Embryo, oocyte or ovarian tissue cryopreservation; In vitro maturation; Preimplantation genetic testing; ART complications
+
+G22 | Menopause and the Mature Woman | Reproductive Endocrinology, Infertility, and the Menopause | 473-511
+- Menopausal transition: Definitions (STRAW+10); Influential factors
+- Physiologic changes: Hypothalamic-pituitary-ovarian axis; Endometrium; Menstrual disturbances; Adrenal steroid levels; Central thermoregulation (vasomotor symptoms)
+- Patient evaluation: Gonadotropin and oestrogen levels
+- The mature woman
+- Hormone treatment history and controversies: Women's Health Initiative; Risk of venous thromboembolism; Breast cancer risk; Timing hypothesis
+- Current approaches to hormone therapy: Benefits and risks; Other decision-making considerations; Routes and regimens; Duration of systemic hormone therapy
+- Vasomotor symptom treatment: Hormonal therapy; Nonhormonal central nervous system agents (SSRIs/SNRIs, gabapentin, clonidine, neurokinin-3 receptor antagonists); Over-the-counter supplements
+- Bone health: Bone remodelling; Osteopenia and osteoporosis; Diagnosis (DXA, FRAX)
+- Osteoporosis treatment: Indications; Hormonal options; Nonhormonal antiresorptive agents (bisphosphonates, denosumab); Parathyroid hormone-receptor agonists; Sclerostin inhibitor; Nonpharmacologic therapy
+- Genitourinary syndrome of menopause: Terminology; Vulvovaginal changes; Clinical findings; Treatment; Dyspareunia; Urogynaecologic changes
+- Psychosocial changes: Libido changes; Depression
+- Central nervous system: Sleep dysfunction and fatigue; Cognitive dysfunction
+- Other physiologic changes: Cardiovascular changes; Weight gain and fat distribution; Breast changes; Dermatologic changes; Dental changes
+
+G23 | Urinary Incontinence | Female Pelvic Medicine and Reconstructive Surgery | 512-535
+- Definitions: Stress, urgency, mixed, overflow, functional incontinence; Overactive bladder
+- Epidemiology: Childbirth; Ageing; Obesity; Other factors
+- Pathophysiology: Continence mechanism; Bladder filling; Bladder emptying; Incontinence theories (urethral hypermobility, intrinsic sphincter deficiency)
+- Diagnosis: History and bladder diary; Physical examination (cough stress test, Q-tip test); Postvoid residual; Urinalysis; Urodynamic testing
+- Treatment: Conservative/nonsurgical (pelvic floor muscle training, behavioural therapy, pessary); Treatment of stress urinary incontinence (midurethral slings, Burch, bulking); Treatment of urgency urinary incontinence (antimuscarinics, beta-3 agonists, onabotulinumtoxinA, neuromodulation)
+
+G24 | Pelvic Organ Prolapse | Female Pelvic Medicine and Reconstructive Surgery | 536-557
+- Epidemiology
+- Risk factors: Obstetrics-related risks; Age; Connective tissue disease; Race; Intra-abdominal pressure; Genetic factors
+- Description and classification: Visual descriptors; Pelvic Organ Prolapse Quantification (POP-Q); Baden-Walker
+- Pathophysiology: Levator ani muscle; Connective tissue; Vaginal wall; Defect theory of pelvic support; DeLancey levels of vaginal support
+- Patient evaluation: Symptoms; Physical examination
+- Nonsurgical treatment: Pessaries; Pelvic floor muscle training
+- Surgical treatment: Reconstructive procedures (apical, anterior, posterior); Mesh in reconstructive pelvic surgery; Concomitant prolapse and incontinence surgery; Obliterative procedures
+
+G25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | Female Pelvic Medicine and Reconstructive Surgery | 558-573
+- Anal incontinence: Epidemiology; Incontinence risks (obstetric anal sphincter injury); Anatomy of the continence mechanism; Diagnosis (endoanal sonography, manometry); Treatment
+- Anorectal disorders: Faecal incontinence; Functional anorectal pain; Functional defecation disorders; Haemorrhoids; Rectal prolapse
+- Rectovaginal fistula: Definition and classification; Diagnosis; Treatment
+
+G26 | Genitourinary Fistula and Urethral Diverticulum | Female Pelvic Medicine and Reconstructive Surgery | 574-587
+- Genitourinary fistula: Pathophysiology; Classification; Aetiology (obstetric trauma, pelvic surgery, other causes); Symptoms; Diagnosis (dye tests, cystoscopy, imaging); Treatment (conservative, surgical, timing); Other genitourinary fistulas (ureterovaginal, vesicouterine)
+- Urethral diverticulum: Classification; Symptoms; Diagnosis (physical examination, cystourethroscopy, MRI); Treatment
+
+G27 | Principles of Chemotherapy | Gynecologic Oncology | 588-605
+- Biology of cancer growth: The cell cycle; Cancer cell growth; Doubling time; Cell kinetics; Log kill hypothesis
+- Pharmacologic principles: Dosing and dose intensity; Administration route and excretion; Drug interactions and allergic reaction; Therapeutic index
+- Chemotherapeutic drugs: Antimetabolites; Alkylating agents; Antitumour antibiotics; Plant-derived agents (taxanes, vinca alkaloids, topoisomerase inhibitors); Miscellaneous; Hormonal agents
+- Biological and targeted therapy: Antiangiogenesis agents (bevacizumab); Poly(ADP-ribose) polymerase inhibitors; Immunotherapy (checkpoint inhibitors); Mammalian target of rapamycin inhibitors
+- Side effects: Bone marrow toxicity; Gastrointestinal toxicity; Dermatologic toxicity; Neurotoxicity; Other organ toxicity
+- Growth factors: Granulocyte colony-stimulating factors; Erythropoiesis-stimulating agents
+- Tumour profiling
+- Cancer drug development: Clinical trial phases
+
+G28 | Principles of Radiation Therapy | Gynecologic Oncology | 606-619
+- Radiation physics: Electromagnetic radiation; Particle radiation; Radiation sources; Teletherapy; Brachytherapy
+- Radiation biology: DNA molecule as radiation target; Photoelectric and Compton effects; Cell death; Four Rs of radiobiology; Linear-quadratic theory; Oxygen effect
+- Radiation oncology practice: Radiation fractionation schemes; Radiation dosing; Tumour control probability
+- Radiation therapy and surgery
+- Radiation and chemotherapy (radiosensitisation)
+- Normal tissue response to radiation therapy: Acute and late effects (bowel, bladder, vagina, ovary)
+- Radiation-induced carcinogenesis
+
+G29 | Preinvasive Lesions of the Lower Anogenital Tract | Gynecologic Oncology | 620-653
+- Lower anogenital tract neoplasia: Terminology (LAST, LSIL/HSIL)
+- Anatomic considerations: External genitalia; Vagina; Cervix (squamocolumnar junction, transformation zone)
+- Human papillomavirus: Basic virology; Epidemiology; Infection outcomes and natural history; Infection diagnosis; Infection treatment; HPV vaccination
+- Cervical intraepithelial neoplasia: Risk factors; Natural history
+- Cervical intraepithelial neoplasia diagnosis: Current cervical cancer screening (cytology, HPV testing, co-testing); The Bethesda System; Colposcopy; Biopsy; Pregnancy
+- Cervical intraepithelial neoplasia management: Risk-based management (ASCCP 2019); Abnormal cytology; Adenocarcinoma in situ
+- Cervical intraepithelial neoplasia treatment: Ablation; Excision (LEEP, cold-knife conisation); Surveillance after treatment or regression; Hysterectomy
+- Vaginal intraepithelial neoplasia: Diagnosis; Treatment; Prognosis
+- Vulvar intraepithelial neoplasia: Pathophysiology; Classification (HSIL vs differentiated VIN); Diagnosis; Treatment; Prognosis and prevention
+- Anal intraepithelial neoplasia: Pathophysiology; Diagnosis; Treatment
+
+G30 | Cervical Cancer | Gynecologic Oncology | 654-675
+- Incidence
+- Risks
+- Pathophysiology: Tumorigenesis; Spread
+- Histologic types: Squamous cell carcinoma; Adenocarcinomas; Other tumour types
+- Diagnosis: Symptoms; Physical examination; Papanicolaou test and cervical biopsy; Conisation
+- Staging: FIGO clinical-imaging-pathologic staging
+- Radiologic imaging: Magnetic resonance imaging; Computed tomography; Positron emission tomography
+- Lymph node dissection: Sentinel node mapping
+- Prognosis
+- Early-stage primary disease treatment: Stage IA (conisation, simple hysterectomy); Stages IB1-IIA (radical hysterectomy, radical trachelectomy, chemoradiation); Adjuvant treatment (Sedlis and Peters criteria)
+- Advanced-stage primary disease treatment: Stages IIB to IVA (concurrent chemoradiation, brachytherapy); Stage IVB
+- Surveillance: Following surgery; Following radiation; Hormone therapy
+- Secondary disease: Recurrence; Pelvic exenteration for secondary disease
+- Palliative care
+- Management during pregnancy: Diagnosis; Early cervical cancer in pregnancy; Advanced cervical cancer in pregnancy
+
+G31 | Vulvar Cancer | Gynecologic Oncology | 676-690
+- Relevant anatomy: Lymphatic drainage
+- Epidemiology: Risk factors; HPV-associated and HPV-independent pathways
+- Squamous cell carcinoma: Symptoms; Cancer patient evaluation; Staging (FIGO 2021); Prognostic factors
+- Treatment: Surgery (wide local excision, radical vulvectomy, groin node dissection, sentinel node biopsy); Microinvasive tumours (stage IA); Stage I-II; Stage III-IVA; Radiation and chemoradiation
+- Surveillance
+- Recurrent disease: Vulvar recurrences; Groin recurrences; Distant recurrences
+- Management during pregnancy
+- Verrucous carcinoma
+- Melanoma: Clinical presentation and staging; Treatment
+- Basal cell carcinoma
+- Bartholin gland carcinoma
+- Vulvar sarcoma
+- Vulvar Paget disease
+- Cancer metastatic to the vulva
+
+G32 | Vaginal Cancer | Gynecologic Oncology | 691-698
+- Relevant anatomy
+- Incidence
+- Squamous cell carcinoma: Risks; Diagnosis; Staging and classification; Treatment; Prognosis
+- Adenocarcinoma: Clear cell adenocarcinoma (DES exposure)
+- Mesenchymal tumours: Embryonal rhabdomyosarcoma (sarcoma botryoides); Leiomyosarcoma
+- Vaginal melanoma
+
+G33 | Endometrial Cancer | Gynecologic Oncology | 699-721
+- Epidemiology and risk factors: Obesity and unopposed oestrogen; Tamoxifen; Lynch syndrome; Protective factors
+- Endometrial hyperplasia: Classification (WHO hyperplasia without atypia, atypical hyperplasia/EIN); Treatment (progestins, LNG-IUS, hysterectomy)
+- Endometrial cancer: Prevention; Diagnosis (postmenopausal bleeding, endometrial thickness, sampling); Pathology (endometrioid, serous, clear cell, carcinosarcoma; molecular classification); Staging; Treatment (surgical staging, sentinel nodes, adjuvant radiation and chemotherapy); Fertility-sparing treatment; Prognostic factors; Recurrent disease; Hormonal therapy and immunotherapy
+
+G34 | Uterine Sarcoma | Gynecologic Oncology | 722-731
+- Epidemiology and pathogenesis
+- Diagnosis: Signs and symptoms; Endometrial sampling; Imaging; Role of the generalist (morcellation risk)
+- Pathology: Leiomyosarcoma; Smooth muscle tumour of uncertain malignant potential; Endometrial stromal tumours (low-grade and high-grade ESS, undifferentiated uterine sarcoma); Adenosarcoma
+- Patterns of spread
+- Staging
+- Treatment of early-stage disease: Surgery; Surveillance; Adjuvant chemotherapy; Adjuvant radiation; Fertility-sparing management
+- Treatment of advanced or recurrent disease: Leiomyosarcoma; Endometrial stromal tumours
+- Survival and prognostic factors
+
+G35 | Epithelial Ovarian Cancer | Gynecologic Oncology | 732-755
+- Epidemiology and risk factors: Reproductive factors; Hereditary breast and ovarian cancer (BRCA1/2); Lynch syndrome
+- Screening
+- Prevention: Oral contraceptives; Risk-reducing salpingo-oophorectomy; Opportunistic salpingectomy
+- Low-malignant-potential (borderline) tumours: Pathology; Treatment; Prognosis
+- Epithelial ovarian cancer: Pathogenesis (tubal origin of high-grade serous carcinoma; type I and type II); Diagnosis (symptoms, CA-125, imaging, risk of malignancy index); Role of the generalist; Pathology; Fallopian tube carcinoma; Primary peritoneal carcinoma; Secondary tumours (Krukenberg)
+- Patterns of spread
+- Staging
+- Management of early-stage ovarian cancer: Surgical staging; Adjuvant chemotherapy
+- Management of advanced ovarian cancer: Primary cytoreductive surgery; Neoadjuvant chemotherapy and interval debulking; Platinum-taxane chemotherapy; Intraperitoneal chemotherapy; Maintenance therapy (PARP inhibitors, bevacizumab)
+- Management of patients in remission: Surveillance
+- Management of recurrent ovarian cancer: Platinum-sensitive and platinum-resistant disease; Secondary cytoreduction
+- Palliation of end-stage ovarian cancer: Bowel obstruction; Ascites and effusions
+- Prognostic factors
+
+G36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | Gynecologic Oncology | 756-773
+- Malignant ovarian germ cell tumours: Epidemiology; Diagnosis (tumour markers: AFP, hCG, LDH); Pathology (dysgerminoma, yolk sac tumour, immature teratoma, embryonal carcinoma, choriocarcinoma, mixed); Staging; Treatment (fertility-sparing surgery, BEP chemotherapy); Prognosis; Management during pregnancy
+- Ovarian sex cord-stromal tumours: Epidemiology; Diagnosis (inhibin, oestrogen and androgen effects); Pathology (adult and juvenile granulosa cell tumour, thecoma-fibroma, Sertoli-Leydig cell tumour, steroid cell tumour, gynandroblastoma); Staging; Treatment; Prognosis; Management during pregnancy
+
+G37 | Gestational Trophoblastic Disease | Gynecologic Oncology | 774-791
+- Epidemiology and risk factors
+- Hydatidiform mole: Complete hydatidiform mole; Partial hydatidiform mole; Diagnosis; Treatment (suction evacuation); Postevacuation surveillance (hCG); Prophylactic chemotherapy; Ectopic molar pregnancy; Coexistent fetus
+- Gestational trophoblastic neoplasia: Histologic classification (invasive mole, choriocarcinoma, placental site trophoblastic tumour, epithelioid trophoblastic tumour); Diagnosis (FIGO criteria); Staging and WHO prognostic score; Treatment (single-agent methotrexate or actinomycin D; EMA-CO); Posttreatment surveillance; Subsequent pregnancy
+
+G38 | Anatomy | Aspects of Gynecologic Surgery | 792-821
+- Anterior abdominal wall: Skin and subcutaneous layer; Rectus sheath; Umbilicus; Blood supply (inferior epigastric vessels); Innervation (ilioinguinal, iliohypogastric)
+- Bony pelvis: Pelvic bones and joints; Pelvic openings (greater and lesser sciatic foramina, obturator canal)
+- Pelvic wall muscles and fascia: Pelvic wall muscles; Pelvic fascia (endopelvic fascia)
+- Pelvic floor: Levator ani muscles; Perineal membrane; Pelvic floor innervation
+- Pelvic blood supply: Internal iliac artery branches; Ovarian vessels; Collateral circulation
+- Pelvic innervation: Somatic; Autonomic (superior and inferior hypogastric plexus)
+- Pelvic viscera: Uterus and supports (cardinal and uterosacral ligaments); Ovaries and uterine (fallopian) tubes; Lower urinary tract structures (bladder, urethra, ureter course); Sigmoid colon and rectum
+- Retroperitoneal and extraperitoneal surgical spaces: Pelvic sidewall (paravesical and pararectal spaces); Presacral space; Retropubic space (space of Retzius); Vesicovaginal and rectovaginal spaces
+- Vulva and perineum: Pudendum/vulva; Perineal body; Superficial and deep perineal pouches; Blood supply, lymphatics and innervation (pudendal nerve)
+- Relevant thigh anatomy: Femoral triangle; Femoral nerve; Obturator nerve
+
+G39 | Preoperative Considerations | Aspects of Gynecologic Surgery | 822-838
+- Preoperative patient evaluation
+- Pulmonary evaluation: Risk factors; Diagnostic evaluation; Risk reduction
+- Cardiac evaluation: Risk factors; Preoperative cardiac guidelines; Prevention strategies
+- Hepatic evaluation
+- Renal evaluation
+- Haematologic evaluation: Anaemia; Individuals declining transfusion; Coagulopathies; Oral anticoagulation and bridging
+- Endocrine evaluation: Diabetes mellitus; Hyperthyroidism and hypothyroidism; Adrenal insufficiency (stress-dose steroids)
+- Diagnostic testing guidelines
+- Informed consent
+- Infection prophylaxis: Antibiotic prophylaxis by procedure; Endocarditis prophylaxis
+- Enhanced recovery after surgery
+- Gastrointestinal bowel preparation
+- Thromboembolism prevention: Risk assessment (Caprini); Hormone discontinuation; Prophylaxis options
+
+G40 | Intraoperative Considerations | Aspects of Gynecologic Surgery | 839-872
+- Surgical safety: Checklists; Retained surgical items; Fire safety
+- Surgical assistant
+- Anaesthesia selection: General, regional, local; Paracervical block; Intrauterine instillation
+- Nerve injury prevention: Pelvic sidewall dissection; Dorsal lithotomy (femoral, peroneal, sciatic nerves); Brachial plexus
+- Surgical incisions: Incision creation; Vertical versus transverse incisions
+- Wound closure: Peritoneum and fascia; Subcutaneous adipose layer and skin
+- Instruments: Scalpel and blades; Scissors; Needle holders; Tissue forceps; Retractors; Tissue clamps; Suction tips
+- Needles, sutures and knots: Needles; Sutures (absorbable vs permanent, braided vs monofilament); Knots
+- Adhesion prevention
+- Electrosurgery: Monopolar electrosurgery; Bipolar electrosurgery; Argon plasma coagulation; Electrosurgical injury
+- Ultrasonic energy
+- Management of haemorrhage: Autologous donation and cell salvage; Proper surgical method; Steps of haemorrhage management; Specific sites of bleeding (presacral, internal iliac ligation)
+- Fluid resuscitation and blood transfusion: Clinical assessment; Fluid resuscitation; Red blood cell replacement; Platelet replacement; Factor replacement; Massive transfusion
+- Adjacent organ surgical injury: Lower urinary tract; Bladder injury; Urethral injury; Ureteral injury; Universal cystoscopy; Bowel injury; Vascular injury
+
+G41 | Minimally Invasive Surgery Fundamentals | Aspects of Gynecologic Surgery | 873-906
+- Factors in choosing laparoscopy: Patient factors (obesity, prior surgery, pregnancy); Physiology of pneumoperitoneum
+- Patient preparation: Prophylaxis; Preoperative bowel preparation; Anaesthesia selection; Consent; Positioning
+- Operating room organisation: Operating equipment
+- Laparoscopic instruments: Instrument anatomy; Disposable versus reusable; Manipulators; Scissors; Suction and irrigation devices; Tissue extraction tools; Laparoscopic optics; Energy devices
+- Robotic surgery
+- Laparoscopic anatomy and entry: Anterior abdominal wall; Veress needle, open (Hasson) and direct entry; Alternative entry sites (Palmer point); Single-port access laparoscopy; Gasless laparoscopy; Tissue extraction (morcellation); Abdominal entry closure
+- Surgical basics: Tissue approximation; Laparoscopic suturing
+- Complications of laparoscopy: Vascular and bowel injury; Gas embolism; Port-site hernia
+- Hysteroscopic considerations: Patient consenting; Patient preparation
+- Hysteroscopic instruments: Rigid hysteroscope; Office (Bettocchi) hysteroscope; Flexible hysteroscope; Hysteroscopic electrosurgery; Gas distension; Fluid media
+- Hysteroscopic complications: Uterine perforation; Volume overload; Acute hyponatraemia; Cervical stenosis; Haemorrhage; Gas embolisation
+
+G42 | Postoperative Considerations | Aspects of Gynecologic Surgery | 907-929
+- Post-anaesthesia care unit
+- Postoperative orders: Physiologic stress response; Enhanced recovery after surgery; Fluid and electrolytes; Pain management; Urinary drainage; Ambulation; Hormone replacement therapy; Lung expansion modalities
+- Pulmonary complications: Acute respiratory failure; Atelectasis; Hospital-acquired and ventilator-associated pneumonia; Acute respiratory distress syndrome; Obstructive sleep apnoea
+- Venous thromboembolism: Pulmonary embolism; Deep-vein thrombosis; Management
+- Cardiovascular complications: Myocardial infarction; Hypertension; Arrhythmia
+- Gastrointestinal complications: Postoperative nausea and vomiting; Bowel function and diet resumption; Ileus; Bowel obstruction; Nutrition
+- Urinary complications: Oliguria; Urinary retention
+- Psychiatric complications: Delirium
+- Fluid and electrolyte abnormalities: Hypovolaemic shock; Hyponatraemia; Hypokalaemia; Hyperkalaemia
+- Endocrine complications: Thyroid storm; Diabetes mellitus; Adrenal crisis
+- Postoperative fever: Pathophysiology; Clinical evaluation
+- Postoperative wound: Acute wound healing; Wound dehiscence and evisceration; Surgical site infection
+
+G43 | Surgeries for Benign Gynecologic Disorders | Atlas of Gynecologic Surgery | 930-1015
+- 43-1 Midline vertical incision
+- 43-2 Pfannenstiel incision
+- 43-3 Cherney incision
+- 43-4 Maylard incision
+- 43-5 Ovarian cystectomy
+- 43-6 Salpingo-oophorectomy
+- 43-7 Interval partial salpingectomy (Pomeroy and Parkland)
+- 43-8 Salpingectomy and salpingostomy
+- 43-9 Cornuostomy and cornual wedge resection
+- 43-10 Abdominal myomectomy
+- 43-11 Vaginal myomectomy for prolapsed leiomyoma
+- 43-12 Abdominal hysterectomy
+- 43-13 Vaginal hysterectomy
+- 43-14 Trachelectomy
+- 43-15 Suction dilation and curettage
+- 43-16 Sharp dilation and curettage
+- 43-17 Hymenectomy
+- 43-18 Bartholin gland duct incision and drainage
+- 43-19 Bartholin gland duct marsupialisation
+- 43-20 Bartholin gland duct cystectomy
+- 43-21 Vulvar abscess incision and drainage
+- 43-22 Vestibulectomy
+- 43-23 Labia minora reduction
+- 43-24 Defibulation
+- 43-25 Vaginal septum excision
+- 43-26 Neovagina creation (McIndoe)
+- 43-27 Excision of preinvasive cervical lesions: Loop electrosurgical excision procedure; Cold-knife conisation; Laser conisation
+- 43-28 Ablation of preinvasive cervical lesions: Cervical cryotherapy; Carbon dioxide laser cervical ablation
+- 43-29 Treatment of vulvar intraepithelial neoplasia: Wide local excision; Carbon dioxide laser vaporisation
+
+G44 | Minimally Invasive Surgery | Atlas of Gynecologic Surgery | 1016-1074
+- 44-1 Diagnostic laparoscopy
+- 44-2 Laparoscopic sterilisation
+- 44-3 Laparoscopic salpingectomy
+- 44-4 Laparoscopic salpingostomy
+- 44-5 Laparoscopic ovarian cystectomy
+- 44-6 Laparoscopic salpingo-oophorectomy
+- 44-7 Ovarian drilling
+- 44-8 Laparoscopic myomectomy
+- 44-9 Laparoscopic supracervical hysterectomy
+- 44-10 Laparoscopic-assisted vaginal hysterectomy
+- 44-11 Total laparoscopic hysterectomy
+- 44-12 Diagnostic hysteroscopy
+- 44-13 Hysteroscopic polypectomy
+- 44-14 Hysteroscopic myomectomy
+- 44-15 Endometrial ablation procedures
+- 44-16 Hysteroscopic septoplasty
+- 44-17 Proximal fallopian tube cannulation
+- 44-18 Lysis of intrauterine adhesions
+
+G45 | Surgeries for Pelvic Floor Disorders | Atlas of Gynecologic Surgery | 1075-1159
+- 45-1 Diagnostic and operative cystoscopy and urethroscopy
+- 45-2 Lower urinary tract injury repair: Bladder injury; Vesicovaginal fistula repair (Latzko, layered); Ureteral injury (ureteroneocystostomy, ureteroureterostomy)
+- 45-3 Burch colposuspension
+- 45-4 Retropubic midurethral sling
+- 45-5 Transobturator midurethral sling
+- 45-6 Pubovaginal sling
+- 45-7 Urethral bulking injections
+- 45-8 Urethrolysis
+- 45-9 Midurethral sling release
+- 45-10 Urethral diverticulum repair
+- 45-11 Martius bulbospongiosus fat pad flap
+- 45-12 Sacral neuromodulation
+- 45-13 Anterior colporrhaphy
+- 45-14 Abdominal paravaginal defect repair
+- 45-15 Posterior colporrhaphy
+- 45-16 Perineorrhaphy
+- 45-17 Abdominal sacrocolpopexy
+- 45-18 Minimally invasive sacrocolpopexy
+- 45-19 Vaginal uterosacral ligament suspension
+- 45-20 Abdominal uterosacral ligament suspension
+- 45-21 Sacrospinous ligament fixation
+- 45-22 McCall culdoplasty
+- 45-23 Colpocleisis
+- 45-24 Anal sphincteroplasty
+- 45-25 Rectovaginal fistula repair
+
+G46 | Surgeries for Gynecologic Malignancies | Atlas of Gynecologic Surgery | 1160-1248
+- 46-1 Radical abdominal hysterectomy (type III)
+- 46-2 Modified radical abdominal hysterectomy (type II)
+- 46-3 Minimally invasive radical hysterectomy
+- 46-4 Total pelvic exenteration
+- 46-5 Anterior pelvic exenteration
+- 46-6 Posterior pelvic exenteration
+- 46-7 Incontinent urinary conduit
+- 46-8 Continent urinary conduit
+- 46-9 Vaginal reconstruction
+- 46-10 Pelvic lymphadenectomy
+- 46-11 Paraaortic lymphadenectomy
+- 46-12 Minimally invasive staging for gynaecologic malignancies
+- 46-13 En bloc pelvic resection
+- 46-14 Omentectomy
+- 46-15 Splenectomy
+- 46-16 Diaphragmatic surgery
+- 46-17 Colostomy
+- 46-18 Large bowel resection
+- 46-19 Ileostomy
+- 46-20 Small bowel resection
+- 46-21 Low anterior resection
+- 46-22 Intestinal bypass
+- 46-23 Appendectomy
+- 46-24 Skinning vulvectomy
+- 46-25 Radical partial vulvectomy
+- 46-26 Radical complete vulvectomy
+- 46-27 Inguinofemoral lymphadenectomy
+- 46-28 Reconstructive grafts and flaps

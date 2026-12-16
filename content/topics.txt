@@ -1,0 +1,155 @@
+# Topic taxonomy: the spine that links both books, both exams, past questions, notes, cards and predictions.
+# One topic per line:   id | area | title | DGO papers | DNB papers | Obstetrics 26e chapters | Gynecology 4e chapters
+#   id      short, lowercase, never change it once published (cards, questions and corpus lines refer to it)
+#   area    BAS basic sciences · EARLY early pregnancy · ANC antenatal & fetal medicine · LAB labour & delivery ·
+#           HEM haemorrhage · HTN hypertension · MED medical disorders · FET preterm/growth/multiple · PUER puerperium & newborn ·
+#           SOC social obstetrics, programmes & law · CONTRA contraception & abortion care · GEN general gynaecology ·
+#           REPRO reproductive endocrinology & infertility · URO urogynaecology · ONC gynaecological oncology · SURG operative & perioperative
+#   papers  which theory papers the topic is examined in, e.g. 1,2  (DGO has papers 1-3, DNB has 1-4)
+#   chapters  comma-separated chapter numbers; leave empty if the book does not cover it
+# Edit freely; run python3 tools/build.py afterwards. See docs/CONTENT-GUIDE.md.
+
+pelvis-anatomy | BAS | Bony pelvis, pelvic types and obstetric diameters | 1,2 | 1,2 | 2 |
+pelvic-floor-anatomy | BAS | Pelvic floor, perineum and anal sphincter complex | 1 | 1,3 | 2 | 38
+genital-vasc-lymph | BAS | Blood supply, lymphatic drainage and innervation of the genital tract | 1 | 1,3 | 2 | 38
+ureter-anatomy | BAS | Ureter and bladder: surgical anatomy and urinary tract injury | 1,3 | 1,3 | 2 | 38,40,45
+mullerian | BAS | Müllerian anomalies and congenital genitourinary abnormalities | 1,3 | 1,3 | 3 | 19
+dsd | REPRO | Disorders of sex development | 1,3 | 1,3 | 3 | 19
+physiology-cvs | BAS | Cardiovascular and haemodynamic changes in pregnancy | 1 | 1 | 4 |
+physiology-systems | BAS | Haematological, renal, respiratory, endocrine and metabolic adaptations to pregnancy | 1 | 1 | 4 |
+placenta | BAS | Implantation, placentation, placental hormones and the immunology of pregnancy | 1 | 1 | 5 |
+placenta-cord-abn | ANC | Placental and umbilical cord abnormalities (incl. vasa previa, single artery) | 2 | 2,4 | 6 |
+fetal-physiology | BAS | Embryogenesis, fetal circulation and fetal physiology | 1 | 1 | 7 |
+amniotic-fluid | ANC | Amniotic fluid: physiology, oligohydramnios and polyhydramnios | 1,2 | 1,2 | 7,14 |
+teratology | BAS | Teratology, drugs in pregnancy and lactation | 1 | 1 | 8 |
+genetics | BAS | Genetics: chromosomal, single-gene and genomic disorders and testing | 1 | 1,4 | 16 |
+prenatal-dx | ANC | Prenatal screening and diagnosis (aneuploidy screening, NIPT, CVS, amniocentesis) | 1,2 | 1,2,4 | 17 |
+menstrual-physiology | BAS | Menstrual cycle, ovulation and the hypothalamic-pituitary-ovarian axis | 1 | 1 | | 16
+reproductive-endo | REPRO | Reproductive hormones, receptors, prolactin and steroidogenesis | 1 | 1 | | 16
+ovarian-reserve | REPRO | Ovarian reserve markers (AMH, AFC, FSH) | 1,3 | 1,3 | | 20
+pharmacology | BAS | Applied pharmacology: uterotonics, tocolytics, MgSO4, hormones | 1 | 1 | 26,41,44,45 |
+research-methods | BAS | Research methodology, biostatistics, evidence-based medicine and ethics | 1 | 1,4 | |
+labour-physiology | BAS | Physiology of labour: myometrial contraction, cervical ripening, parturition | 1,2 | 1,2 | 21 |
+miscarriage | EARLY | Miscarriage and second-trimester pregnancy loss | 2 | 2 | 11 | 6
+rpl | EARLY | Recurrent pregnancy loss | 2 | 2,3 | 11,62 | 6
+cervical-insufficiency | EARLY | Cervical insufficiency and cerclage | 2 | 2 | 11,45 |
+ectopic | EARLY | Ectopic pregnancy (tubal, PUL, caesarean scar, cervical, heterotopic) | 2,3 | 2,3,4 | 12 | 7
+gtd | EARLY | Gestational trophoblastic disease and neoplasia | 2,3 | 2,3 | 13 | 37
+hyperemesis | MED | Nausea, vomiting and hyperemesis gravidarum | 2 | 2 | 57 |
+abortion-care | CONTRA | Abortion care: medical and surgical methods, first and second trimester | 2,3 | 2,3 | 11 | 6
+reproductive-law | SOC | MTP Act 2021, PCPNDT Act, ART and Surrogacy Acts | 1,3 | 1,4 | 11 | 6,21
+preconception | ANC | Preconception counselling | 1,2 | 1,2 | 9 |
+antenatal-care | ANC | Antenatal care, nutrition, weight gain and immunisation in pregnancy | 2 | 2,4 | 10 |
+obstetric-imaging | ANC | Obstetric ultrasound and Doppler | 2 | 2,4 | 14 |
+fetal-anomalies | ANC | Fetal anomalies and ultrasound soft markers | 2 | 2,4 | 15 |
+alloimmunisation | ANC | Rh and red-cell alloimmunisation | 2 | 1,2 | 18 |
+hydrops | ANC | Fetal hydrops: immune and non-immune | 2 | 2,4 | 18 |
+fetal-therapy | ANC | Fetal therapy: intrauterine transfusion, fetoscopy, shunts, medical fetal therapy | 1 | 4 | 19 |
+fetal-surveillance | ANC | Antepartum fetal surveillance (NST, BPP, Doppler, fetal movements) | 2 | 2 | 20 |
+fgr | FET | Fetal growth restriction, SGA and macrosomia | 2 | 2 | 47 |
+multifetal | FET | Multifetal pregnancy: chorionicity, TTTS, discordance, reduction | 2 | 1,2 | 48 |
+preterm | FET | Preterm labour: prediction, prevention, tocolysis, corticosteroids, neuroprotection | 2 | 1,2 | 45 |
+prom | FET | Prelabour rupture of membranes (term PROM and PPROM) | 2 | 2 | 45 |
+postterm | FET | Postterm pregnancy | 2 | 2 | 46 |
+stillbirth | FET | Stillbirth: evaluation, management and counselling | 2 | 2 | 35 |
+normal-labour | LAB | Normal labour, mechanism of labour, partograph and WHO Labour Care Guide | 2 | 2 | 22 |
+abnormal-labour | LAB | Abnormal labour, dystocia, CPD and obstructed labour | 2 | 2 | 23 |
+malpresentation | LAB | Malpresentations and malpositions (occipitoposterior, face, brow, transverse lie) | 2 | 2 | 22,23 |
+intrapartum-monitoring | LAB | Intrapartum fetal monitoring: CTG and fetal acid-base | 2 | 2 | 24 |
+analgesia | LAB | Obstetric analgesia and anaesthesia | 2 | 2 | 25 |
+induction | LAB | Induction and augmentation of labour | 2 | 2 | 26 |
+vaginal-delivery | LAB | Vaginal delivery, episiotomy and management of the third stage | 2 | 2 | 27 |
+perineal-trauma | LAB | Perineal tears and obstetric anal sphincter injuries | 2,3 | 2,3,4 | 27 | 25
+shoulder-dystocia | LAB | Shoulder dystocia | 2 | 1,2 | 27 |
+breech | LAB | Breech presentation, external cephalic version and breech delivery | 2 | 2 | 28 |
+operative-vaginal | LAB | Operative vaginal delivery: forceps and vacuum | 2 | 2,4 | 29 |
+caesarean | LAB | Caesarean delivery, peripartum hysterectomy and caesarean audit | 2 | 2,4 | 30 |
+prior-caesarean | LAB | Prior caesarean: TOLAC/VBAC, uterine rupture, isthmocele | 2,3 | 2,3,4 | 31 |
+obstetric-emergencies | LAB | Cord prolapse, uterine inversion, uterine rupture and amniotic fluid embolism | 2 | 2 | 23,31,42 |
+placenta-previa | HEM | Placenta previa and antepartum haemorrhage | 2 | 2 | 43 |
+abruption | HEM | Placental abruption | 2 | 2 | 43 |
+pas | HEM | Placenta accreta spectrum | 2 | 2,4 | 43 |
+pph | HEM | Postpartum haemorrhage: prevention, diagnosis and management | 2 | 1,2,4 | 42,44 |
+transfusion-dic | HEM | Blood transfusion, massive haemorrhage and DIC | 2 | 2,4 | 42,44 |
+maternal-collapse | MED | Maternal collapse, critical care, resuscitation and trauma | 2 | 2,4 | 50 |
+preeclampsia-path | HTN | Preeclampsia: pathogenesis, prediction and prevention | 1,2 | 1,2,4 | 40 |
+preeclampsia-mgmt | HTN | Preeclampsia, eclampsia and HELLP: management | 2 | 2 | 41 |
+chronic-htn | HTN | Chronic hypertension in pregnancy | 2 | 2 | 53 |
+obesity | MED | Obesity in pregnancy | 2 | 2,4 | 51 |
+heart-disease | MED | Heart disease in pregnancy | 2 | 2,4 | 52 |
+pulmonary | MED | Asthma, tuberculosis, pneumonia and COVID-19 in pregnancy | 2 | 2 | 54 |
+vte | MED | Venous thromboembolism and thromboprophylaxis | 1,2 | 1,2 | 55 |
+renal | MED | Renal and urinary tract disorders in pregnancy | 2 | 1,2 | 56 |
+gi-disorders | MED | Gastrointestinal disorders and acute abdomen in pregnancy | 2 | 2 | 57 |
+liver | MED | Liver disease in pregnancy: ICP, AFLP, viral hepatitis, jaundice | 1,2 | 2,4 | 58 |
+anaemia | MED | Anaemia and haemoglobinopathies in pregnancy | 1,2 | 2,4 | 59 |
+haematology | MED | Thrombocytopenia, coagulopathies and thrombophilias in pregnancy | 2 | 2 | 59,55 |
+diabetes | MED | Diabetes and gestational diabetes | 2 | 2 | 60 |
+thyroid | MED | Thyroid and other endocrine disorders in pregnancy | 2 | 2 | 61 |
+autoimmune | MED | SLE, antiphospholipid syndrome and connective tissue disorders | 2 | 2,4 | 62 |
+neuro | MED | Epilepsy and neurological disorders in pregnancy | 2 | 2 | 63 |
+psychiatric | MED | Perinatal mental health | 2 | 2 | 64 |
+dermatology | MED | Dermatoses of pregnancy | 2 | 2 | 65 |
+cancer-pregnancy | MED | Cancer in pregnancy | 2,3 | 2,3 | 66 |
+infections | MED | Infections in pregnancy: TORCH, varicella, malaria, GBS, sepsis | 2 | 2 | 67 |
+hiv-emtct | MED | HIV, syphilis and hepatitis B in pregnancy: elimination of vertical transmission | 1,2 | 2 | 67,68 |
+puerperium | PUER | Normal puerperium, lactation and breastfeeding | 2 | 2 | 36 |
+puerperal-sepsis | PUER | Puerperal infection and maternal sepsis | 2 | 2 | 37 |
+newborn | PUER | Care of the newborn and neonatal resuscitation | 2 | 2 | 32 |
+neonatal-complications | PUER | Neonatal complications: preterm newborn, RDS, jaundice, HIE, birth injury | 2 | 2 | 33,34 |
+cord-blood | ANC | Umbilical cord blood sampling and cord blood banking | 1 | 4 | 17,19 |
+maternal-mortality | SOC | Maternal and perinatal mortality, near-miss and MDSR | 1 | 1,2,4 | 1 |
+health-programmes | SOC | National health programmes: RMNCH+A, JSY, JSSK, PMSMA, LaQshya, SUMAN, Anemia Mukt Bharat | 1 | 2,4 | |
+medicolegal | SOC | Medicolegal: consent, POCSO, biomedical waste, infection control, audits | 1 | 4 | | 39
+quality-safety | SOC | Quality and safety: surgical safety checklist, ERAS, respectful maternity care | 1 | 4 | | 39,42
+hormonal-contraception | CONTRA | Hormonal contraception: combined, progestin-only, injectables, implants | 3 | 3,4 | 38 | 5
+iucd | CONTRA | Intrauterine devices including PPIUCD | 3 | 3 | 38 | 5
+emergency-contraception | CONTRA | Emergency contraception | 3 | 3 | 38 | 5
+sterilisation | CONTRA | Female and male sterilisation and male contraception | 3 | 3 | 39 | 5
+mec | CONTRA | WHO medical eligibility criteria and India's family planning programme | 1,3 | 3,4 | 38 | 5
+well-woman | GEN | Well-woman care, preventive screening and obesity in gynaecology | 3 | 3 | | 1
+gyn-imaging | GEN | Imaging in gynaecology: ultrasound, SIS, HSG, CT, MRI, PET | 3 | 3,4 | | 2
+gyn-infection | GEN | Vaginitis, cervicitis, PID and genital tuberculosis | 3 | 3 | 68 | 3
+vulvovaginal-benign | GEN | Benign vulval and vaginal disorders (lichen sclerosus, Bartholin cyst) | 3 | 3 | | 4
+aub | GEN | Abnormal uterine bleeding (FIGO PALM-COEIN) | 3 | 1,3 | | 8
+fibroids | GEN | Uterine leiomyoma | 3 | 3 | | 9
+adenomyosis | GEN | Adenomyosis | 3 | 3 | | 9
+endometrial-hyperplasia | GEN | Endometrial polyps and endometrial hyperplasia | 3 | 3 | | 8,9,33
+adnexal-mass | GEN | Benign adnexal masses, ovarian cysts and adnexal torsion | 3 | 3 | | 10
+endometriosis | GEN | Endometriosis | 3 | 3,4 | | 11
+pelvic-pain | GEN | Dysmenorrhoea and chronic pelvic pain | 3 | 3 | | 12
+breast | GEN | Breast disease | 3 | 3 | | 13
+sexual-health | GEN | Female sexuality, intimate partner violence and sexual assault | 3 | 3,4 | | 14
+paediatric-gyn | GEN | Paediatric and adolescent gynaecology, puberty and its disorders | 3 | 3 | | 15
+amenorrhoea | REPRO | Amenorrhoea: primary and secondary, hyperprolactinaemia | 1,3 | 1,3 | | 17
+poi | REPRO | Premature ovarian insufficiency | 3 | 3,4 | | 17,22
+pcos | REPRO | Polycystic ovary syndrome | 3 | 3 | | 18
+hirsutism | REPRO | Hirsutism and hyperandrogenism | 3 | 3 | | 18
+infertility-evaluation | REPRO | Evaluation of the infertile couple (ovulatory, tubal, uterine, male factor) | 3 | 3 | | 20
+ovulation-induction | REPRO | Ovulation induction and ovarian hyperstimulation syndrome | 3 | 3,4 | | 21
+art | REPRO | Assisted reproduction: IUI, IVF, ICSI, cryopreservation, fertility preservation | 3 | 4 | | 21
+menopause | REPRO | Menopause and menopausal hormone therapy | 3 | 3 | | 22
+osteoporosis | REPRO | Osteoporosis and health of the mature woman | 3 | 3 | | 22
+incontinence | URO | Urinary incontinence and overactive bladder | 3 | 3,4 | | 23
+prolapse | URO | Pelvic organ prolapse, POP-Q and vault prolapse | 3 | 3 | | 24,45
+anal-incontinence | URO | Anal incontinence, anorectal disorders and rectovaginal fistula | 3 | 3 | 27 | 25
+fistula | URO | Genitourinary fistula and urethral diverticulum | 3 | 3 | | 26
+chemo-radiation | ONC | Principles of chemotherapy, radiotherapy and targeted therapy | 3 | 3,4 | | 27,28
+cin | ONC | Preinvasive lesions: CIN, VIN, VaIN; cervical screening, colposcopy, LEEP | 3 | 3 | | 29
+hpv-prevention | ONC | HPV vaccination and cervical cancer elimination | 1,3 | 3,4 | | 29,30
+cervical-cancer | ONC | Cervical cancer | 3 | 3 | | 30
+vulvar-vaginal-cancer | ONC | Vulvar and vaginal cancer | 3 | 3 | | 31,32
+endometrial-cancer | ONC | Endometrial cancer | 3 | 3 | | 33
+uterine-sarcoma | ONC | Uterine sarcoma | 3 | 3 | | 34
+ovarian-cancer | ONC | Epithelial ovarian cancer, borderline and hereditary ovarian cancer | 3 | 3,4 | | 35
+ovarian-gct-scst | ONC | Ovarian germ cell and sex cord-stromal tumours | 3 | 3 | | 36
+tumour-markers | ONC | Tumour markers and risk-of-malignancy indices | 1,3 | 1,3 | | 10,35
+preop | SURG | Preoperative evaluation, consent and prophylaxis | 3 | 3 | | 39
+intraop | SURG | Intraoperative principles: incisions, sutures, energy, positioning, injuries | 3 | 3 | | 40
+minimal-access | SURG | Laparoscopy, hysteroscopy, robotic surgery and NOTES | 3 | 3,4 | | 41,44
+postop | SURG | Postoperative care and complications | 3 | 3 | | 42
+benign-surgery | SURG | Hysterectomy and surgery for benign gynaecological disorders | 3 | 3 | | 43,44
+pelvic-floor-surgery | SURG | Surgery for incontinence and prolapse | 3 | 3 | | 45
+onco-surgery | SURG | Radical surgery: radical hysterectomy, lymphadenectomy, cytoreduction, vulvectomy | 3 | 3 | | 46
+reconstructive | SURG | Vaginoplasty and reconstructive gynaecological surgery | 3 | 3 | | 19,43
+interventional-radiology | SURG | Interventional radiology in obstetrics and gynaecology | 2,3 | 4 | 44 | 9

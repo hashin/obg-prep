@@ -1,0 +1,149 @@
+# Past-question corpus (PYQ). Feeds the high-yield prediction (docs/PREDICTION.md).
+# One question (or one clearly separate part) per line:
+#   exam | session | paper | q | marks | topics | source | summary | url
+#   exam     DNB or DGO (DGO = NBEMS 2-year post-MBBS Diploma in OBG)
+#   session  YYYY-MM of the examination (e.g. 2025-06)
+#   paper    1-4
+#   q        question number if known, else blank
+#   marks    e.g. 10 or 4+6; blank if unknown
+#   topics   topic ids from content/topics.txt, comma-separated (first = main topic)
+#   source   nbems  = seen in the official NBEMS paper (PDF or its indexed text)
+#            reported = topic reported for that session by a third party; wording may differ
+#   summary  short paraphrase of what was asked (not the official wording)
+#   url      where it was traced
+# Questions that already sit in content/questions/*.md with a "sessions:" line are merged automatically;
+# a line here with the same exam+session+paper+q is counted once.
+# To add a new paper: see docs/CONTENT-GUIDE.md ("Adding a past paper").
+
+# ---- DNB June 2025, Paper 3 (gynaecology) — full paper
+DNB | 2025-06 | 3 | 1 | 10 | menopause | nbems | Vasomotor symptoms in a 49-year-old; HRT and its absolute contraindications | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 2 | 10 | prolapse, benign-surgery | nbems | Something protruding per vaginum five years after hysterectomy: differentials, prevention of vault prolapse, surgical options | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 3 | 10 | cin, hpv-prevention | nbems | Evaluation of an ectocervical ulcer; management of CIN 1; cervical cancer prevention | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 4 | 10 | perineal-trauma, anal-incontinence | nbems | Classification and stepwise repair of complete perineal tear; postoperative care | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 5 | 10 | adnexal-mass, tumour-markers | nbems | Large pelvic mass: differentials and work-up; comparison of risk-of-malignancy indices | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 6 | 10 | endometrial-hyperplasia, aub, endometrial-cancer | nbems | AUB at 38 with ET 16 mm: differentials, ultrasound features of endometrial carcinoma, fertility-sparing management of atypical hyperplasia | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 7 | 10 | hormonal-contraception, mec | nbems | Injectable contraceptives, eligibility criteria, contraceptive implants | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 8 | 10 | ovulation-induction, infertility-evaluation | nbems | Causes of anovulation; Doppler in infertility; complications of ovulation induction | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 9 | 10 | hpv-prevention, cervical-cancer | nbems | Cervical cancer risk factors; primary prevention counselling; secondary prevention methods | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2025-06 | 3 | 10 | 10 | adenomyosis | nbems | Adenomyosis: clinical features, ultrasound findings, medical management | https://natboard.edu.in/natboard-data/QuestionPaper/JUN25/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+
+# ---- DNB October 2024, Paper 4 (recent advances) — full paper
+DNB | 2024-10 | 4 | 1 | 10 | preeclampsia-path, ectopic | nbems | Gestosis score; management options for caesarean scar pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 2 | 10 | anaemia, maternal-collapse | nbems | Screening for haemoglobinopathies in pregnancy; resuscitative hysterotomy | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 3 | 10 | medicolegal, hpv-prevention | nbems | POCSO Act obligations of the medical officer; HPV testing and vaccination in India | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 4 | 10 | autoimmune, quality-safety | nbems | EULAR/ACR classification criteria for antiphospholipid syndrome; WHO surgical safety checklist | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 5 | 10 | ovarian-cancer, chemo-radiation | nbems | Targeted therapy in ovarian malignancy; hereditary ovarian cancers | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 6 | 10 | hormonal-contraception, incontinence | nbems | Fourth-generation progestogen pills; newer drugs for overactive bladder | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 7 | 10 | ovarian-cancer, art | nbems | Fertility-sparing surgery in epithelial ovarian cancer; fertility preservation before gonadotoxic therapy | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 8 | 10 | fetal-therapy, heart-disease | nbems | Medical fetal therapy; preconception counselling with a mechanical mitral valve on warfarin | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 9 | 10 | fetal-anomalies, prenatal-dx | nbems | Isolated echogenic bowel at the anomaly scan; NIPT indications and accuracy | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-10 | 4 | 10 | 10 | art, health-programmes | nbems | Slow freezing versus vitrification of embryos; LaQshya programme | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+
+# ---- DNB October 2024, Paper 2 (obstetrics) — full paper (Q1, Q2, Q3, Q5 also in the question bank)
+DNB | 2024-10 | 2 | 4 | 10 | obesity | nbems | Antepartum, intrapartum and postpartum complications in an obese primigravida (BMI 36.8); postpartum precautions | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+DNB | 2024-10 | 2 | 6 | 10 | preeclampsia-mgmt, preeclampsia-path | nbems | Severe hypertension at 33 weeks; prediction and prevention of preeclampsia | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+DNB | 2024-10 | 2 | 7 | 10 | puerperium, puerperal-sepsis | nbems | Causes of subinvolution of the uterus; the sepsis six bundle | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+DNB | 2024-10 | 2 | 8 | 10 | fgr, neonatal-complications | nbems | Fetal surveillance in growth restriction; care of the SGA neonate | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+DNB | 2024-10 | 2 | 9 | 10 | operative-vaginal, neonatal-complications | nbems | Trial of forceps, failed forceps; cephalhaematoma | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+DNB | 2024-10 | 2 | 10 | 10 | maternal-collapse | nbems | Causes and management of maternal collapse | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper2.pdf
+
+# ---- DNB October 2024, Paper 3 (gynaecology) — partial (indexed text)
+DNB | 2024-10 | 3 |  | 4+6 | prolapse, benign-surgery | nbems | Risk factors for pelvic organ prolapse; management of vault prolapse at 70 | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-10 | 3 |  |  | hormonal-contraception, mec | nbems | Progestogen-only contraceptives incl. those in India's programme; implants | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-10 | 3 |  |  | pcos | nbems | Diagnostic criteria for PCOS | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-10 | 3 |  |  | cin | nbems | LEEP: indications, advantages, complications | https://natboard.edu.in/natboard-data/QuestionPaper/OCT24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+
+# ---- DNB May 2024, Paper 4 — full paper
+DNB | 2024-05 | 4 | 1 | 10 | hydrops | nbems | Non-immune hydrops: causes, antenatal evaluation, neonatal work-up | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 2 | 10 | medicolegal | nbems | Biomedical waste management; standard precautions | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 3 | 10 | health-programmes, obesity | nbems | SUMAN programme; pregnancy in an older obese woman | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 4 | 10 | mec, hormonal-contraception | nbems | WHO MEC wheel; Antara and Chhaya | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 5 | 10 | reproductive-law, art | nbems | ART (Regulation) Act and Surrogacy (Regulation) Act | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 6 | 10 | caesarean, prior-caesarean | nbems | Caesarean section audit; life-threatening conditions in each trimester after prior caesarean | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 7 | 10 | liver | nbems | Cholestasis of pregnancy; work-up of jaundice in pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 8 | 10 | operative-vaginal | nbems | Vacuum versus forceps delivery | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 9 | 10 | cord-blood | nbems | Umbilical cord blood sampling; cord blood banking | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2024-05 | 4 | 10 | 10 | maternal-mortality | nbems | MMR: definition, India's current figure, SDG 2030 target, interstate variation, strategies | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+
+# ---- DNB May 2024, Paper 1 — full paper (three also in the question bank)
+DNB | 2024-05 | 1 | 1 | 4+6 | vte | nbems | Risk factors for postpartum VTE; DVT on day 7 after caesarean | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 2 | 10 | aub | nbems | PALM-COEIN; work-up of AUB in a 45-year-old multipara | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 3 | 10 | tumour-markers | nbems | Tumour markers in gynaecology: diagnosis and prognosis | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 4 | 10 | amenorrhoea | nbems | Secondary amenorrhoea: definition, causes, work-up flowchart | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 5 | 10 | research-methods | nbems | Study designs; levels of evidence | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 6 | 10 | genital-vasc-lymph, pph | nbems | Blood supply of the female genital tract (diagram); stepwise management of atonic PPH | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 7 | 10 | preterm, prom | nbems | Causes and risk factors of preterm labour; PPROM at 28 weeks | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 8 | 10 | shoulder-dystocia | nbems | Shoulder dystocia: causes and management | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 9 | 10 | multifetal | nbems | Discordant twins: criteria and pathophysiology; complications of monochorionic twins | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DNB | 2024-05 | 1 | 10 | 10 | alloimmunisation | nbems | Rh isoimmunisation: pathogenesis; G3P1 at 30 weeks with a previous intrauterine death | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+
+# ---- DNB May 2024, Paper 3 — partial
+DNB | 2024-05 | 3 |  |  | ovarian-cancer | nbems | Recent FIGO staging of ovarian cancer | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-05 | 3 |  |  | ovarian-cancer | nbems | Borderline ovarian tumour: pathogenesis and management | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-05 | 3 |  |  | endometriosis | nbems | Presentations of endometriosis; rASRM classification | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DNB | 2024-05 | 3 |  |  | gtd | nbems | Types of GTD; follow-up after hydatidiform mole | https://natboard.edu.in/natboard-data/QuestionPaper/MAY24/DNB%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+
+# ---- DNB October 2023, Paper 4 — topics of all ten questions (pairing of parts not certain)
+DNB | 2023-10 | 4 |  | 10 | transfusion-dic, physiology-systems | nbems | Coagulation changes in pregnancy; DIC | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 | 2 | 6+4 | quality-safety, postop | nbems | Components of ERAS; implementing ERAS in gynaecology | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | obstetric-imaging | nbems | Colour Doppler in obstetrics | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | fetal-therapy, alloimmunisation | nbems | Intrauterine fetal transfusion | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | ovulation-induction | nbems | Ovarian hyperstimulation syndrome | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | minimal-access | nbems | Hysteroscopy; distension media | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | reproductive-law, minimal-access | nbems | Changes in the MTP Act; robotic surgery | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | art, medicolegal | nbems | ICSI; informed consent | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | ovarian-cancer, perineal-trauma | nbems | HIPEC; obstetric anal sphincter injuries | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 |  |  | pph, antenatal-care | nbems | Carbetocin; vaccination in pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2023-10 | 4 | 10 | 5+5 | fetal-therapy, interventional-radiology | nbems | Fetoscopic surgery; interventional radiology in OBG | https://natboard.edu.in/natboard-data/QuestionPaper/OCT23/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+
+# ---- DNB December 2022, Paper 4 — partial
+DNB | 2022-12 | 4 | 1 | 10 | art | nbems | Cryopreservation of embryos and oocytes; duration of storage; determinants of success | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 | 2 | 2+8 | poi | nbems | Diagnostic criteria, evaluation and management of POI | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 | 7 | 10 | anaemia, health-programmes | nbems | Government schemes to prevent anaemia in pregnant women and newborns | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 | 9 | 10 | ovarian-cancer, genetics | nbems | Genetic counselling and its effect on management of ovarian cancer | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 |  |  | placenta-cord-abn | nbems | Vasa previa | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 |  |  | research-methods | nbems | Publication ethics | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 |  |  | endometriosis | nbems | Endometriosis | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+DNB | 2022-12 | 4 |  |  | minimal-access | nbems | NOTES (natural orifice transluminal endoscopic surgery) | https://natboard.edu.in/natboard-data/QuestionPaper/DEC22/DNB%20Obstetrics%20and%20Gynaecology%20Paper4.pdf
+
+# ---- DNB December 2020, Paper 3 — full paper (short notes, 5+5)
+DNB | 2020-12 | 3 | 1 | 5+5 | ovarian-cancer | nbems | Latest FIGO staging of ovarian cancer; management of stage IIIC epithelial ovarian cancer | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 2 | 5+5 | menopause, poi | nbems | Clinical features and diagnosis of menopause; causes of premature ovarian insufficiency | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 3 | 10 | incontinence | nbems | Stress urinary incontinence: definition, aetiology, evaluation, management in a nullipara | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 4 | 10 | pcos, paediatric-gyn | nbems | Diagnostic work-up of PCOS in adolescents | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 5 | 5+5 | prolapse | nbems | POP-Q classification; management of vault prolapse | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 6 | 5+5 | mec, iucd | nbems | WHO eligibility criteria for progestin-only pills; misplaced copper T | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 7 | 5 | abortion-care | nbems | First-trimester MTP | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 8 | 5 | iucd, hormonal-contraception | nbems | Postpartum contraception | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 9 | 5+5 | hormonal-contraception | nbems | Antara; missed pills | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+DNB | 2020-12 | 3 | 10 | 5+5 | iucd | nbems | Contraindications and complications of IUCDs | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBGY_P3.pdf
+
+# ---- DNB December 2020, Paper 1 — partial (two also in the question bank)
+DNB | 2020-12 | 1 | 1 | 3+7 | pelvis-anatomy | nbems | Anatomical types of the female pelvis; obstetric significance and effect on labour | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+DNB | 2020-12 | 1 | 2 | 3+2+5 | amniotic-fluid | nbems | Formation and functions of amniotic fluid; clinical implications of abnormalities | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+DNB | 2020-12 | 1 |  |  | physiology-systems | nbems | Urinary tract changes in pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+DNB | 2020-12 | 1 |  |  | preconception | nbems | Preconception counselling | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+DNB | 2020-12 | 1 |  |  | vte | nbems | Thrombosis in pregnancy and postnatal thromboprophylaxis | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+DNB | 2020-12 | 1 | 6 | 5+5 | genital-vasc-lymph, onco-surgery | nbems | Lymphatic drainage of the female genital tract; role of lymphadenectomy in genital cancers | https://natboard.edu.in/natboard-data/QuestionPaper/DEC20/25_OBST_GYNAE_P1.pdf
+
+# ---- DNB April 2016, Paper 2 — topics not already in the question bank
+DNB | 2016-04 | 2 |  |  | renal | nbems | Pregnancy after renal transplant | https://natboard.edu.in/pdoof/prev/APRIL%202016/OBGY/OBGY%20PAPER-II.pdf
+
+# ---- DGO (NBEMS Diploma) June 2025, Paper 3 — partial
+DGO | 2025-06 | 3 |  |  | reconstructive, mullerian | nbems | Types of vaginoplasty; complications | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN25/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2025-06 | 3 | 3 |  | mec, sterilisation | nbems | Contraceptive eligibility criteria; male contraceptives | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN25/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2025-06 | 3 |  |  | onco-surgery, ureter-anatomy | nbems | Urinary complications after radical hysterectomy | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN25/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2025-06 | 3 |  |  | ectopic, prior-caesarean | nbems | Management of caesarean scar ectopic pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN25/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+
+# ---- DGO 2024 Paper 3 (June or December 2024; topics reported from indexed text, session not certain)
+DGO | 2024-12 | 3 |  |  | ovarian-cancer | reported | FIGO staging of ovarian carcinoma | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2024-12 | 3 |  |  | aub | reported | Classification of abnormal uterine bleeding | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2024-12 | 3 |  |  | amenorrhoea | reported | Secondary amenorrhoea | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2024-12 | 3 |  |  | prior-caesarean | reported | Isthmocele (caesarean scar niche) | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2024-12 | 3 |  |  | iucd, hormonal-contraception | reported | Long-acting reversible contraception | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+DGO | 2024-12 | 3 |  |  | emergency-contraception | reported | Emergency contraception | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_DEC_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper3.pdf
+
+# ---- DGO June 2024, Paper 1 — topics not already in the question bank
+DGO | 2024-06 | 1 |  |  | maternal-mortality | nbems | Maternal mortality | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DGO | 2024-06 | 1 |  |  | physiology-systems | nbems | Physiological changes in the urinary tract in pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper1.pdf
+DGO | 2024-06 | 1 |  |  | liver | nbems | Management of intrahepatic cholestasis of pregnancy | https://natboard.edu.in/natboard-data/QuestionPaper/DIP_JUN_24/Diploma%20Obstetrics%20and%20Gynaecology%20Paper1.pdf

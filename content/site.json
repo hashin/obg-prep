@@ -1,0 +1,48 @@
+{
+  "name": "obg.prep",
+  "url": "https://obgprep.hashin.me",
+  "repo": "hashin/obg-prep",
+  "feedback": {
+    "_help": "Where 'Report / suggest' sends feedback. Any non-empty channel is offered to the student. See docs/FEEDBACK.md.",
+    "github": "hashin/obg-prep",
+    "email": "",
+    "form": "",
+    "webhook": ""
+  },
+  "prediction": {
+    "_help": "Parameters of the high-yield model. See docs/PREDICTION.md before changing.",
+    "half_life_years": 4,
+    "prior_strength_dnb": 25,
+    "prior_strength_dgo": 40,
+    "tier_a": 0.40,
+    "tier_b": 0.20,
+    "momentum_years": 3
+  },
+  "exams": {
+    "DGO": {
+      "name": "NBEMS Diploma in Obstetrics & Gynaecology (DGO)",
+      "short": "DGO",
+      "years": 2,
+      "questions_per_paper": 10,
+      "papers": {
+        "1": "Basic sciences, health programmes and recent advances",
+        "2": "Obstetrics including neonatology",
+        "3": "Gynaecology including contraception"
+      },
+      "exam_months": [6, 12]
+    },
+    "DNB": {
+      "name": "DNB Obstetrics & Gynaecology",
+      "short": "DNB",
+      "years": 3,
+      "questions_per_paper": 10,
+      "papers": {
+        "1": "Applied basic sciences",
+        "2": "Obstetrics including social obstetrics and neonatology",
+        "3": "Gynaecology including gynaecological pathology and operative gynaecology",
+        "4": "Recent advances and related disciplines"
+      },
+      "exam_months": [6, 12]
+    }
+  }
+}
