@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 5 of 114 · **flashcards:** 355 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
+**Chapters with notes:** 6 of 114 · **flashcards:** 383 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -50,7 +50,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 36 | The Puerperium | — |  |  | 0% | 51/17 |
 | 37 | Puerperal Infection | — |  |  | 0% | 55/49 |
 | 38 | Contraception | draft | 5331 | 56 | 100% | 3/1 |
-| 39 | Sterilization | — |  |  | 0% | 68/68 |
+| 39 | Sterilization | draft | 2608 | 28 | 100% | 68/68 |
 | 40 | Preeclampsia Syndrome | — |  |  | 0% | 15/15 |
 | 41 | Clinical Management of the Preeclampsia Syndrome | — |  |  | 0% | 32/28 |
 | 42 | Causes of Obstetrical Hemorrhage | — |  |  | 0% | 13/34 |
