@@ -8,8 +8,10 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-2. **Updates feed** `content/updates/*.md` from the candidate list below. Verify each against its
-   primary source and give the year.
+2. **Updates feed**: 22 entries written and verified (Dec 2026). Still to add from the candidate list:
+   heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
+   FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
+   POCSO and biomedical waste, PARP inhibitors and mirvetuximab, elinzanetant, ART Act details.
 3. Gynaecology model answers for the DNB/DGO Paper 3 items in `content/pyq/corpus.txt`; gynaecology
    glossary terms (`content/glossary/06-gynaecology.txt`, chapters as `G35`).
 4. Set up the feedback webhook (docs/FEEDBACK.md) and fill `content/site.json` → `feedback.webhook`.
