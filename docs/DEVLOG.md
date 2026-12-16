@@ -8,8 +8,9 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-   Done so far: O2, O18, O27, O38, O39, O45, G5, G11, G21, G22, G35 (see the session 1 part 3 entry).
-2. **Updates feed**: 24 entries written and verified (Dec 2026; WHO MEC 6th edition and FDA HT label change added). Still to add from the candidate list:
+   Done so far: O2, O11, O18, O27, O38, O39, O45, G5, G6, G11, G17, G21, G22, G35 (see the session 1 part 3 entry).
+2. **Updates feed**: 26 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
+   2023 ACR/EULAR APS criteria and the 2024 ESHRE/ASRM POI guideline added). Still to add from the candidate list:
    heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
    FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
    POCSO and biomedical waste, PARP inhibitors and mirvetuximab, ART Act details (elinzanetant is in G22).
@@ -50,6 +51,9 @@ Chapters written (frontmatter `status: draft`; every book heading covered in bod
 | G11 Endometriosis | content/notes/gyn/g11.md | 74 | 100% |
 | O2 Maternal Anatomy (pelvis, pudendal, ureter, iliac ligation) | content/notes/obs/o2.md | 96 | 100% |
 | G22 Menopause and the Mature Woman | content/notes/gyn/g22.md | 103 | 100% |
+| O11 First- and Second-Trimester Pregnancy Loss | content/notes/obs/o11.md | 82 | 100% |
+| G6 First-Trimester Abortion (RPL work-up, APS, US law, outcome data) | content/notes/gyn/g6.md | 89 | 100% |
+| G17 Amenorrhea (compartments, POI, Kallmann, Sheehan, work-up flowchart) | content/notes/gyn/g17.md | 75 | 100% |
 
 Also:
 - **Update added**: FDA removed the cardiovascular, breast-cancer and dementia boxed warnings from menopausal
@@ -67,9 +71,15 @@ Also:
   mohfw PDFs, NCBI and WHO IRIS are blocked here). The notes say "check the current manual".
 - Obstetrics notes are written from `content/books/obs/concepts.json` headings (the Obs PDF is not in this
   container) plus current guidelines; page numbers = concepts.json `pg` − 15.
-- Next in yield order: O11
-  Pregnancy Loss, G6 First-Trimester Abortion, G17 Amenorrhea, O1, G29, then the traditional high-yield
-  O42/O44 PPH, O40/O41 preeclampsia, O12 ectopic, G37 GTD, G30 cervical and G33 endometrial cancer.
+- **Updates added**: 2023 ACR/EULAR APS classification criteria (asked DNB Oct 2024 P4; the D4 sub-weights
+  other than the 3-point row are from memory and flagged in the file: check against Table 1 of the paper,
+  which this container could not fetch) and the ESHRE/ASRM/CRE/IMS POI guideline (Dec 2024: one FSH
+  >25 IU/L with ≥4 months of cycle disturbance).
+- **Cross-reference rule**: gyn module numbers equal Williams Gynecology chapter numbers (G19 = müllerian
+  anomalies/DSD, G16 = reproductive endocrinology incl. prolactin, G18 = PCOS). O11 facts were aligned
+  with the Gynecology text (infections, corpus luteum progesterone, hCG rise 33–49%).
+- Next in yield order: O1, G29, then the traditional high-yield O42/O44 PPH, O40/O41 preeclampsia,
+  O12 ectopic, G7 ectopic, G37 GTD, G8 AUB, G9 fibroids, G18 PCOS, G30 cervical and G33 endometrial cancer.
 
 ## 2026-12-16 — Session 1, part 2 (front end, docs, prediction backtest)
 

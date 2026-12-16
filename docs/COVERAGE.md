@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 13 of 114 · **flashcards:** 989 · **questions:** 64 · **past-question items:** 151 · **updates:** 25
+**Chapters with notes:** 14 of 114 · **flashcards:** 1068 · **questions:** 64 · **past-question items:** 151 · **updates:** 26
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -22,7 +22,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 49/39 |
 | 9 | Preconceptional Counseling | — |  |  | 0% | 30/23 |
 | 10 | Prenatal Care | — |  |  | 0% | 31/48 |
-| 11 | First- and Second-Trimester Pregnancy Loss | draft | 9104 | 82 | 100% | 7/4 |
+| 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 7/4 |
 | 12 | Ectopic Pregnancy | — |  |  | 0% | 40/38 |
 | 13 | Gestational Trophoblastic Disease | — |  |  | 0% | 50/45 |
 | 14 | Obstetrical Imaging | — |  |  | 0% | 17/17 |
@@ -90,30 +90,30 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/41 |
 | 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 38/33 |
 | 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
-| 6 | First-Trimester Abortion | draft | 8927 | 89 | 100% | 5/3 |
+| 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 7/4 |
 | 7 | Ectopic Pregnancy | — |  |  | 0% | 25/24 |
 | 8 | Abnormal Uterine Bleeding | — |  |  | 0% | 10/18 |
 | 9 | Benign Uterine Pathology | — |  |  | 0% | 11/8 |
 | 10 | Benign Adnexal Mass | — |  |  | 0% | 16/15 |
-| 11 | Endometriosis | draft | 5933 | 74 | 100% | 4/26 |
+| 11 | Endometriosis | draft | 5933 | 74 | 100% | 5/26 |
 | 12 | Pelvic Pain | — |  |  | 0% | 39/34 |
 | 13 | Breast Disease | — |  |  | 0% | 40/35 |
 | 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/36 |
 | 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 36/30 |
 | 16 | Reproductive Endocrinology | — |  |  | 0% | 18/6 |
-| 17 | Amenorrhea | — |  |  | 0% | 7/4 |
+| 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | — |  |  | 0% | 15/14 |
 | 19 | Anatomic Disorders | — |  |  | 0% | 19/9 |
-| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 13/2 |
-| 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/11 |
-| 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/12 |
+| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 13/3 |
+| 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/12 |
+| 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/10 |
 | 23 | Urinary Incontinence | — |  |  | 0% | 21/28 |
 | 24 | Pelvic Organ Prolapse | — |  |  | 0% | 32/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/22 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 41/37 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 34/42 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 35/43 |
-| 29 | Preinvasive Lesions of the Lower Anogenital Tract | — |  |  | 0% | 8/10 |
+| 29 | Preinvasive Lesions of the Lower Anogenital Tract | — |  |  | 0% | 8/11 |
 | 30 | Cervical Cancer | — |  |  | 0% | 14/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
