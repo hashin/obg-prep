@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 22 of 114 · **flashcards:** 1707 · **questions:** 64 · **past-question items:** 151 · **updates:** 28
+**Chapters with notes:** 23 of 114 · **flashcards:** 1796 · **questions:** 64 · **past-question items:** 151 · **updates:** 28
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -91,7 +91,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 38/33 |
 | 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
 | 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 7/4 |
-| 7 | Ectopic Pregnancy | — |  |  | 0% | 25/24 |
+| 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 25/24 |
 | 8 | Abnormal Uterine Bleeding | — |  |  | 0% | 10/18 |
 | 9 | Benign Uterine Pathology | — |  |  | 0% | 11/8 |
 | 10 | Benign Adnexal Mass | — |  |  | 0% | 16/15 |
@@ -114,7 +114,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 34/42 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 35/43 |
 | 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/11 |
-| 30 | Cervical Cancer | draft | 6572 | 105 | 100% | 14/13 |
+| 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 14/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
 | 33 | Endometrial Cancer | — |  |  | 0% | 28/20 |
