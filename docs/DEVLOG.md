@@ -8,7 +8,8 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
    `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
    until then the Learn page shows the book-heading checklist and the book pages.
-2. **Updates feed**: 22 entries written and verified (Dec 2026). Still to add from the candidate list:
+   Done so far: O18, O38, O39, O45, G5, G21, G35 (see the session 1 part 3 entry).
+2. **Updates feed**: 23 entries written and verified (Dec 2026; WHO MEC 6th edition added). Still to add from the candidate list:
    heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
    FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
    POCSO and biomedical waste, PARP inhibitors and mirvetuximab, elinzanetant, ART Act details.
@@ -32,6 +33,36 @@ maternal RSV vaccine (2023); India GDM guideline (DIPSI, 2018); SRS maternal mor
 KEYNOTE-A18 and INTERLACE (cervical cancer, 2024); RUBY / NRG-GY018 (endometrial, 2023); SHAPE (2024);
 LACC (2018); PARP inhibitors; mirvetuximab; US MEC 2024; FDA HPV self-collection (2024);
 LaQshya, SUMAN, PMSMA, JSY/JSSK, Anemia Mukt Bharat; POCSO; Biomedical Waste Rules 2016/2018.
+
+## 2026-12-16 — Session 1, part 3 (chapter notes begin)
+Chapters written (frontmatter `status: draft`; every book heading covered in body text):
+
+| Module | Note | Cards | Coverage |
+|---|---|---|---|
+| O18 Fetal Disorders | content/notes/obs/o18.md | 42 | 100% |
+| G35 Epithelial Ovarian Cancer | content/notes/gyn/g35.md | 57 | 100% |
+| G21 Treatment of the Infertile Couple | content/notes/gyn/g21.md | 56 | 100% |
+| G5 Contraception and Sterilization | content/notes/gyn/g5.md | 61 | 100% |
+| O38 Contraception (postpartum, post-abortion, PPIUCD) | content/notes/obs/o38.md | 56 | 100% |
+| O39 Sterilization (puerperal; India law and FPIS) | content/notes/obs/o39.md | 28 | 100% |
+| O45 Preterm Birth | content/notes/obs/o45.md | 77 | 100% |
+
+Also:
+- **Update added**: WHO MEC 6th edition (3 Nov 2025): DMPA/NET-EN in breastfeeding women <6 weeks moved
+  from category 3 to 2; PrEP and IBD added; PIs/nevirapine to category 1. G5 now names the 6th edition.
+- **build.py fixes**: `outline_list()` splits gyn outline subheadings on , and ; outside parentheses only;
+  headings up to `######` now parse, and the paragraph branch always consumes a line (a `#####` heading
+  used to hang the build with unbounded memory).
+- **Coverage heuristic reminder**: headings are not counted, only body text. If a heading's words appear
+  only in the heading, COVERAGE.md lists it as missing; add a body sentence that uses them.
+- **Unverified facts are hedged, not stated**: India's ART Act storage limit, FPIS rupee amounts, the
+  sterilisation Hb cut-off and the daily case cap could not be checked from allowed hosts (indiacode,
+  mohfw PDFs, NCBI and WHO IRIS are blocked here). The notes say "check the current manual".
+- Obstetrics notes are written from `content/books/obs/concepts.json` headings (the Obs PDF is not in this
+  container) plus current guidelines; page numbers = concepts.json `pg` − 15.
+- Next in yield order: O27 Vaginal Delivery, G11 Endometriosis, O2 Maternal Anatomy, G22 Menopause, O11
+  Pregnancy Loss, G6 First-Trimester Abortion, G17 Amenorrhea, O1, G29, then the traditional high-yield
+  O42/O44 PPH, O40/O41 preeclampsia, O12 ectopic, G37 GTD, G30 cervical and G33 endometrial cancer.
 
 ## 2026-12-16 — Session 1, part 2 (front end, docs, prediction backtest)
 
