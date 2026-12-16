@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 6 of 114 · **flashcards:** 383 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
+**Chapters with notes:** 7 of 114 · **flashcards:** 460 · **questions:** 64 · **past-question items:** 151 · **updates:** 23
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -56,7 +56,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 42 | Causes of Obstetrical Hemorrhage | — |  |  | 0% | 13/34 |
 | 43 | Hemorrhagic Placental Disorders | — |  |  | 0% | 12/14 |
 | 44 | Management of Obstetrical Hemorrhage | — |  |  | 0% | 11/22 |
-| 45 | Preterm Birth | — |  |  | 0% | 2/10 |
+| 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/10 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 62/59 |
 | 47 | Fetal-Growth Disorders | — |  |  | 0% | 52/19 |
 | 48 | Multifetal Pregnancy | — |  |  | 0% | 21/51 |

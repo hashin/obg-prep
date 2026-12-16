@@ -63,7 +63,7 @@ def md(text):
         ln = lines[i]
         if not ln.strip():
             i += 1; continue
-        m = re.match(r'^(#{1,4})\s+(.*)', ln)
+        m = re.match(r'^(#{1,6})\s+(.*)', ln)
         if m:
             lvl = min(len(m.group(1)) + 2, 6)
             out.append(f'<h{lvl} id="{slug(m.group(2))}">{inline(m.group(2))}</h{lvl}>'); i += 1; continue
@@ -88,7 +88,8 @@ def md(text):
             out.append(f'<aside class="{cls}">' + md('\n'.join(buf)) + '</aside>'); continue
         if re.match(r'^\s*([-*]|\d+[.)])\s+', ln):
             out.append(_list(lines, i)); i = _list.end; continue
-        buf = []
+        buf = [ln.strip()]  # always consume this line, so odd lines (e.g. '#######x') cannot loop forever
+        i += 1
         while i < len(lines) and lines[i].strip() and not re.match(r'^(#|\||>|\s*([-*]|\d+[.)])\s)', lines[i]):
             buf.append(lines[i].strip()); i += 1
         out.append('<p>' + inline(' '.join(buf)) + '</p>')
