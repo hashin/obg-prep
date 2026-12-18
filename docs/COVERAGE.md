@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 63 of 114 · **flashcards:** 6535 · **questions:** 64 · **past-question items:** 151 · **updates:** 56
+**Chapters with notes:** 64 of 114 · **flashcards:** 6683 · **questions:** 64 · **past-question items:** 151 · **updates:** 58
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -125,7 +125,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 38 | Anatomy | draft | 8348 | 147 | 100% | 13/17 |
 | 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 9/7 |
 | 40 | Intraoperative Considerations | draft | 11658 | 150 | 100% | 29/20 |
-| 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 30/46 |
+| 41 | Minimally Invasive Surgery Fundamentals | draft | 8984 | 142 | 100% | 30/46 |
 | 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 15/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
 | 44 | Minimally Invasive Surgery | draft | 11452 | 151 | 100% | 24/31 |
