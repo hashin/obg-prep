@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 31 of 114 · **flashcards:** 2563 · **questions:** 64 · **past-question items:** 151 · **updates:** 31
+**Chapters with notes:** 32 of 114 · **flashcards:** 2666 · **questions:** 64 · **past-question items:** 151 · **updates:** 33
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -92,8 +92,8 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
 | 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 7/4 |
 | 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 25/24 |
-| 8 | Abnormal Uterine Bleeding | draft | 7792 | 121 | 100% | 10/18 |
-| 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 11/8 |
+| 8 | Abnormal Uterine Bleeding | draft | 7792 | 121 | 100% | 11/18 |
+| 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 12/8 |
 | 10 | Benign Adnexal Mass | draft | 5434 | 103 | 100% | 16/15 |
 | 11 | Endometriosis | draft | 5933 | 74 | 100% | 5/26 |
 | 12 | Pelvic Pain | — |  |  | 0% | 39/34 |
@@ -102,9 +102,9 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 36/30 |
 | 16 | Reproductive Endocrinology | — |  |  | 0% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
-| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 13/14 |
+| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
 | 19 | Anatomic Disorders | — |  |  | 0% | 19/10 |
-| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 14/3 |
+| 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
 | 23 | Urinary Incontinence | — |  |  | 0% | 21/28 |
@@ -122,7 +122,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/5 |
 | 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | — |  |  | 0% | 43/39 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
-| 38 | Anatomy | — |  |  | 0% | 12/17 |
+| 38 | Anatomy | — |  |  | 0% | 13/17 |
 | 39 | Preoperative Considerations | — |  |  | 0% | 9/7 |
 | 40 | Intraoperative Considerations | — |  |  | 0% | 30/23 |
 | 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 29/46 |
