@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 51 of 114 · **flashcards:** 5073 · **questions:** 64 · **past-question items:** 151 · **updates:** 46
+**Chapters with notes:** 52 of 114 · **flashcards:** 5215 · **questions:** 64 · **past-question items:** 151 · **updates:** 48
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -129,7 +129,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 42 | Postoperative Considerations | — |  |  | 0% | 17/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
 | 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/31 |
-| 45 | Surgeries for Pelvic Floor Disorders | — |  |  | 0% | 20/16 |
+| 45 | Surgeries for Pelvic Floor Disorders | draft | 18637 | 138 | 100% | 20/16 |
 | 46 | Surgeries for Gynecologic Malignancies | — |  |  | 0% | 22/21 |
 
 ## Concepts not yet found in the notes
