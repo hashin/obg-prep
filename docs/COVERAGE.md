@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 28 of 114 · **flashcards:** 2230 · **questions:** 64 · **past-question items:** 151 · **updates:** 29
+**Chapters with notes:** 29 of 114 · **flashcards:** 2341 · **questions:** 64 · **past-question items:** 151 · **updates:** 30
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -102,19 +102,19 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 36/30 |
 | 16 | Reproductive Endocrinology | — |  |  | 0% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
-| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | — |  |  | 0% | 15/14 |
-| 19 | Anatomic Disorders | — |  |  | 0% | 19/9 |
-| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 13/3 |
-| 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/12 |
-| 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/10 |
+| 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 13/14 |
+| 19 | Anatomic Disorders | — |  |  | 0% | 19/10 |
+| 20 | Evaluation of the Infertile Couple | — |  |  | 0% | 14/3 |
+| 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
+| 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
 | 23 | Urinary Incontinence | — |  |  | 0% | 21/28 |
 | 24 | Pelvic Organ Prolapse | — |  |  | 0% | 32/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/22 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 41/37 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 34/42 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 35/43 |
-| 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/11 |
-| 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 14/13 |
+| 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/12 |
+| 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 15/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
 | 33 | Endometrial Cancer | — |  |  | 0% | 28/20 |
