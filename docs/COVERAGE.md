@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 42 of 114 · **flashcards:** 3893 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
+**Chapters with notes:** 43 of 114 · **flashcards:** 4015 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -123,7 +123,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 37/29 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
 | 38 | Anatomy | — |  |  | 0% | 13/17 |
-| 39 | Preoperative Considerations | — |  |  | 0% | 9/7 |
+| 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 9/7 |
 | 40 | Intraoperative Considerations | — |  |  | 0% | 30/23 |
 | 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 29/46 |
 | 42 | Postoperative Considerations | — |  |  | 0% | 17/19 |
