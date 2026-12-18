@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 62 of 114 · **flashcards:** 6378 · **questions:** 64 · **past-question items:** 151 · **updates:** 54
+**Chapters with notes:** 63 of 114 · **flashcards:** 6535 · **questions:** 64 · **past-question items:** 151 · **updates:** 56
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -103,7 +103,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 16 | Reproductive Endocrinology | draft | 7250 | 149 | 100% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
-| 19 | Anatomic Disorders | draft | 9265 | 166 | 100% | 19/10 |
+| 19 | Anatomic Disorders | draft | 9271 | 166 | 100% | 19/10 |
 | 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
@@ -128,7 +128,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 30/46 |
 | 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 15/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
-| 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/31 |
+| 44 | Minimally Invasive Surgery | draft | 11452 | 151 | 100% | 24/31 |
 | 45 | Surgeries for Pelvic Floor Disorders | draft | 18637 | 138 | 100% | 20/16 |
 | 46 | Surgeries for Gynecologic Malignancies | draft | 7663 | 114 | 100% | 22/22 |
 
