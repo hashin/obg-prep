@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 41 of 114 · **flashcards:** 3774 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
+**Chapters with notes:** 42 of 114 · **flashcards:** 3893 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -28,7 +28,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 14 | Obstetrical Imaging | — |  |  | 0% | 17/17 |
 | 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/55 |
 | 16 | Genetics | — |  |  | 0% | 28/27 |
-| 17 | Prenatal Diagnosis | — |  |  | 0% | 14/6 |
+| 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/6 |
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/19 |
 | 19 | Fetal Therapy | — |  |  | 0% | 20/21 |
 | 20 | Antepartum Fetal Assessment | — |  |  | 0% | 57/53 |
