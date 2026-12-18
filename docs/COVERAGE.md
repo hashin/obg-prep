@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 61 of 114 · **flashcards:** 6222 · **questions:** 64 · **past-question items:** 151 · **updates:** 52
+**Chapters with notes:** 62 of 114 · **flashcards:** 6378 · **questions:** 64 · **past-question items:** 151 · **updates:** 54
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -94,7 +94,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 25/24 |
 | 8 | Abnormal Uterine Bleeding | draft | 7792 | 121 | 100% | 11/18 |
 | 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 12/8 |
-| 10 | Benign Adnexal Mass | draft | 5434 | 103 | 100% | 16/15 |
+| 10 | Benign Adnexal Mass | draft | 5434 | 103 | 100% | 17/15 |
 | 11 | Endometriosis | draft | 5933 | 74 | 100% | 5/26 |
 | 12 | Pelvic Pain | — |  |  | 0% | 41/36 |
 | 13 | Breast Disease | — |  |  | 0% | 42/37 |
@@ -109,28 +109,28 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
 | 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/30 |
 | 24 | Pelvic Organ Prolapse | draft | 7399 | 135 | 100% | 34/40 |
-| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | draft | 4872 | 115 | 100% | 23/22 |
+| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | draft | 4872 | 115 | 100% | 23/23 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | draft | 4838 | 98 | 100% | 43/39 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 32/41 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 33/42 |
 | 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/12 |
-| 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 15/13 |
+| 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 16/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
-| 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/20 |
+| 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/21 |
 | 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 36/28 |
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/5 |
 | 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 37/29 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
 | 38 | Anatomy | draft | 8348 | 147 | 100% | 13/17 |
 | 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 9/7 |
-| 40 | Intraoperative Considerations | — |  |  | 0% | 30/23 |
-| 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 29/46 |
-| 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 17/19 |
+| 40 | Intraoperative Considerations | draft | 11658 | 150 | 100% | 29/20 |
+| 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 30/46 |
+| 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 15/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
 | 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/31 |
 | 45 | Surgeries for Pelvic Floor Disorders | draft | 18637 | 138 | 100% | 20/16 |
-| 46 | Surgeries for Gynecologic Malignancies | draft | 7663 | 114 | 100% | 22/21 |
+| 46 | Surgeries for Gynecologic Malignancies | draft | 7663 | 114 | 100% | 22/22 |
 
 ## Concepts not yet found in the notes
 
