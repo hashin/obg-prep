@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 58 of 114 · **flashcards:** 5905 · **questions:** 64 · **past-question items:** 151 · **updates:** 50
+**Chapters with notes:** 59 of 114 · **flashcards:** 6036 · **questions:** 64 · **past-question items:** 151 · **updates:** 52
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -78,7 +78,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 64 | Psychiatric Disorders | — |  |  | 0% | 66/64 |
 | 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
 | 66 | Neoplastic Disorders | — |  |  | 0% | 44/31 |
-| 67 | Infectious Diseases | — |  |  | 0% | 37/21 |
+| 67 | Infectious Diseases | draft | 8996 | 125 | 100% | 37/21 |
 | 68 | Sexually Transmitted Infections | — |  |  | 0% | 42/27 |
 
 ## Williams Gynecology 4th edition (2020)
