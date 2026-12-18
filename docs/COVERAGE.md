@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 66 of 114 · **flashcards:** 6957 · **questions:** 64 · **past-question items:** 151 · **updates:** 61
+**Chapters with notes:** 67 of 114 · **flashcards:** 7045 · **questions:** 64 · **past-question items:** 151 · **updates:** 62
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -16,31 +16,31 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
 | 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 33/25 |
 | 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 9/3 |
-| 5 | Implantation and Placental Development | — |  |  | 0% | 44/39 |
+| 5 | Implantation and Placental Development | — |  |  | 0% | 44/40 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/55 |
 | 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 28/9 |
 | 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 42/30 |
-| 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 21/16 |
+| 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 22/16 |
 | 10 | Prenatal Care | — |  |  | 0% | 31/49 |
 | 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 7/4 |
-| 12 | Ectopic Pregnancy | draft | 2030 | 30 | 100% | 40/40 |
+| 12 | Ectopic Pregnancy | draft | 2030 | 30 | 100% | 40/41 |
 | 13 | Gestational Trophoblastic Disease | draft | 1585 | 30 | 100% | 50/46 |
 | 14 | Obstetrical Imaging | draft | 7408 | 120 | 100% | 17/18 |
 | 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/56 |
 | 16 | Genetics | — |  |  | 0% | 30/28 |
 | 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/8 |
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/20 |
-| 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 23/23 |
+| 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 24/23 |
 | 20 | Antepartum Fetal Assessment | — |  |  | 0% | 58/54 |
 | 21 | Physiology of Labor | — |  |  | 0% | 39/26 |
-| 22 | Normal Labor | — |  |  | 0% | 47/37 |
+| 22 | Normal Labor | — |  |  | 0% | 47/38 |
 | 23 | Abnormal Labor | — |  |  | 0% | 48/35 |
 | 24 | Intrapartum Assessment | — |  |  | 0% | 56/51 |
 | 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 61/57 |
 | 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/33 |
 | 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/7 |
 | 28 | Singleton Breech Delivery | — |  |  | 0% | 51/44 |
-| 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 25/47 |
+| 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 26/47 |
 | 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 38/58 |
 | 31 | Prior Cesarean Delivery | draft | 4303 | 98 | 100% | 10/13 |
 | 32 | The Newborn | — |  |  | 0% | 62/59 |
@@ -53,23 +53,23 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 39 | Sterilization | draft | 2608 | 28 | 100% | 68/68 |
 | 40 | Preeclampsia Syndrome | draft | 4564 | 71 | 100% | 15/17 |
 | 41 | Clinical Management of the Preeclampsia Syndrome | draft | 5222 | 84 | 100% | 32/29 |
-| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/38 |
+| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/39 |
 | 43 | Hemorrhagic Placental Disorders | draft | 5041 | 81 | 100% | 12/15 |
 | 44 | Management of Obstetrical Hemorrhage | draft | 5270 | 64 | 100% | 11/24 |
 | 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/11 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 63/60 |
 | 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 46/12 |
-| 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 24/52 |
-| 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 22/21 |
+| 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 25/52 |
+| 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 23/21 |
 | 50 | Critical Care and Trauma | draft | 10382 | 150 | 100% | 19/36 |
-| 51 | Obesity | — |  |  | 0% | 26/41 |
+| 51 | Obesity | draft | 5416 | 85 | 100% | 20/37 |
 | 52 | Cardiovascular Disorders | — |  |  | 0% | 27/42 |
 | 53 | Chronic Hypertension | — |  |  | 0% | 64/61 |
 | 54 | Pulmonary Disorders | — |  |  | 0% | 65/62 |
 | 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 16/14 |
 | 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 34/53 |
 | 57 | Gastrointestinal Disorders | — |  |  | 0% | 49/31 |
-| 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 20/5 |
+| 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 21/5 |
 | 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/10 |
 | 60 | Diabetes Mellitus | — |  |  | 0% | 29/63 |
 | 61 | Endocrine Disorders | — |  |  | 0% | 54/48 |
@@ -85,7 +85,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
-| 1 | Well Woman Care | — |  |  | 0% | 39/33 |
+| 1 | Well Woman Care | — |  |  | 0% | 36/28 |
 | 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 26/34 |
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/43 |
 | 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 40/35 |
@@ -99,7 +99,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 12 | Pelvic Pain | — |  |  | 0% | 41/36 |
 | 13 | Breast Disease | — |  |  | 0% | 42/37 |
 | 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/38 |
-| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 38/32 |
+| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 39/33 |
 | 16 | Reproductive Endocrinology | draft | 7250 | 149 | 100% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
@@ -107,7 +107,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
-| 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/30 |
+| 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/31 |
 | 24 | Pelvic Organ Prolapse | draft | 7399 | 135 | 100% | 34/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | draft | 4872 | 115 | 100% | 23/23 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | draft | 4838 | 98 | 100% | 43/39 |
@@ -118,9 +118,9 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
 | 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/21 |
-| 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 36/28 |
+| 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 37/29 |
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/5 |
-| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 37/29 |
+| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 38/30 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
 | 38 | Anatomy | draft | 8348 | 147 | 100% | 13/17 |
 | 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 9/7 |
@@ -128,7 +128,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 41 | Minimally Invasive Surgery Fundamentals | draft | 8984 | 142 | 100% | 30/46 |
 | 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 15/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
-| 44 | Minimally Invasive Surgery | draft | 11452 | 151 | 100% | 24/31 |
+| 44 | Minimally Invasive Surgery | draft | 11452 | 151 | 100% | 24/32 |
 | 45 | Surgeries for Pelvic Floor Disorders | draft | 18637 | 138 | 100% | 20/16 |
 | 46 | Surgeries for Gynecologic Malignancies | draft | 7663 | 114 | 100% | 22/22 |
 
