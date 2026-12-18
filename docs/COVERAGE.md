@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 47 of 114 · **flashcards:** 4603 · **questions:** 64 · **past-question items:** 151 · **updates:** 41
+**Chapters with notes:** 48 of 114 · **flashcards:** 4712 · **questions:** 64 · **past-question items:** 151 · **updates:** 43
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -16,9 +16,9 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
 | 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 33/24 |
 | 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 9/3 |
-| 5 | Implantation and Placental Development | — |  |  | 0% | 41/36 |
+| 5 | Implantation and Placental Development | — |  |  | 0% | 42/37 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/54 |
-| 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 26/7 |
+| 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 26/8 |
 | 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 49/39 |
 | 9 | Preconceptional Counseling | — |  |  | 0% | 30/23 |
 | 10 | Prenatal Care | — |  |  | 0% | 31/48 |
@@ -28,17 +28,17 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 14 | Obstetrical Imaging | — |  |  | 0% | 17/17 |
 | 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/55 |
 | 16 | Genetics | — |  |  | 0% | 28/27 |
-| 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/6 |
+| 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/7 |
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/19 |
 | 19 | Fetal Therapy | — |  |  | 0% | 20/21 |
 | 20 | Antepartum Fetal Assessment | — |  |  | 0% | 57/53 |
 | 21 | Physiology of Labor | — |  |  | 0% | 38/26 |
-| 22 | Normal Labor | — |  |  | 0% | 45/34 |
-| 23 | Abnormal Labor | — |  |  | 0% | 47/32 |
+| 22 | Normal Labor | — |  |  | 0% | 45/35 |
+| 23 | Abnormal Labor | — |  |  | 0% | 47/33 |
 | 24 | Intrapartum Assessment | — |  |  | 0% | 55/49 |
 | 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 60/56 |
-| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 43/37 |
-| 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/8 |
+| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/31 |
+| 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/6 |
 | 28 | Singleton Breech Delivery | — |  |  | 0% | 51/43 |
 | 29 | Operative Vaginal Delivery | — |  |  | 0% | 22/46 |
 | 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 37/57 |
@@ -53,12 +53,12 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 39 | Sterilization | draft | 2608 | 28 | 100% | 68/68 |
 | 40 | Preeclampsia Syndrome | draft | 4564 | 71 | 100% | 15/16 |
 | 41 | Clinical Management of the Preeclampsia Syndrome | draft | 5222 | 84 | 100% | 32/28 |
-| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/35 |
+| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/36 |
 | 43 | Hemorrhagic Placental Disorders | draft | 5041 | 81 | 100% | 12/15 |
 | 44 | Management of Obstetrical Hemorrhage | draft | 5270 | 64 | 100% | 11/22 |
 | 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/10 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 62/59 |
-| 47 | Fetal-Growth Disorders | — |  |  | 0% | 44/11 |
+| 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 44/11 |
 | 48 | Multifetal Pregnancy | — |  |  | 0% | 21/51 |
 | 49 | General Considerations and Maternal Evaluation | — |  |  | 0% | 19/20 |
 | 50 | Critical Care and Trauma | — |  |  | 0% | 23/40 |
@@ -73,13 +73,13 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/9 |
 | 60 | Diabetes Mellitus | — |  |  | 0% | 27/62 |
 | 61 | Endocrine Disorders | — |  |  | 0% | 53/47 |
-| 62 | Connective Tissue Disorders | draft | 5695 | 119 | 100% | 5/31 |
+| 62 | Connective Tissue Disorders | draft | 5695 | 119 | 100% | 5/32 |
 | 63 | Neurological Disorders | — |  |  | 0% | 65/63 |
 | 64 | Psychiatric Disorders | — |  |  | 0% | 66/64 |
 | 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
-| 66 | Neoplastic Disorders | — |  |  | 0% | 42/30 |
+| 66 | Neoplastic Disorders | — |  |  | 0% | 43/30 |
 | 67 | Infectious Diseases | — |  |  | 0% | 39/25 |
-| 68 | Sexually Transmitted Infections | — |  |  | 0% | 46/33 |
+| 68 | Sexually Transmitted Infections | — |  |  | 0% | 46/34 |
 
 ## Williams Gynecology 4th edition (2020)
 
