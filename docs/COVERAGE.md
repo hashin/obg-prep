@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 30 of 114 · **flashcards:** 2456 · **questions:** 64 · **past-question items:** 151 · **updates:** 30
+**Chapters with notes:** 31 of 114 · **flashcards:** 2563 · **questions:** 64 · **past-question items:** 151 · **updates:** 31
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -94,7 +94,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 25/24 |
 | 8 | Abnormal Uterine Bleeding | draft | 7792 | 121 | 100% | 10/18 |
 | 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 11/8 |
-| 10 | Benign Adnexal Mass | — |  |  | 0% | 16/15 |
+| 10 | Benign Adnexal Mass | draft | 5434 | 103 | 100% | 16/15 |
 | 11 | Endometriosis | draft | 5933 | 74 | 100% | 5/26 |
 | 12 | Pelvic Pain | — |  |  | 0% | 39/34 |
 | 13 | Breast Disease | — |  |  | 0% | 40/35 |
