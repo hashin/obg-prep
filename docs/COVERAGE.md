@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 40 of 114 · **flashcards:** 3655 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
+**Chapters with notes:** 41 of 114 · **flashcards:** 3774 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -73,7 +73,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 59 | Hematological Disorders | — |  |  | 0% | 18/9 |
 | 60 | Diabetes Mellitus | — |  |  | 0% | 27/62 |
 | 61 | Endocrine Disorders | — |  |  | 0% | 53/47 |
-| 62 | Connective Tissue Disorders | — |  |  | 0% | 5/31 |
+| 62 | Connective Tissue Disorders | draft | 5695 | 119 | 100% | 5/31 |
 | 63 | Neurological Disorders | — |  |  | 0% | 65/63 |
 | 64 | Psychiatric Disorders | — |  |  | 0% | 66/64 |
 | 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
