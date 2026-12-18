@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 67 of 114 · **flashcards:** 7045 · **questions:** 64 · **past-question items:** 151 · **updates:** 62
+**Chapters with notes:** 68 of 114 · **flashcards:** 7141 · **questions:** 64 · **past-question items:** 151 · **updates:** 63
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -14,7 +14,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 |---|---|---|---|---|---|---|
 | 1 | Overview of Obstetrics | draft | 3495 | 43 | 100% | 8/6 |
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
-| 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 33/25 |
+| 3 | Congenital Genitourinary Abnormalities | draft | 6825 | 93 | 100% | 33/25 |
 | 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 9/3 |
 | 5 | Implantation and Placental Development | — |  |  | 0% | 44/40 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/55 |
@@ -103,7 +103,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 16 | Reproductive Endocrinology | draft | 7250 | 149 | 100% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
-| 19 | Anatomic Disorders | draft | 9271 | 166 | 100% | 19/10 |
+| 19 | Anatomic Disorders | draft | 9276 | 166 | 100% | 19/10 |
 | 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
