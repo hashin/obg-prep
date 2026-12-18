@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 36 of 114 · **flashcards:** 3153 · **questions:** 64 · **past-question items:** 151 · **updates:** 37
+**Chapters with notes:** 37 of 114 · **flashcards:** 3271 · **questions:** 64 · **past-question items:** 151 · **updates:** 38
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -109,7 +109,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
 | 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/30 |
 | 24 | Pelvic Organ Prolapse | draft | 7399 | 135 | 100% | 34/40 |
-| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/22 |
+| 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | draft | 4872 | 115 | 100% | 23/22 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 43/39 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 32/41 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 33/42 |
