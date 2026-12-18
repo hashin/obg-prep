@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 29 of 114 · **flashcards:** 2341 · **questions:** 64 · **past-question items:** 151 · **updates:** 30
+**Chapters with notes:** 30 of 114 · **flashcards:** 2456 · **questions:** 64 · **past-question items:** 151 · **updates:** 30
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -117,7 +117,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 15/13 |
 | 31 | Vulvar Cancer | — |  |  | 0% | 45/44 |
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
-| 33 | Endometrial Cancer | — |  |  | 0% | 28/20 |
+| 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/20 |
 | 34 | Uterine Sarcoma | — |  |  | 0% | 42/38 |
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/5 |
 | 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | — |  |  | 0% | 43/39 |
