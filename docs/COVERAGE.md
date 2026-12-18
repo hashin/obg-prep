@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 39 of 114 · **flashcards:** 3506 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
+**Chapters with notes:** 40 of 114 · **flashcards:** 3655 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -100,7 +100,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 13 | Breast Disease | — |  |  | 0% | 42/37 |
 | 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/38 |
 | 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 38/32 |
-| 16 | Reproductive Endocrinology | — |  |  | 0% | 18/6 |
+| 16 | Reproductive Endocrinology | draft | 7250 | 149 | 100% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
 | 19 | Anatomic Disorders | — |  |  | 0% | 19/10 |
