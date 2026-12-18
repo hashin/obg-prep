@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 45 of 114 · **flashcards:** 4339 · **questions:** 64 · **past-question items:** 151 · **updates:** 41
+**Chapters with notes:** 46 of 114 · **flashcards:** 4505 · **questions:** 64 · **past-question items:** 151 · **updates:** 41
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -103,7 +103,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 16 | Reproductive Endocrinology | draft | 7250 | 149 | 100% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
-| 19 | Anatomic Disorders | — |  |  | 0% | 19/10 |
+| 19 | Anatomic Disorders | draft | 9265 | 166 | 100% | 19/10 |
 | 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
