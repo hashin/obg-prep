@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 35 of 114 · **flashcards:** 3020 · **questions:** 64 · **past-question items:** 151 · **updates:** 36
+**Chapters with notes:** 36 of 114 · **flashcards:** 3153 · **questions:** 64 · **past-question items:** 151 · **updates:** 37
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -85,10 +85,10 @@ as covered when at least 60% of its significant words occur in the notes; check 
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
-| 1 | Well Woman Care | — |  |  | 0% | 38/32 |
-| 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 26/33 |
+| 1 | Well Woman Care | — |  |  | 0% | 39/33 |
+| 2 | Techniques Used for Imaging in Gynecology | — |  |  | 0% | 26/34 |
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/43 |
-| 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 39/34 |
+| 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 40/35 |
 | 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
 | 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 7/4 |
 | 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 25/24 |
@@ -96,10 +96,10 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 12/8 |
 | 10 | Benign Adnexal Mass | draft | 5434 | 103 | 100% | 16/15 |
 | 11 | Endometriosis | draft | 5933 | 74 | 100% | 5/26 |
-| 12 | Pelvic Pain | — |  |  | 0% | 40/35 |
-| 13 | Breast Disease | — |  |  | 0% | 41/36 |
-| 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/37 |
-| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 37/31 |
+| 12 | Pelvic Pain | — |  |  | 0% | 41/36 |
+| 13 | Breast Disease | — |  |  | 0% | 42/37 |
+| 14 | Psychosocial Issues and Female Sexuality | — |  |  | 0% | 27/38 |
+| 15 | Pediatric and Adolescent Gynecology | — |  |  | 0% | 38/32 |
 | 16 | Reproductive Endocrinology | — |  |  | 0% | 18/6 |
 | 17 | Amenorrhea | draft | 7028 | 75 | 100% | 4/2 |
 | 18 | Polycystic Ovarian Syndrome and Hyperandrogenism | draft | 6217 | 108 | 100% | 14/14 |
@@ -107,10 +107,10 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 20 | Evaluation of the Infertile Couple | draft | 5952 | 98 | 100% | 10/3 |
 | 21 | Treatment of the Infertile Couple | draft | 6117 | 56 | 100% | 1/9 |
 | 22 | Menopause and the Mature Woman | draft | 13771 | 103 | 100% | 6/11 |
-| 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/29 |
+| 23 | Urinary Incontinence | draft | 6885 | 113 | 100% | 21/30 |
 | 24 | Pelvic Organ Prolapse | draft | 7399 | 135 | 100% | 34/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | — |  |  | 0% | 23/22 |
-| 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 42/38 |
+| 26 | Genitourinary Fistula and Urethral Diverticulum | — |  |  | 0% | 43/39 |
 | 27 | Principles of Chemotherapy | — |  |  | 0% | 32/41 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 33/42 |
 | 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 8/12 |
@@ -120,7 +120,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/20 |
 | 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 36/28 |
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/5 |
-| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | — |  |  | 0% | 43/39 |
+| 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 37/29 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
 | 38 | Anatomy | — |  |  | 0% | 13/17 |
 | 39 | Preoperative Considerations | — |  |  | 0% | 9/7 |
@@ -128,7 +128,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 41 | Minimally Invasive Surgery Fundamentals | — |  |  | 0% | 29/46 |
 | 42 | Postoperative Considerations | — |  |  | 0% | 17/19 |
 | 43 | Surgeries for Benign Gynecologic Disorders | — |  |  | 0% | 35/25 |
-| 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/30 |
+| 44 | Minimally Invasive Surgery | — |  |  | 0% | 24/31 |
 | 45 | Surgeries for Pelvic Floor Disorders | — |  |  | 0% | 20/16 |
 | 46 | Surgeries for Gynecologic Malignancies | — |  |  | 0% | 22/21 |
 
