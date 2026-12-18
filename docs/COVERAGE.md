@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 52 of 114 · **flashcards:** 5215 · **questions:** 64 · **past-question items:** 151 · **updates:** 48
+**Chapters with notes:** 53 of 114 · **flashcards:** 5338 · **questions:** 64 · **past-question items:** 151 · **updates:** 49
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -25,7 +25,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 7/4 |
 | 12 | Ectopic Pregnancy | draft | 2030 | 30 | 100% | 40/38 |
 | 13 | Gestational Trophoblastic Disease | draft | 1585 | 30 | 100% | 50/45 |
-| 14 | Obstetrical Imaging | — |  |  | 0% | 17/17 |
+| 14 | Obstetrical Imaging | draft | 7408 | 120 | 100% | 17/17 |
 | 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/55 |
 | 16 | Genetics | — |  |  | 0% | 29/28 |
 | 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/8 |
