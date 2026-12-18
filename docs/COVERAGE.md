@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 59 of 114 · **flashcards:** 6036 · **questions:** 64 · **past-question items:** 151 · **updates:** 52
+**Chapters with notes:** 60 of 114 · **flashcards:** 6136 · **questions:** 64 · **past-question items:** 151 · **updates:** 52
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -59,7 +59,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/11 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 62/59 |
 | 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 45/12 |
-| 48 | Multifetal Pregnancy | — |  |  | 0% | 22/51 |
+| 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 22/51 |
 | 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 20/20 |
 | 50 | Critical Care and Trauma | — |  |  | 0% | 24/40 |
 | 51 | Obesity | — |  |  | 0% | 25/41 |
