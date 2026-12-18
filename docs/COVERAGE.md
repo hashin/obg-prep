@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 38 of 114 · **flashcards:** 3372 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
+**Chapters with notes:** 39 of 114 · **flashcards:** 3506 · **questions:** 64 · **past-question items:** 151 · **updates:** 39
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -15,7 +15,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 1 | Overview of Obstetrics | draft | 3495 | 43 | 100% | 8/5 |
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
 | 3 | Congenital Genitourinary Abnormalities | — |  |  | 0% | 33/24 |
-| 4 | Maternal Physiology | — |  |  | 0% | 9/3 |
+| 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 9/3 |
 | 5 | Implantation and Placental Development | — |  |  | 0% | 41/36 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/54 |
 | 7 | Embryogenesis and Fetal Development | — |  |  | 0% | 26/7 |
