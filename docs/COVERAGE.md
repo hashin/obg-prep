@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 99 of 114 · **flashcards:** 11045 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 100 of 114 · **flashcards:** 11128 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -41,7 +41,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 3/7 |
 | 28 | Singleton Breech Delivery | draft | 4941 | 76 | 100% | 52/44 |
 | 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 28/47 |
-| 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 38/62 |
+| 30 | Cesarean Delivery and Peripartum Hysterectomy | draft | 5683 | 83 | 100% | 38/62 |
 | 31 | Prior Cesarean Delivery | draft | 4303 | 98 | 100% | 7/8 |
 | 32 | The Newborn | — |  |  | 0% | 65/63 |
 | 33 | Complications of the Term Newborn | — |  |  | 0% | 62/66 |
