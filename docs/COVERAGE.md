@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 107 of 114 · **flashcards:** 11669 · **questions:** 69 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 108 of 114 · **flashcards:** 11752 · **questions:** 69 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -36,7 +36,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 22 | Normal Labor | draft | 6092 | 90 | 100% | 49/39 |
 | 23 | Abnormal Labor | draft | 6046 | 103 | 100% | 50/35 |
 | 24 | Intrapartum Assessment | draft | 4903 | 87 | 100% | 56/55 |
-| 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 64/61 |
+| 25 | Obstetrical Analgesia and Anesthesia | draft | 4933 | 83 | 100% | 64/61 |
 | 26 | Induction and Augmentation of Labor | draft | 6538 | 111 | 100% | 42/32 |
 | 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 3/7 |
 | 28 | Singleton Breech Delivery | draft | 4941 | 76 | 100% | 52/44 |
