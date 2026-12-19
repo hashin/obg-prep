@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 94 of 114 · **flashcards:** 10594 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 95 of 114 · **flashcards:** 10676 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -116,7 +116,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 10/12 |
 | 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 16/13 |
 | 31 | Vulvar Cancer | draft | 7347 | 136 | 100% | 45/44 |
-| 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
+| 32 | Vaginal Cancer | draft | 4091 | 82 | 100% | 46/45 |
 | 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/22 |
 | 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 39/32 |
 | 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 2/4 |
