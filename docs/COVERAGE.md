@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 89 of 114 · **flashcards:** 9954 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 90 of 114 · **flashcards:** 10153 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -87,7 +87,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 |---|---|---|---|---|---|---|
 | 1 | Well Woman Care | draft | 9798 | 173 | 100% | 37/29 |
 | 2 | Techniques Used for Imaging in Gynecology | draft | 7476 | 108 | 100% | 27/36 |
-| 3 | Gynecologic Infection | — |  |  | 0% | 44/43 |
+| 3 | Gynecologic Infection | draft | 13964 | 199 | 100% | 44/43 |
 | 4 | Benign Disorders of the Lower Reproductive Tract | draft | 9248 | 145 | 100% | 41/37 |
 | 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 3/1 |
 | 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 8/6 |
