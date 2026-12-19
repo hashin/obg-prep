@@ -2,7 +2,7 @@
 // The cache name changes on each build, so students get fresh content after an update.
 // The CORE list is filled in by tools/build.py. Chapter notes (data/notes/*.json) are cached
 // as they are opened, so a student can pre-load everything from the Learn page for offline use.
-const CACHE = 'obgprep-006590ad';
+const CACHE = 'obgprep-bd8c92cd';
 const CORE = ["./", "about.html", "cards.html", "chapters.html", "exam.html", "glossary.html", "index.html", "learn.html", "plan.html", "practice.html", "predict.html", "updates.html", "assets/css/style.css", "assets/js/app.js", "assets/js/cards.js", "assets/js/chapters.js", "assets/js/exam.js", "assets/js/fsrs.js", "assets/js/glossary.js", "assets/js/icons.js", "assets/js/learn.js", "assets/js/plan.js", "assets/js/planner.js", "assets/js/practice.js", "assets/js/predict.js", "assets/js/today.js", "assets/js/updates.js", "manifest.webmanifest", "data/books.json", "data/cards.json", "data/concepts.json", "data/glossary.json", "data/pyq.json", "data/questions.json", "data/search.json", "data/site.json", "data/topics.json", "data/updates.json"];
 
 self.addEventListener('install', e => {
