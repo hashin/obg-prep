@@ -110,7 +110,7 @@ A score **≥8** predicts vaginal delivery similar to spontaneous labour. A scor
 ## Methods of cervical ripening
 **Pharmacological**
 - **PGE₂ (dinoprostone):** gel 0.5 mg intracervical (repeat every 6 h, max 3 doses) or 10-mg vaginal insert (sustained release 0.3 mg/h; removable).
-- **PGE₁ (misoprostol):** **25 µg vaginally every 3–6 h**, or 25–50 µg orally every 2–4 h (oral solution 25 µg every 2 h per WHO). It is cheap and heat-stable. **Contraindicated with a uterine scar** (high rupture risk).
+- **PGE₁ (misoprostol):** **25 µg vaginally every 3–6 h**, or orally **25 µg every 2 h** (WHO; oral solution) or **50–100 µg every 4 h** (ACOG Clinical Practice Guideline 9, 2025). In India, oral 25 µg 2-hourly gave more vaginal births within 24 h than a Foley catheter in hypertensive women (INFORM, 2017). It is cheap and heat-stable. **Contraindicated with a uterine scar** (high rupture risk).
 - **Nitric oxide donors** (isosorbide mononitrate): less effective; not routinely used.
 
 **Mechanical**
