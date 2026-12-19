@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 112 of 114 · **flashcards:** 12120 · **questions:** 69 · **past-question items:** 151 · **updates:** 91
+**Chapters with notes:** 113 of 114 · **flashcards:** 12200 · **questions:** 69 · **past-question items:** 151 · **updates:** 93
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -45,7 +45,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 31 | Prior Cesarean Delivery | draft | 4303 | 98 | 100% | 7/8 |
 | 32 | The Newborn | draft | 6362 | 113 | 100% | 57/51 |
 | 33 | Complications of the Term Newborn | draft | 4646 | 108 | 100% | 63/66 |
-| 34 | The Preterm Newborn | — |  |  | 0% | 64/67 |
+| 34 | The Preterm Newborn | draft | 3340 | 74 | 100% | 64/67 |
 | 35 | Stillbirth | draft | 3449 | 57 | 100% | 55/45 |
 | 36 | The Puerperium | draft | 5992 | 103 | 100% | 47/12 |
 | 37 | Puerperal Infection | draft | 4772 | 77 | 100% | 53/43 |
