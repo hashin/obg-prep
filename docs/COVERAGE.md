@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 76 of 114 · **flashcards:** 8067 · **questions:** 64 · **past-question items:** 151 · **updates:** 68
+**Chapters with notes:** 77 of 114 · **flashcards:** 8165 · **questions:** 64 · **past-question items:** 151 · **updates:** 69
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -16,10 +16,10 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
 | 3 | Congenital Genitourinary Abnormalities | draft | 6825 | 93 | 100% | 33/25 |
 | 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 10/3 |
-| 5 | Implantation and Placental Development | — |  |  | 0% | 44/41 |
+| 5 | Implantation and Placental Development | — |  |  | 0% | 45/41 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/58 |
 | 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 30/11 |
-| 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 42/31 |
+| 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 43/32 |
 | 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 24/17 |
 | 10 | Prenatal Care | — |  |  | 0% | 32/49 |
 | 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 7/4 |
@@ -27,17 +27,17 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 13 | Gestational Trophoblastic Disease | draft | 1585 | 30 | 100% | 51/46 |
 | 14 | Obstetrical Imaging | draft | 7408 | 120 | 100% | 17/19 |
 | 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/59 |
-| 16 | Genetics | draft | 8160 | 128 | 100% | 31/29 |
+| 16 | Genetics | draft | 8160 | 128 | 100% | 31/30 |
 | 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 15/10 |
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/20 |
 | 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 26/24 |
 | 20 | Antepartum Fetal Assessment | — |  |  | 0% | 60/57 |
 | 21 | Physiology of Labor | draft | 5269 | 94 | 100% | 39/27 |
-| 22 | Normal Labor | — |  |  | 0% | 48/39 |
-| 23 | Abnormal Labor | — |  |  | 0% | 49/35 |
+| 22 | Normal Labor | — |  |  | 0% | 49/39 |
+| 23 | Abnormal Labor | — |  |  | 0% | 50/35 |
 | 24 | Intrapartum Assessment | — |  |  | 0% | 56/54 |
 | 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 63/60 |
-| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/30 |
+| 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/31 |
 | 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/8 |
 | 28 | Singleton Breech Delivery | — |  |  | 0% | 52/44 |
 | 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 28/47 |
@@ -47,7 +47,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 33 | Complications of the Term Newborn | — |  |  | 0% | 61/66 |
 | 34 | The Preterm Newborn | — |  |  | 0% | 62/67 |
 | 35 | Stillbirth | — |  |  | 0% | 55/45 |
-| 36 | The Puerperium | draft | 5992 | 103 | 100% | 46/9 |
+| 36 | The Puerperium | draft | 5992 | 103 | 100% | 47/9 |
 | 37 | Puerperal Infection | — |  |  | 0% | 53/43 |
 | 38 | Contraception | draft | 5331 | 56 | 100% | 3/1 |
 | 39 | Sterilization | draft | 2608 | 28 | 100% | 68/68 |
@@ -58,7 +58,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 44 | Management of Obstetrical Hemorrhage | draft | 5270 | 64 | 100% | 9/23 |
 | 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/12 |
 | 46 | Postterm Pregnancy | — |  |  | 0% | 65/63 |
-| 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 47/14 |
+| 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 48/14 |
 | 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 27/55 |
 | 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 25/21 |
 | 50 | Critical Care and Trauma | draft | 10382 | 150 | 100% | 19/36 |
@@ -68,7 +68,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 54 | Pulmonary Disorders | — |  |  | 0% | 66/64 |
 | 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 12/6 |
 | 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 34/56 |
-| 57 | Gastrointestinal Disorders | — |  |  | 0% | 50/32 |
+| 57 | Gastrointestinal Disorders | draft | 6128 | 91 | 100% | 42/28 |
 | 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 23/5 |
 | 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/13 |
 | 60 | Diabetes Mellitus | draft | 6501 | 99 | 100% | 22/51 |
@@ -77,9 +77,9 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 63 | Neurological Disorders | — |  |  | 0% | 58/52 |
 | 64 | Psychiatric Disorders | — |  |  | 0% | 59/53 |
 | 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
-| 66 | Neoplastic Disorders | — |  |  | 0% | 45/33 |
+| 66 | Neoplastic Disorders | — |  |  | 0% | 46/33 |
 | 67 | Infectious Diseases | draft | 8996 | 125 | 100% | 37/22 |
-| 68 | Sexually Transmitted Infections | draft | 8099 | 119 | 100% | 43/28 |
+| 68 | Sexually Transmitted Infections | draft | 8099 | 119 | 100% | 44/29 |
 
 ## Williams Gynecology 4th edition (2020)
 
