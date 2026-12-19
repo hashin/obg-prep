@@ -6,80 +6,80 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 70 of 114 · **flashcards:** 7376 · **questions:** 64 · **past-question items:** 151 · **updates:** 64
+**Chapters with notes:** 71 of 114 · **flashcards:** 7495 · **questions:** 64 · **past-question items:** 151 · **updates:** 65
 
 ## Williams Obstetrics 26th edition (2022)
 
 | Ch | Title | Notes | Words | Cards | Concepts covered | Yield rank DNB/DGO |
 |---|---|---|---|---|---|---|
-| 1 | Overview of Obstetrics | draft | 3495 | 43 | 100% | 8/6 |
+| 1 | Overview of Obstetrics | draft | 3495 | 43 | 100% | 8/7 |
 | 2 | Maternal Anatomy | draft | 8601 | 96 | 100% | 6/2 |
 | 3 | Congenital Genitourinary Abnormalities | draft | 6825 | 93 | 100% | 33/25 |
 | 4 | Maternal Physiology | draft | 6657 | 134 | 100% | 9/3 |
-| 5 | Implantation and Placental Development | — |  |  | 0% | 44/40 |
-| 6 | Placental Abnormalities | — |  |  | 0% | 35/55 |
-| 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 28/9 |
+| 5 | Implantation and Placental Development | — |  |  | 0% | 44/41 |
+| 6 | Placental Abnormalities | — |  |  | 0% | 35/56 |
+| 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 29/10 |
 | 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 42/30 |
-| 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 22/16 |
-| 10 | Prenatal Care | — |  |  | 0% | 31/49 |
+| 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 23/16 |
+| 10 | Prenatal Care | — |  |  | 0% | 32/49 |
 | 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 7/4 |
-| 12 | Ectopic Pregnancy | draft | 2030 | 30 | 100% | 40/41 |
+| 12 | Ectopic Pregnancy | draft | 2030 | 30 | 100% | 40/42 |
 | 13 | Gestational Trophoblastic Disease | draft | 1585 | 30 | 100% | 50/46 |
 | 14 | Obstetrical Imaging | draft | 7408 | 120 | 100% | 17/18 |
-| 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/56 |
-| 16 | Genetics | — |  |  | 0% | 30/28 |
-| 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 14/8 |
+| 15 | Normal and Abnormal Fetal Anatomy | — |  |  | 0% | 36/57 |
+| 16 | Genetics | — |  |  | 0% | 31/29 |
+| 17 | Prenatal Diagnosis | draft | 5635 | 119 | 100% | 15/9 |
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/20 |
-| 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 24/23 |
-| 20 | Antepartum Fetal Assessment | — |  |  | 0% | 58/54 |
+| 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 25/23 |
+| 20 | Antepartum Fetal Assessment | — |  |  | 0% | 59/55 |
 | 21 | Physiology of Labor | — |  |  | 0% | 39/26 |
-| 22 | Normal Labor | — |  |  | 0% | 47/38 |
+| 22 | Normal Labor | — |  |  | 0% | 47/39 |
 | 23 | Abnormal Labor | — |  |  | 0% | 48/35 |
-| 24 | Intrapartum Assessment | — |  |  | 0% | 56/51 |
-| 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 61/57 |
+| 24 | Intrapartum Assessment | — |  |  | 0% | 56/52 |
+| 25 | Obstetrical Analgesia and Anesthesia | — |  |  | 0% | 62/58 |
 | 26 | Induction and Augmentation of Labor | — |  |  | 0% | 41/33 |
-| 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/7 |
+| 27 | Vaginal Delivery | draft | 5319 | 77 | 100% | 4/8 |
 | 28 | Singleton Breech Delivery | — |  |  | 0% | 51/44 |
-| 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 26/47 |
-| 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 38/58 |
-| 31 | Prior Cesarean Delivery | draft | 4303 | 98 | 100% | 10/13 |
-| 32 | The Newborn | — |  |  | 0% | 62/59 |
-| 33 | Complications of the Term Newborn | — |  |  | 0% | 59/66 |
-| 34 | The Preterm Newborn | — |  |  | 0% | 60/67 |
+| 29 | Operative Vaginal Delivery | draft | 5272 | 86 | 100% | 27/47 |
+| 30 | Cesarean Delivery and Peripartum Hysterectomy | — |  |  | 0% | 38/59 |
+| 31 | Prior Cesarean Delivery | draft | 4303 | 98 | 100% | 10/14 |
+| 32 | The Newborn | — |  |  | 0% | 63/60 |
+| 33 | Complications of the Term Newborn | — |  |  | 0% | 60/66 |
+| 34 | The Preterm Newborn | — |  |  | 0% | 61/67 |
 | 35 | Stillbirth | — |  |  | 0% | 55/45 |
 | 36 | The Puerperium | draft | 5992 | 103 | 100% | 52/19 |
 | 37 | Puerperal Infection | — |  |  | 0% | 53/43 |
 | 38 | Contraception | draft | 5331 | 56 | 100% | 3/1 |
 | 39 | Sterilization | draft | 2608 | 28 | 100% | 68/68 |
-| 40 | Preeclampsia Syndrome | draft | 4564 | 71 | 100% | 15/17 |
-| 41 | Clinical Management of the Preeclampsia Syndrome | draft | 5222 | 84 | 100% | 32/29 |
-| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 13/39 |
-| 43 | Hemorrhagic Placental Disorders | draft | 5041 | 81 | 100% | 12/15 |
+| 40 | Preeclampsia Syndrome | draft | 4564 | 71 | 100% | 16/17 |
+| 41 | Clinical Management of the Preeclampsia Syndrome | draft | 5222 | 84 | 100% | 28/27 |
+| 42 | Causes of Obstetrical Hemorrhage | draft | 5475 | 70 | 100% | 14/40 |
+| 43 | Hemorrhagic Placental Disorders | draft | 5041 | 81 | 100% | 13/15 |
 | 44 | Management of Obstetrical Hemorrhage | draft | 5270 | 64 | 100% | 11/24 |
-| 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/11 |
-| 46 | Postterm Pregnancy | — |  |  | 0% | 63/60 |
-| 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 46/12 |
-| 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 25/52 |
-| 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 23/21 |
+| 45 | Preterm Birth | draft | 6274 | 77 | 100% | 2/12 |
+| 46 | Postterm Pregnancy | — |  |  | 0% | 64/61 |
+| 47 | Fetal-Growth Disorders | draft | 5352 | 103 | 100% | 46/13 |
+| 48 | Multifetal Pregnancy | draft | 7233 | 100 | 100% | 26/53 |
+| 49 | General Considerations and Maternal Evaluation | draft | 5053 | 96 | 100% | 24/21 |
 | 50 | Critical Care and Trauma | draft | 10382 | 150 | 100% | 19/36 |
 | 51 | Obesity | draft | 5416 | 85 | 100% | 20/37 |
-| 52 | Cardiovascular Disorders | — |  |  | 0% | 27/42 |
-| 53 | Chronic Hypertension | — |  |  | 0% | 64/61 |
+| 52 | Cardiovascular Disorders | draft | 9109 | 114 | 100% | 21/38 |
+| 53 | Chronic Hypertension | — |  |  | 0% | 57/50 |
 | 54 | Pulmonary Disorders | — |  |  | 0% | 65/62 |
-| 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 16/14 |
-| 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 34/53 |
+| 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 12/6 |
+| 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 34/54 |
 | 57 | Gastrointestinal Disorders | — |  |  | 0% | 49/31 |
-| 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 21/5 |
-| 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/10 |
-| 60 | Diabetes Mellitus | — |  |  | 0% | 29/63 |
+| 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 22/5 |
+| 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/11 |
+| 60 | Diabetes Mellitus | — |  |  | 0% | 30/63 |
 | 61 | Endocrine Disorders | — |  |  | 0% | 54/48 |
 | 62 | Connective Tissue Disorders | draft | 5695 | 119 | 100% | 5/34 |
-| 63 | Neurological Disorders | — |  |  | 0% | 57/50 |
+| 63 | Neurological Disorders | — |  |  | 0% | 58/51 |
 | 64 | Psychiatric Disorders | — |  |  | 0% | 66/64 |
 | 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
 | 66 | Neoplastic Disorders | — |  |  | 0% | 45/32 |
 | 67 | Infectious Diseases | draft | 8996 | 125 | 100% | 37/22 |
-| 68 | Sexually Transmitted Infections | — |  |  | 0% | 43/27 |
+| 68 | Sexually Transmitted Infections | — |  |  | 0% | 43/28 |
 
 ## Williams Gynecology 4th edition (2020)
 
