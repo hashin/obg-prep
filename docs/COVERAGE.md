@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 81 of 114 · **flashcards:** 8773 · **questions:** 66 · **past-question items:** 151 · **updates:** 81
+**Chapters with notes:** 82 of 114 · **flashcards:** 9016 · **questions:** 67 · **past-question items:** 151 · **updates:** 84
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -89,8 +89,8 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 2 | Techniques Used for Imaging in Gynecology | draft | 7476 | 108 | 100% | 27/36 |
 | 3 | Gynecologic Infection | — |  |  | 0% | 44/43 |
 | 4 | Benign Disorders of the Lower Reproductive Tract | — |  |  | 0% | 41/37 |
-| 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 2/1 |
-| 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 8/5 |
+| 5 | Contraception and Sterilization | draft | 6404 | 61 | 100% | 3/1 |
+| 6 | First-Trimester Abortion | draft | 8926 | 89 | 100% | 8/6 |
 | 7 | Ectopic Pregnancy | draft | 5802 | 89 | 100% | 26/24 |
 | 8 | Abnormal Uterine Bleeding | draft | 7792 | 121 | 100% | 11/18 |
 | 9 | Benign Uterine Pathology | draft | 7085 | 132 | 100% | 12/8 |
@@ -111,7 +111,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 24 | Pelvic Organ Prolapse | draft | 7399 | 135 | 100% | 34/40 |
 | 25 | Anal Incontinence, Anorectal Disorders, and Rectovaginal Fistula | draft | 4872 | 115 | 100% | 19/20 |
 | 26 | Genitourinary Fistula and Urethral Diverticulum | draft | 4838 | 98 | 100% | 43/39 |
-| 27 | Principles of Chemotherapy | — |  |  | 0% | 32/41 |
+| 27 | Principles of Chemotherapy | draft | 10805 | 231 | 100% | 32/41 |
 | 28 | Principles of Radiation Therapy | — |  |  | 0% | 33/42 |
 | 29 | Preinvasive Lesions of the Lower Anogenital Tract | draft | 11188 | 109 | 100% | 10/12 |
 | 30 | Cervical Cancer | draft | 6573 | 105 | 100% | 16/13 |
@@ -119,11 +119,11 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 32 | Vaginal Cancer | — |  |  | 0% | 46/45 |
 | 33 | Endometrial Cancer | draft | 6376 | 115 | 100% | 28/22 |
 | 34 | Uterine Sarcoma | draft | 4516 | 96 | 100% | 38/31 |
-| 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 3/6 |
+| 35 | Epithelial Ovarian Cancer | draft | 6555 | 57 | 100% | 2/4 |
 | 36 | Ovarian Germ Cell and Sex Cord-Stromal Tumors | draft | 7192 | 130 | 100% | 39/32 |
 | 37 | Gestational Trophoblastic Disease | draft | 6247 | 116 | 100% | 31/27 |
 | 38 | Anatomy | draft | 8348 | 147 | 100% | 14/17 |
-| 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 7/4 |
+| 39 | Preoperative Considerations | draft | 7025 | 122 | 100% | 7/5 |
 | 40 | Intraoperative Considerations | draft | 11658 | 150 | 100% | 29/21 |
 | 41 | Minimally Invasive Surgery Fundamentals | draft | 8984 | 142 | 100% | 30/46 |
 | 42 | Postoperative Considerations | draft | 7251 | 140 | 100% | 13/19 |
