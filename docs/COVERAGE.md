@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 71 of 114 · **flashcards:** 7495 · **questions:** 64 · **past-question items:** 151 · **updates:** 65
+**Chapters with notes:** 72 of 114 · **flashcards:** 7589 · **questions:** 64 · **past-question items:** 151 · **updates:** 65
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -32,7 +32,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 18 | Fetal Disorders | draft | 3293 | 42 | 100% | 1/20 |
 | 19 | Fetal Therapy | draft | 6225 | 111 | 100% | 25/23 |
 | 20 | Antepartum Fetal Assessment | — |  |  | 0% | 59/55 |
-| 21 | Physiology of Labor | — |  |  | 0% | 39/26 |
+| 21 | Physiology of Labor | draft | 5269 | 94 | 100% | 39/26 |
 | 22 | Normal Labor | — |  |  | 0% | 47/39 |
 | 23 | Abnormal Labor | — |  |  | 0% | 48/35 |
 | 24 | Intrapartum Assessment | — |  |  | 0% | 56/52 |
