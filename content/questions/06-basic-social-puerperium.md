@@ -877,3 +877,99 @@ q: a) Carbetocin: pharmacology and role in the third stage of labour. / b) Vacci
 - **Passive immunisation** (safe): **HBIG** (and the infant birth dose within 12 h), **VariZIG** (within **10 days** of exposure), **rabies and tetanus immunoglobulin**, **anti-D**.
 - **Postpartum:** **MMR/MR** and **varicella** for non-immune women (safe with breastfeeding); **Tdap** if not given antenatally (cocooning); complete **HPV**.
 - **India:** **Td** under UIP. The **Td guidelines** date from **2018**, and an **indigenous Td vaccine (CRI Kasauli)** was launched in **2026**. India was validated as having **eliminated maternal and neonatal tetanus in 2015**. Record doses on the **MCP card**.
+
+@@@
+id: dnb-oct24-p4-pocso-hpv
+exam: DNB
+paper: 4
+source: nbems
+sessions: DNB Oct 2024 P4
+area: Social obstetrics
+topic: POCSO Act duties of the medical officer; HPV testing and vaccination in India
+topics: medicolegal, hpv-prevention, sexual-health, cervical-cancer
+chapters: G1, G29, G15
+marks: 5+5
+q: a) Obligations of the medical officer under the POCSO Act. / b) HPV testing and HPV vaccination in India.
+---
+## a) The medical officer and the POCSO Act (5 marks)
+**The Act**: the **Protection of Children from Sexual Offences Act 2012** (amended **2019**; **POCSO Rules 2020**).
+- A **child** is anyone **under 18**, of any gender (the Act is **gender-neutral**).
+- Offences: **penetrative**, **aggravated penetrative**, **sexual** and **aggravated sexual assault**, **sexual harassment**, and use of a child for **pornography**.
+- **Aggravated** offences include those by **police, hospital or institutional staff, relatives**, gang assault, and assault on a child **under 12** or a **disabled** child. The **2019 amendment** allows the **death penalty** for aggravated penetrative assault.
+
+**Duties of the doctor** (section numbers as recalled):
+1. **Emergency medical care first** (POCSO Rules): **no FIR, magistrate's requisition or document may be demanded** before treatment. Every hospital, public or private, must give **free** care (**BNSS s. 397**, formerly CrPC 357C).
+2. **Mandatory reporting (s. 19)**: anyone, a doctor included, who **knows or suspects** an offence must report to the **Special Juvenile Police Unit or local police**.
+   - This applies **even if the adolescent says the sex was consensual** (the age of consent is 18) and **even if parents object**.
+   - It covers a **pregnant minor** seen for antenatal care or MTP.
+3. **Penalty for not reporting (s. 21)**: up to **6 months' imprisonment and/or fine**; up to **1 year** for the head of an institution.
+4. **Medical examination (s. 27, with BNSS s. 184)**:
+   - with **consent** of the child (if able) and parent or guardian;
+   - in the **presence of a parent or trusted person**;
+   - a **girl** is examined by a **woman doctor**;
+   - it can be done **before an FIR**;
+   - **no two-finger test** (Supreme Court 2013, 2022; MoHFW 2014 protocol).
+5. **Examination and evidence**:
+   - history in the child's words;
+   - head-to-toe and anogenital examination (most abused children have a **normal** examination);
+   - colposcopic photographs;
+   - **evidence collection** within 72–96 hours, with the **chain of custody**;
+   - the standard **medico-legal proforma**. Do not write "rape" (a legal conclusion).
+6. **Treatment**:
+   - injuries;
+   - **emergency contraception** (LNG 1.5 mg within 72 h, ulipristal 30 mg or Cu-IUD within 120 h) and a pregnancy test;
+   - **STI prophylaxis**;
+   - **HIV PEP** within 72 h for 28 days;
+   - **hepatitis B and HPV vaccines**;
+   - **psychological first aid** and referral.
+7. **Confidentiality (s. 23)**: protect the child's **identity**. In ***X v. Principal Secretary* (2022)** the Supreme Court allowed the doctor to **withhold the minor's name** in the POCSO report when she seeks **MTP**. Termination is allowed **up to 24 weeks** (MTP Amendment Act 2021).
+8. **Referral and follow-up**: the **Child Welfare Committee**, **Childline 1098**, **One Stop Centre**; follow-up for STIs, HIV and pregnancy. The doctor is a **witness** in the **special court** (trial to finish within a year).
+
+**Dilemma**: mandatory reporting of consensual adolescent sex may drive teenagers away from contraception, antenatal care and safe abortion. Courts have urged review of the age of consent. Until the law changes, the doctor **must report** but can **protect identity** and **keep caring** for the adolescent.
+
+## b) HPV testing and vaccination in India (5 marks)
+**Burden**:
+- cervical cancer is the **second most common cancer in Indian women** (about **1.2 lakh new cases** and **77,000 deaths** a year; GLOBOCAN 2022, as recalled);
+- India carries about **a quarter of global cervical cancer deaths**;
+- **HPV 16 and 18** cause about **70%** of cases.
+
+**HPV testing**:
+- **Why**:
+  - HPV DNA testing is the **most sensitive** screen (sensitivity about **90–95%** for CIN2+, against about 50–60% for cytology and VIA);
+  - a negative test is reassuring for **5 years or longer**;
+  - in the **Osmanabad trial** (Sankaranarayanan, *NEJM* 2009), **one round** of HPV testing **halved advanced cancer and deaths**, whereas one round of VIA or cytology did not significantly reduce deaths;
+  - **WHO 2021** prefers **primary HPV DNA testing** from **30 years**, every **5–10 years** (from **25**, every **3–5 years**, in **women living with HIV**), in a **screen-and-treat** or **screen, triage and treat** approach.
+- **Methods**:
+  - PCR or hybrid-capture DNA tests (e.g., careHPV);
+  - **indigenous low-cost RT-PCR platforms** (e.g., Truenat HPV);
+  - **self-collected vaginal samples**, which reach women who decline a speculum examination.
+- **Indian programme**:
+  - **NP-NCD** screens women aged **30–65** mainly by **VIA every 5 years** at Ayushman Arogya Mandirs, with **same-visit thermal ablation** or cryotherapy;
+  - **HPV testing** is being added where laboratories exist (district hospitals, state pilots).
+- **Limits**:
+  - cost and **laboratory** needs;
+  - lower **specificity under 30** (transient infections);
+  - positives need **triage** (VIA, cytology, genotyping);
+  - loss to follow-up, which favours **screen-and-treat**.
+
+**HPV vaccination**:
+- **Vaccines**:
+  - **bivalent** (16, 18; Cervarix);
+  - **quadrivalent** (6, 11, 16, 18): Gardasil-4, and India's own **Cervavac** (Serum Institute, licensed 2022);
+  - **nonavalent** (Gardasil-9; adds 31, 33, 45, 52, 58).
+- **Schedule**:
+  - **WHO 2022** accepts a **single dose** for girls **9–14** and young women to 20 (single-dose trials such as **KEN SHE** and the **IARC India study**);
+  - otherwise **2 doses (0, 6 months)** at 9–14;
+  - **3 doses (0, 1–2, 6 months)** at **≥15** or if immunocompromised.
+- **National programme**:
+  - the **2024** interim budget announced vaccination of girls **9–14**;
+  - a **nationwide single-dose campaign** for girls aged **14** was **launched on 28 February 2026**, covering about **1.15 crore girls**, with **Gardasil-4**, free at government facilities and recorded on **U-WIN**. Routine vaccination follows (see the updates feed).
+- **Safety**: syncope and local reactions are common. There is **no link with autoimmune disease or infertility**. The 2010 Andhra Pradesh and Gujarat demonstration-project controversy (7 deaths, none attributed to the vaccine) still fuels hesitancy.
+- **Targets**: the **WHO 90-70-90** strategy to eliminate cervical cancer (below **4 per 100,000**) by **2030**:
+  - **90%** of girls vaccinated by 15;
+  - **70%** of women screened with a high-performance test by **35 and 45**;
+  - **90%** of those with disease treated.
+
+**Conclusion**: vaccination prevents future cases, while HPV-based screening and treatment of today's women are needed for decades, because vaccinated cohorts will not reach the peak cancer age until the 2050s.
+
+Sources: Williams Gynecology 4e ch. 1 (pp. 21–23) and ch. 29; POCSO Act 2012 and Rules 2020; BNSS 2023; WHO 2021 screening guideline; WHO 2022 HPV position; MoHFW 2026 campaign (PIB).
