@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 102 of 114 · **flashcards:** 11285 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 103 of 114 · **flashcards:** 11351 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -64,7 +64,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 50 | Critical Care and Trauma | draft | 10382 | 150 | 100% | 19/36 |
 | 51 | Obesity | draft | 5416 | 85 | 100% | 20/37 |
 | 52 | Cardiovascular Disorders | draft | 9109 | 114 | 100% | 21/38 |
-| 53 | Chronic Hypertension | — |  |  | 0% | 58/51 |
+| 53 | Chronic Hypertension | draft | 4035 | 66 | 100% | 58/51 |
 | 54 | Pulmonary Disorders | — |  |  | 0% | 66/64 |
 | 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 14/9 |
 | 56 | Renal and Urinary Tract Disorders | draft | 5427 | 99 | 100% | 34/57 |
