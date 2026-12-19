@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 93 of 114 · **flashcards:** 10495 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
+**Chapters with notes:** 94 of 114 · **flashcards:** 10594 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -67,7 +67,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 53 | Chronic Hypertension | — |  |  | 0% | 58/51 |
 | 54 | Pulmonary Disorders | — |  |  | 0% | 66/64 |
 | 55 | Thromboembolic Disorders | draft | 5277 | 102 | 100% | 14/9 |
-| 56 | Renal and Urinary Tract Disorders | — |  |  | 0% | 34/57 |
+| 56 | Renal and Urinary Tract Disorders | draft | 5427 | 99 | 100% | 34/57 |
 | 57 | Gastrointestinal Disorders | draft | 6128 | 91 | 100% | 43/29 |
 | 58 | Hepatic, Biliary, and Pancreatic Disorders | draft | 5554 | 105 | 100% | 23/6 |
 | 59 | Hematological Disorders | draft | 9678 | 172 | 100% | 18/15 |
