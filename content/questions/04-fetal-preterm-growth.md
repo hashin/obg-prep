@@ -519,3 +519,54 @@ Vaginal delivery in most cases: **mifepristone 200 mg** then misoprostol (dose b
   - **Antenatal fetal surveillance** (NST/BPP) from 32 weeks, or 1–2 weeks before the gestation of the previous loss.
   - Consider **planned delivery at 39 weeks** (or 37–38 weeks with anxiety after counselling).
   - Psychological support throughout.
+@@@
+id: dnb-oct23-p4-doppler
+exam: DNB, DGO
+paper: 4
+source: nbems
+sessions: DNB Oct 2023 P4
+area: Fetal medicine
+topic: Colour Doppler in obstetrics
+topics: obstetric-imaging, fetal-surveillance, fgr, alloimmunisation
+chapters: 20, 47, 18, 14, 40
+marks: 10
+q: Colour Doppler in obstetrics.
+---
+## Principle
+- **Doppler effect:** sound reflected from moving red cells changes frequency in proportion to their velocity (and the cosine of the angle of insonation).
+- **Colour Doppler** maps flow direction and mean velocity on the grey-scale image (red towards, blue away from the probe); **power Doppler** shows low flow; **pulsed-wave (spectral) Doppler** gives the velocity waveform of one vessel.
+- **Angle-independent indices** are used because the angle is uncertain:
+  - **S/D ratio** = peak systolic ÷ end-diastolic velocity;
+  - **resistance index (RI)** = (S − D) / S;
+  - **pulsatility index (PI)** = (S − D) / mean velocity (works even when diastolic flow is absent).
+- **Absolute velocity** (MCA PSV) needs an angle of insonation near **0°** (correction under 30°).
+- **Safety:** keep exposure short and the thermal index low (ALARA), especially in the first trimester.
+
+## Uses by vessel
+| Vessel | Normal | Abnormal and meaning | Use |
+|---|---|---|---|
+| **Uterine artery** (20–24 or 11–13 weeks) | PI falls; early diastolic **notch** gone by 24–26 weeks | High PI, bilateral notch → failed spiral artery remodelling | Predicts **preeclampsia** and **FGR**; part of first-trimester screening for **aspirin** |
+| **Umbilical artery** | Resistance falls with gestation; S/D <3 after 30 weeks | PI >95th centile → **AEDF** (60–70% villous obliteration) → **REDF** | **FGR** surveillance and delivery timing; **twins** (sIUGR) |
+| **Middle cerebral artery** | High resistance | **PSV >1.5 MoM** → moderate–severe **anaemia**; **low PI** → brain sparing | **Rh/alloimmunisation**, parvovirus, TAPS, fetomaternal haemorrhage; late FGR |
+| **Cerebroplacental ratio** (MCA PI ÷ UA PI) | Above 5th centile | Low CPR → redistribution | **Late-onset FGR**, term surveillance |
+| **Ductus venosus** | Forward flow with positive a-wave | Raised PI, **absent or reversed a-wave** → myocardial failure, acidaemia | **Early-onset FGR** (TRUFFLE); 11–14-week aneuploidy and cardiac marker |
+| **Umbilical vein** | Steady flow after 12 weeks | **Pulsations** | Late, preterminal sign in FGR; hydrops |
+
+## Clinical applications
+1. **Fetal growth restriction:** deterioration usually runs UA → MCA/CPR → DV → CTG/BPP. Delivery by Doppler (SMFM): raised UA PI at 37 weeks; **AEDF at 33–34 weeks**; **REDF at 30–32 weeks**; abnormal DV or CTG at any viable age after steroids (and magnesium below 32 weeks).
+2. **Fetal anaemia:** MCA PSV replaced serial amniocentesis (ΔOD450). Above 1.5 MoM → cordocentesis and **intrauterine transfusion** (sensitivity about 100%, false positives about 12%, Mari 2000).
+3. **Prediction of preeclampsia:** uterine artery PI with maternal factors, MAP and PlGF (FMF algorithm used in ASPRE) → low-dose aspirin before 16 weeks.
+4. **Monochorionic twins:** UA in sIUGR (types I–III); MCA PSV discordance in **TAPS** and after laser for TTTS.
+5. **First trimester:** **ductus venosus** a-wave and **tricuspid regurgitation** as aneuploidy markers; **colour Doppler** confirms a single umbilical artery.
+6. **Fetal echocardiography:** valve flow, shunts, outflow tracts, arrhythmias (M-mode and pulsed Doppler).
+7. **Placental and cord disorders:** **placenta accreta spectrum** (turbulent lacunar flow, bridging vessels, subplacental hypervascularity); **vasa praevia** (vessels over the internal os on transvaginal colour Doppler); **cord around the neck**; **velamentous** insertion; **chorioangioma**; **retained products** after delivery.
+8. **Fetal anomalies:** pulmonary sequestration (systemic feeding vessel), vein of Galen malformation, sacrococcygeal teratoma vascularity, renal arteries in renal agenesis.
+9. **Early pregnancy and gynaecology:** ectopic "ring of fire", molar vascularity, retained products, adnexal masses (O-RADS colour score), ovarian torsion (flow may persist).
+
+## Evidence and limits
+- **UA Doppler in high-risk pregnancy** (mainly FGR and hypertension) **reduces perinatal death** (Cochrane: RR about 0.71) and unnecessary induction. **No benefit in low-risk** pregnancies.
+- Uterine artery Doppler alone has modest predictive value; it works best in combination.
+- **CPR-guided** delivery at term is still under trial.
+- Operator dependence, fetal breathing and movement, and angle errors limit reproducibility. Measure during fetal rest, in a free loop of cord, with the correct angle.
+
+> Write a labelled diagram of the normal and abnormal UA waveforms (normal, raised PI, AEDF, REDF) and of the DV waveform (S, D and a-wave): examiners reward it.
