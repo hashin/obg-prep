@@ -5,16 +5,21 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
 
 ## Next steps (keep this list current)
 
-1. **Chapter notes + flashcards** in `content/notes/{obs,gyn}/`, highest yield first (order:
-   `docs/COVERAGE.md` "Yield rank"; format: `docs/CONTENT-GUIDE.md` §1). Every chapter needs one;
-   until then the Learn page shows the book-heading checklist and the book pages.
+1. **Chapter notes + flashcards: all 114 chapters done** (68 obstetrics, 46 gynaecology; every level-1/2
+   book heading covered by the build's check; 12,268 cards in total). All notes are `status: draft`. What is left:
+   - **clinician review**: set `status: reviewed` only after a clinician has read the note;
+   - **check "as recalled" figures**: 3,461 in the obstetrics notes (written from the heading map because the
+     Obstetrics PDF was never in the container), 561 in the gynaecology notes, 74 in updates. With the
+     Obstetrics PDF, check them chapter by chapter in yield order and replace "as recalled" with the book page;
+   - **after any edit**: `python3 tools/build.py` warns if a note's stated yield rank is stale (ranks are within
+     each book and move when updates add momentum), and `python3 -I tools/xref_audit.py` lists chapter
+     cross-references that may point to the wrong chapter (see D-065).
    Done so far: O1, O2, O4, O7, O11, O17, O59, O62, O12, O18, O40, O41, O42, O43, O44, O27, O31, O47, O55, O58, O38, O39, O45, O13, G5, G6, G7, G8, G9, G10, G11, G17, G18, G19, G20, G21, G22, G23, G24, G29, G30, G25, G26, G16, G39, G33, G34, G35, G36, G37, G38, G45, O14, G42, O36, O49, O19, G46, O67, O48, O29, G40, G44, G41, O50, O9, O51, O3, G43, G2, O52, O21, G14, O68, O60, O16, O57, O10, O66, G1, G13, G27, G15, O26, G28, G4, O8, G12, O23, G3, O5, O22, G31, O56, G32, O6, O15, O28, O37, O30, O35, O61, O53, O24, O63, O64, O20, O25, O46, O32, O54, O33, O34, O65 (see the session 1 part 3 entry).
-2. **Updates feed**: 28 entries written and verified (Dec 2026; WHO MEC 6th edition, FDA HT label change,
-   2023 ACR/EULAR APS criteria, the 2024 ESHRE/ASRM POI guideline, ASCCP 2019 risk-based management with
-   the 2024 self-collection/dual-stain additions, and the ANCHOR trial with IANS 2024 anal screening added). Still to add from the candidate list:
-   heat-stable carbetocin, ISSHP 2021, aspirin dose, FIGO 2018 cervical and 2021 vulvar staging,
-   FDA HPV self-collection, India GDM (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat,
-   biomedical waste (POCSO is done: G1, the BNS/BNSS update and model answer dnb-oct24-p4-pocso-hpv), PARP inhibitors and mirvetuximab, ART Act details (elinzanetant is in G22).
+2. **Updates feed**: 93 entries (2015–2026). Candidates not yet written (verify each against its primary
+   source first): heat-stable carbetocin (CHAMPION), ISSHP 2021 classification, low-dose aspirin dose and
+   timing, FIGO 2018 cervical and FIGO 2021 vulvar staging (both already taught in G30/G31), India GDM
+   guideline (DIPSI), LaQshya/SUMAN/PMSMA/JSSK/Anemia Mukt Bharat, ART (Regulation) Act 2021 details,
+   Biomedical Waste Management Rules 2016/2018.
 3. Gynaecology model answers for the DNB/DGO Paper 3 items in `content/pyq/corpus.txt`; gynaecology
    glossary terms (`content/glossary/06-gynaecology.txt`, chapters as `G35`).
 4. Set up the feedback webhook (docs/FEEDBACK.md) and fill `content/site.json` → `feedback.webhook`.
@@ -22,19 +27,38 @@ A later session (human or Claude) should read **Next steps** first, then `docs/D
    revisit α in site.json (DECISIONS D-044).
 6. Roadmap items: docs/ROADMAP.md.
 
-Candidate updates (verify each against its primary source before writing):
-WHO 2023 PPH bundle / E-MOTIVE (NEJM 2023); FIGO 2022 PPH; heat-stable carbetocin; WOMAN-2 (2024);
-ACOG 2024 Rh immune globulin before 12 weeks; CHAP trial 2022; ISSHP 2021; low-dose aspirin;
-hydroxyprogesterone caproate (Makena) withdrawn 2023; WHO Labour Care Guide 2020; WHO ACTION-I and
-2022 antenatal corticosteroid recommendation; FIGO 2023 endometrial cancer staging; FIGO 2018 cervical
-staging; FIGO 2021 vulvar staging; WHO 2021 cervical screening (HPV DNA primary); WHO 2022 single-dose
-HPV vaccine; India HPV vaccine (Cervavac) and national rollout; MTP Amendment Act 2021 and rules;
-ART (Regulation) Act 2021 and Surrogacy (Regulation) Act 2021 + 2024 donor-gamete amendment;
-International PCOS guideline 2023; ESHRE endometriosis 2022; fezolinetant (2023) / elinzanetant;
-maternal RSV vaccine (2023); India GDM guideline (DIPSI, 2018); SRS maternal mortality ratio bulletins;
-KEYNOTE-A18 and INTERLACE (cervical cancer, 2024); RUBY / NRG-GY018 (endometrial, 2023); SHAPE (2024);
-LACC (2018); PARP inhibitors; mirvetuximab; US MEC 2024; FDA HPV self-collection (2024);
-LaQshya, SUMAN, PMSMA, JSY/JSSK, Anemia Mukt Bharat; POCSO; Biomedical Waste Rules 2016/2018.
+## 2026-12-19 — Session 1, part 4 (last chapter; rank and cross-reference audit)
+
+Done
+- **O65 Dermatological disorders**, the last chapter: every chapter of both books now has notes (row in the part 3
+  table). Two OCR typos in `content/books/obs/concepts.json` were fixed under D-052.
+- **Yield-rank text in notes was wrong in two ways.** (1) The denominator: 35 notes said "of 114", but
+  `tools/build.py` ranks chapters within each book (68 obstetrics, 46 gynaecology). (2) The number: 15 of them were
+  stale, because each new update adds momentum to its topics and moves ranks (O30 moved most: 38/62 to 30/50).
+  All 35 now read "of the 68 obstetrics chapters" or "of the 46 gynaecology chapters" with the current rank. The
+  build now warns when the text and the model disagree; COVERAGE.md states that ranks are within the book; the
+  phrase is fixed in CONTENT-GUIDE §1.
+- **Cross-reference audit.** A heuristic pass over every `O`/`G` reference in notes, updates and model answers
+  found 38 wrong chapter numbers in 18 notes. Most were previous-edition numbers recalled from memory: Williams
+  Obstetrics 25e (ch 12 teratology is now O8; 46 general considerations, now O49; 47 critical care, now O50; 50
+  chronic hypertension, now O53; 11 amniotic fluid, now O14; 13 genetics, now O16; 18 abortion, now O11; 59
+  connective tissue, now O62; 61 psychiatric, now O64) and Williams Gynecology 3e (4e split the pelvic-mass chapter,
+  so 3e 10–21 became G11–G22: pelvic pain G12, paediatric G15, infertility treatment G21, menopause G22). O56 had
+  been written with 25e numbers throughout. Others: urethral diverticulum is G26, not G23; sarcoma botryoides is
+  G32, not G31; IPV is G1, not G13; pelvic girdle pain and backache are in O10, not O58. Fixed in O1, O5, O11, O20,
+  O46, O52, O56, O61, O63, O64, O65, G4, G12, G15, G16, G22, G32 and G40.
+- **`tools/xref_audit.py`** (new, stdlib) repeats the audit: it prints references whose description matches another
+  chapter better, or whose context matches the chapter that number had in the previous edition. The 132 remaining
+  candidates were read and judged correct and are recorded in `tools/xref_reviewed.txt`, so a run prints only new
+  or edited references. Tested by planting O65's old "O12 (teratology)": the tool flagged it.
+- Final checks: `python3 tools/build.py` (114/114 chapters with notes, all at 100% heading coverage, no warnings),
+  `node tests/fsrs.test.js`, `node tests/planner.test.js` and `node tests/smoke.js` all pass.
+
+Learned
+- Chapter numbers recalled from memory drift to the previous edition. Before citing a chapter, check its title
+  in `data/books.json` (the cross-reference rule in the part 3 entry) and run `tools/xref_audit.py` after writing.
+- Anything a note states about the prediction model goes stale as updates are added; prefer the build's own
+  numbers, and let the build warn.
 
 ## 2026-12-16 — Session 1, part 3 (chapter notes begin)
 Chapters written (frontmatter `status: draft`; every book heading covered in body text):

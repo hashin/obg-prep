@@ -81,6 +81,10 @@ Callouts: a block of lines starting `> ` becomes a note box; `> ! ` makes it a w
   mechanism before the management, give doses with route and interval.
 - Mark Indian practice where it differs from the US text (e.g. MgSO₄ Pritchard regimen widely used
   in India; DIPSI 75 g non-fasting test for GDM).
+- If the intro states the chapter's yield rank, copy it from `docs/COVERAGE.md` in exactly this form:
+  `The model ranks the chapter **57th (DNB)** and **51st (DGO)** of the 68 obstetrics chapters.`
+  (gynaecology: `of the 46 gynaecology chapters`). Ranks are within each book, not out of 114, and
+  shift when a new update adds momentum to a chapter's topics; the build warns when the text is stale.
 
 ## 2. Topics — `content/topics.txt`
 

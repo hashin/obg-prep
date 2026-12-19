@@ -19,6 +19,7 @@ python3 tools/build.py --check  # validate only
 node tests/fsrs.test.js
 node tests/planner.test.js
 node tests/smoke.js             # Playwright smoke test of the built site (needs Chromium)
+python3 -I tools/xref_audit.py  # after editing notes: chapter cross-references that may be wrong (D-065)
 ```
 Commit the generated files (`data/`, root `*.html`, `sw.js`, `docs/COVERAGE.md`) with the sources:
 GitHub Pages serves the repository as is.
