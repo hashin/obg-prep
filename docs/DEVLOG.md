@@ -138,7 +138,12 @@ Also:
   which this container could not fetch) and the ESHRE/ASRM/CRE/IMS POI guideline (Dec 2024: one FSH
   >25 IU/L with ≥4 months of cycle disturbance).
 - **Cross-reference rule**: gyn module numbers equal Williams Gynecology chapter numbers (G19 = müllerian
-  anomalies/DSD, G16 = reproductive endocrinology incl. prolactin, G18 = PCOS). O11 facts were aligned
+  anomalies/DSD, G16 = reproductive endocrinology incl. prolactin, G18 = PCOS). Obs module numbers equal Williams Obstetrics 26e chapter numbers (O5 = placental development
+  and hormones, O20 = antepartum fetal assessment, O32 = the newborn, O51 = obesity, O8 = teratology and substance use).
+  Violence against women (IPV, sexual assault, FGM) is in **G1**, not G14. An audit of every "Related" list against
+  `data/books.json` titles (session 1 part 3) fixed O29 (OP/OT positions are O22/O27), O9 and O50 (IPV is G1), O60, O68 and G14.
+  Before citing a chapter, check its title: `python3 -I -c "import json;print([m['title'] for m in json.load(open('data/books.json'))['modules'] if m['id']=='O20'])"`.
+  In-body references (inside sentences) were not audited across all notes; check them when editing a note. O11 facts were aligned
   with the Gynecology text (infections, corpus luteum progesterone, hCG rise 33–49%).
 - Next in yield order (O1, G29, G30, O42 and O44 now done, plus O43; O42, O43 and O44 were written from the heading map and
   standard sources because the Obs PDF is not in the container; O40 and O41 likewise):
