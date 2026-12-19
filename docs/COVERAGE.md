@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 86 of 114 · **flashcards:** 9584 · **questions:** 68 · **past-question items:** 151 · **updates:** 86
+**Chapters with notes:** 87 of 114 · **flashcards:** 9701 · **questions:** 68 · **past-question items:** 151 · **updates:** 87
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -19,7 +19,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 5 | Implantation and Placental Development | — |  |  | 0% | 46/41 |
 | 6 | Placental Abnormalities | — |  |  | 0% | 35/59 |
 | 7 | Embryogenesis and Fetal Development | draft | 7130 | 146 | 100% | 30/13 |
-| 8 | Teratology, Teratogens, and Fetotoxic Agents | — |  |  | 0% | 44/33 |
+| 8 | Teratology, Teratogens, and Fetotoxic Agents | draft | 7419 | 112 | 100% | 44/33 |
 | 9 | Preconceptional Counseling | draft | 7133 | 114 | 100% | 24/18 |
 | 10 | Prenatal Care | draft | 8014 | 110 | 100% | 33/49 |
 | 11 | First- and Second-Trimester Pregnancy Loss | draft | 9105 | 82 | 100% | 8/4 |
