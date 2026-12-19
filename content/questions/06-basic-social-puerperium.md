@@ -833,3 +833,47 @@ q: Discuss the aetiology, prevention and management of post-hysterectomy vaginal
 | Transvaginal mesh | Vaginal | **Withdrawn / restricted** in many countries (UK, US, Australia) because of complications: should not be used outside research |
 - Repair coexisting compartment defects (anterior/posterior colporrhaphy); consider a **continence procedure** (mid-urethral sling) for stress incontinence, after counselling about **occult stress incontinence**.
 - The choice between vaginal native-tissue repair and sacrocolpopexy depends on age, sexual activity, fitness, previous repairs and patient preference.
+@@@
+id: dnb-oct23-p4-carbetocin-vaccination
+exam: DNB, DGO
+paper: 4
+source: nbems
+sessions: DNB Oct 2023 P4
+area: Obstetrics
+topic: Carbetocin; vaccination in pregnancy
+topics: antenatal-care, pph, infections
+chapters: 10, 42, 67
+marks: 5+5
+q: a) Carbetocin: pharmacology and role in the third stage of labour. / b) Vaccination in pregnancy.
+---
+## a) Carbetocin (5 marks)
+- **What it is:** a **long-acting synthetic analogue of oxytocin** (an oxytocin-receptor agonist). Half-life about **40 min** (oxytocin: 3–5 min). Uterine contraction begins within **about 2 min** and lasts about **1 h (IV)** to **2 h (IM)**.
+- **Dose:** **100 µg single dose, IM or slow IV (over 1 min)**, **after delivery of the baby** (vaginal birth or caesarean), for **prevention of PPH only**.
+- **Heat-stable formulation:** stable at **30 °C** for years, with **no cold chain** needed. This is a major advantage where oxytocin quality is degraded by heat. It is on the **WHO Essential Medicines List**.
+- **Evidence:** the **CHAMPION trial** (*NEJM* 2018, about 30,000 women, 10 countries including **India**): heat-stable carbetocin was **non-inferior to oxytocin** for blood loss **≥500 mL** (**14.5% vs 14.4%**). Non-inferiority was not shown for ≥1,000 mL (few events). At **caesarean**, it reduces the need for **additional uterotonics**.
+- **WHO 2018/2025:** recommended for PPH prevention **where its cost is comparable** to other effective uterotonics. **Oxytocin 10 IU IM/IV** remains the first choice in most settings.
+- **Not for:** **induction or augmentation** (its long action cannot be switched off), **treatment** of established PPH, or use **before** the baby is delivered.
+- **Cautions and side effects:** as oxytocin (nausea, flushing, headache, **hypotension**, tachycardia). Use with care in **epilepsy**, **cardiovascular disease and preeclampsia**, hepatic or renal disease, and hyponatraemia.
+
+## b) Vaccination in pregnancy (5 marks)
+**Principles:**
+- Vaccination protects the **mother** (influenza and COVID-19 are more severe in pregnancy) and the **infant**, through **transplacental IgG** transfer (from about 28 weeks; peaks near term) for the first months of life (**tetanus, pertussis, influenza, RSV**).
+- **Inactivated**, **toxoid**, **subunit** and **mRNA** vaccines are **safe**. **Live vaccines are contraindicated** because of a theoretical fetal risk.
+
+| Recommended in every pregnancy | Timing |
+|---|---|
+| **Td** (India UIP; replaced TT) | **Td-1** at the first contact, **Td-2** **4 weeks later**; a **single booster** if 2 doses were received **within the previous 3 years** |
+| **Tdap** (US; FOGSI) | **27–36 weeks**, every pregnancy (early in the window), for infant **pertussis** protection |
+| **Inactivated influenza** | **Any trimester**, in season |
+| **COVID-19** | Recommended by **ACOG and SMFM** (ACOG issued its own schedule in **2025** after the US federal change) |
+| **RSV (RSVpreF)** | Single dose at **32–36 weeks** in RSV season (US; not in India's UIP), or infant nirsevimab instead |
+
+| Given if at risk | Contraindicated (live) |
+|---|---|
+| **Hepatitis B**, **hepatitis A**, **pneumococcal**, **meningococcal**, **inactivated polio**, **rabies** (post-exposure: **never withhold**), **Japanese encephalitis**, **typhoid Vi** | **MMR/MR**, **varicella**, **BCG**, **LAIV** (nasal influenza), **oral typhoid**, **yellow fever** (unless travel is unavoidable) |
+
+- **HPV:** not given in pregnancy. **Defer** the series. No action is needed after inadvertent doses.
+- **After a live vaccine:** **avoid pregnancy for 1 month**. **Inadvertent** MMR or varicella vaccination is **not** an indication for termination.
+- **Passive immunisation** (safe): **HBIG** (and the infant birth dose within 12 h), **VariZIG** (within **10 days** of exposure), **rabies and tetanus immunoglobulin**, **anti-D**.
+- **Postpartum:** **MMR/MR** and **varicella** for non-immune women (safe with breastfeeding); **Tdap** if not given antenatally (cocooning); complete **HPV**.
+- **India:** **Td** under UIP. The **Td guidelines** date from **2018**, and an **indigenous Td vaccine (CRI Kasauli)** was launched in **2026**. India was validated as having **eliminated maternal and neonatal tetanus in 2015**. Record doses on the **MCP card**.
