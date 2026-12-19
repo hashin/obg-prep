@@ -6,7 +6,7 @@ For every chapter of both books: whether original notes exist, their size, the n
 and how many of the book's level-1/2 headings the notes appear to cover (a keyword heuristic: a heading counts 
 as covered when at least 60% of its significant words occur in the notes; check the list by eye before relying on it).
 
-**Chapters with notes:** 113 of 114 · **flashcards:** 12200 · **questions:** 69 · **past-question items:** 151 · **updates:** 93
+**Chapters with notes:** 114 of 114 · **flashcards:** 12268 · **questions:** 69 · **past-question items:** 151 · **updates:** 93
 
 ## Williams Obstetrics 26th edition (2022)
 
@@ -76,7 +76,7 @@ as covered when at least 60% of its significant words occur in the notes; check 
 | 62 | Connective Tissue Disorders | draft | 5695 | 119 | 100% | 5/34 |
 | 63 | Neurological Disorders | draft | 5176 | 92 | 100% | 60/55 |
 | 64 | Psychiatric Disorders | draft | 3915 | 67 | 100% | 61/56 |
-| 65 | Dermatological Disorders | — |  |  | 0% | 67/65 |
+| 65 | Dermatological Disorders | draft | 3117 | 68 | 100% | 67/65 |
 | 66 | Neoplastic Disorders | draft | 6687 | 103 | 100% | 40/28 |
 | 67 | Infectious Diseases | draft | 8996 | 125 | 100% | 38/23 |
 | 68 | Sexually Transmitted Infections | draft | 8099 | 119 | 100% | 45/30 |
